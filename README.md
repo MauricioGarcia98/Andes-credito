@@ -7,8 +7,10 @@
 
 ![Arquitectura general](docs/arquitectura/img/01-general.png)
 
-📐 [10 diagramas de arquitectura y diseño](docs/arquitectura/) · 📸 [Capturas](docs/capturas/) ·
-🧭 [Paso a paso](Paso%20a%20paso.md) · 🧯 [Postmortems](docs/postmortems/) · 🎤 [Guía de entrevista](docs/entrevista.md)
+🎯 [Qué quiero lograr (para cualquier lector)](docs/objetivo.md) · 🧩 [8 casos de negocio ambiguos](docs/casos/) ·
+🕵️ [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) · 📐 [11 diagramas](docs/arquitectura/) ·
+📸 [Capturas](docs/capturas/) · 🔑 [Accesos necesarios](docs/accesos.md) · 🧭 [Paso a paso](Paso%20a%20paso.md) ·
+🧯 [Postmortems](docs/postmortems/) · 🎤 [Guía de entrevista](docs/entrevista.md)
 
 ---
 
@@ -17,33 +19,37 @@
 AndesCrédito presta entre **$100.000 y $1.500.000** a emprendedores y monotributistas desde una app y cobra
 las cuotas por débito automático o transferencia. Tiene **~35.000 préstamos activos**.
 
-**La mora subió del 6 % al 9 % en cuatro meses.** El directorio quiere saber por qué:
+**La mora subió del 6 % al 9 % en cuatro meses.** El directorio quiere saber por qué: ¿clientes nuevos peores,
+un canal de cobro que falla, cobranzas, la economía? Además, **Riesgo y Cobranzas calculaban la mora distinto**.
+La plataforma define **una** mora oficial (Metric View con dueño) que usan el dashboard y Genie.
 
-| Hipótesis | ¿Cómo se responde con los datos? |
+## ¿Cómo sé que las respuestas no están "arregladas"?
+
+| | |
 |---|---|
-| Los clientes nuevos son peores (originación más laxa) | Curvas de **cosecha**: mora 30+ sobre lo originado, al mismo mes en libros, por política |
-| Un canal de cobro está fallando | **Débitos rechazados** por banco y motivo (`ERROR_ARCHIVO_DEBITO` vs. `FONDOS_INSUFICIENTES`) |
-| Un segmento se deterioró | Mora por **actividad / segmento / provincia** desde la Metric View |
+| 🎲 **Escenario ciego** | El simulador sorteó en secreto qué le pasó a la empresa (de 6 causas posibles, con fechas y fuerzas al azar) y publicó solo un hash. Lo descubrí con los datos y commiteé las conclusiones **antes** de revelar. |
+| 🇦🇷 **Datos reales** | El riesgo de los clientes se mueve con la economía real: actividad de cada rubro y salario real (INDEC), y el costo de fondeo usa la tasa BADLAR (BCRA). Son públicos y se ingieren como una fuente más. |
+| 🧪 **Verdad de laboratorio** | Al final se re-simula la empresa sacando cada causa para medir cuánto aportó cada una y calificar el análisis, errores incluidos. |
 
-Además, **Riesgo y Cobranzas calculaban la mora distinto** y llevaban números que no coincidían. La plataforma
-define **una** mora oficial (Metric View con dueño) que usan el dashboard y Genie.
+### Resultado del análisis ciego
 
-Preguntas que responde:
-1. ¿Qué cosechas se están deteriorando?
-2. ¿A qué clientes llamar hoy para maximizar el recupero? (lista diaria priorizada por recupero esperado)
-3. ¿Cuál es *la* mora oficial?
+La mora pasó de **5,8 % a 9,2 %**. Sin mirar la respuesta, el análisis encontró las **2 causas sorteadas** con sus
+fechas y valores exactos (política de crédito más laxa desde abril con score mínimo 500, recorte del call center
+desde febrero), descartó con datos las 4 que no estaban (falla de un banco, suba de tasas, fraude por canal,
+préstamos más largos) y detectó una trampa: la tasa promedio "subía" pero solo por mezcla de clientes. El error:
+no separó la **maduración natural** de una cartera joven, que resultó ser la parte más grande de la suba.
 
-> Los datos simulados traen tres causas mezcladas (política v2 desde jun-2026, falla del débito automático de
-> "Banco del Plata" desde sep-2026 y deterioro de gastronomía desde jul-2026). El análisis tiene que separarlas.
+![Línea de tiempo](docs/casos/img/caso1-linea-de-tiempo.png)
 
-### Lo que muestran los datos
-
-Corriendo el SQL real del pipeline con Spark local sobre los datos simulados (`scripts/local_lakehouse.py`):
-la mora oficial pasa de **5,3 % (jul) a 9,6 % (hoy)**; las cosechas de la política v2 son peores **al mismo mes
-en libros**; desde septiembre aparecen los débitos rechazados por error del banco; y gastronomía tiene la mora
-más alta. La línea punteada es la "mora" que daba Genie contando préstamos (incidente #6).
-
-![Análisis local](docs/capturas/11-analisis-local.png)
+| Pregunta ambigua | Respuesta |
+|---|---|
+| [¿Cuál es la mora?](docs/casos/02-cual-es-la-mora.md) | 5 definiciones dan de 6,1 % a 13,2 %; la oficial (saldo +30 días) es 9,2 % |
+| [¿Conviene prestarle a scores bajos?](docs/casos/03-conviene-aprobar-scores-bajos.md) | debajo de 540 se pierde plata con fondeo a BADLAR real → score mínimo 540 |
+| [¿Es el banco o los clientes?](docs/casos/04-banco-o-clientes.md) | no es el banco: son clientes sin fondos, que casi no se recuperan solos |
+| [¿Las promesas sirven?](docs/casos/05-sirven-las-promesas.md) | predicen el pago, pero no prueban causa → experimento |
+| [¿Cuánto vamos a perder?](docs/casos/06-cuanto-vamos-a-perder.md) | ≈ 13,8 % del saldo a 6 meses (matrices de transición) |
+| [¿La lista de cobranza sirve?](docs/casos/07-la-lista-de-cobranza-sirve.md) | el top 20 % trae el 37,6 % del cobro; la probabilidad ordena mal en el medio |
+| [¿Es la economía?](docs/casos/08-es-la-economia.md) | entre rubros no hay relación con la actividad real; suma ~0,4 puntos |
 
 ---
 
@@ -82,8 +88,8 @@ flowchart LR
   QA --> GD[Genie DataOps<br/>system tables + UC functions]
 ```
 
-Diez diagramas Excalidraw editables (general, ingesta, medallion, snapshot y métricas, Genie e IA, CI/CD,
-gobierno, incidentes, modelo de datos y orquestación): [`docs/arquitectura/`](docs/arquitectura/).
+Once diagramas Excalidraw editables (general, ingesta, medallion, snapshot y métricas, Genie e IA, CI/CD,
+gobierno, incidentes, modelo de datos, orquestación y casos con escenario ciego): [`docs/arquitectura/`](docs/arquitectura/).
 
 | Ingesta | Medallion |
 |---|---|
@@ -109,7 +115,9 @@ gobierno, incidentes, modelo de datos y orquestación): [`docs/arquitectura/`](d
 
 - **Fuentes vivas**: `generators/live.py` hace que la empresa funcione cada 5 minutos (originaciones, débitos,
   rechazos, reversos, gestiones del call center, cambios de datos de clientes).
-- **Historia con señal**: 16 meses de historia simulada donde la mora sube por tres causas distintas.
+- **Historia con señal**: 16 meses de historia donde la mora sube por causas internas (fijas en modo `historia`,
+  sorteadas y selladas en modo `ciego`) más la economía real de Argentina.
+- **Una fuente real**: series públicas de INDEC y BCRA (inflación, salarios, actividad por sector, tasas).
 - **6 incidentes de producción provocados** con scripts, cada uno con ticket de negocio, detección, fix con test,
   reproceso y [postmortem](docs/postmortems/).
 - **Dev y prod separados**: catálogos `andes_credito_dev` / `andes_credito_prod`, deploy por CI/CD con aprobación manual a prod.
@@ -160,11 +168,11 @@ respuesta correcta. `scripts/deploy_genie.py` los despliega y `scripts/genie_eva
 │   ├── genie/                   # Genie Agents como código
 │   └── dashboards/              # dashboard AI/BI (generado por scripts/build_dashboard.py)
 ├── source_apis/                 # API de la empresa (FastAPI): cobranzas, buró, webhooks, caos
-├── generators/                  # simulador de la empresa (seed + live) y chaos/ (incidentes)
+├── generators/                  # simulador (seed + live), escenario.py (historia / ciego sellado), data/macro_real.json (INDEC+BCRA), chaos/
 ├── infra/                       # Postgres DDL, scripts de Azure (deploy / destroy)
 ├── scripts/                     # Genie deploy/eval, tickets, dashboard, diagramas (kit de íconos), capturas, análisis local
 ├── tests/                       # unitarios, SQL con Spark local, integración con Postgres, bundle
-├── docs/                        # arquitectura, contratos, runbooks, postmortems, guía de entrevista
+├── docs/                        # objetivo, casos, accesos, arquitectura, contratos, runbooks, postmortems, entrevista
 └── .github/workflows/           # ci.yml (lint + tests + validate) · deploy.yml (dev auto, prod con aprobación)
 ```
 

@@ -37,8 +37,13 @@ Lo que más aprendí:
 3️⃣ Sacar capturas de lo que hacés también es testear: una captura me mostró que el cliente pedía un token
 OAuth nuevo en cada request. Ahora hay un test para eso.
 
-Y los datos cuentan la historia: las cosechas de la política nueva son peores al mismo mes en libros, un banco
-empezó a rechazar débitos por error de archivo y gastronomía es el rubro más golpeado.
+🎲 Y para que no sea "datos inventados con respuesta conocida": el simulador sorteó en secreto qué le pasó a la
+empresa y guardó la respuesta con un hash. La resolví solo con los datos, como en una empresa real: acerté las dos
+causas (política de crédito más laxa y recorte del call center), con fechas y valores exactos, y descarté cuatro
+hipótesis con evidencia. También documenté en qué me equivoqué: no separé la maduración natural de una cartera joven.
+
+🇦🇷 Una parte del riesgo sale de datos reales de INDEC y BCRA (salario real, actividad por sector, BADLAR).
+Spoiler: la economía explicaba mucho menos de lo que todos suponían.
 
 Repo con código, diagramas, tests y postmortems 👉 github.com/MauricioGarcia98/Andes-credito
 
@@ -49,12 +54,12 @@ Repo con código, diagramas, tests y postmortems 👉 github.com/MauricioGarcia9
 ## Imágenes sugeridas (carrusel, en este orden)
 
 1. `docs/arquitectura/img/01-general.png` — la arquitectura completa
-2. `docs/capturas/11-analisis-local.png` — la historia que cuentan los datos
-3. `docs/arquitectura/img/03-medallion.png` — todas las tablas y sus técnicas
-4. `docs/arquitectura/img/08-incidentes.png` — el ciclo de incidentes
-5. `docs/capturas/06-chaos-paginacion.png` — una falla detectada en vivo
-6. `docs/arquitectura/img/05-genie-e-ia.png` — Genie + evaluación
-7. `docs/capturas/10-tests.png` — 52 tests en verde
+2. `docs/casos/img/caso1-linea-de-tiempo.png` — el análisis "detective" del escenario ciego
+3. `docs/casos/img/caso3-margen-score.png` — una decisión con plata: el score mínimo rentable
+4. `docs/arquitectura/img/11-casos-y-escenario-ciego.png` — cómo se garantizó que el análisis no estuviera "arreglado"
+5. `docs/arquitectura/img/03-medallion.png` — todas las tablas y sus técnicas
+6. `docs/arquitectura/img/08-incidentes.png` — el ciclo de incidentes
+7. `docs/arquitectura/img/05-genie-e-ia.png` — Genie + evaluación
 
 > Cuando el bundle esté desplegado en Databricks, sumá capturas del pipeline, del dashboard y de Genie
 > respondiendo (antes y después del incidente #6): son las que más interacción generan.

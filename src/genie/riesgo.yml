@@ -8,6 +8,15 @@ tables:
   - "{catalog}.gold.cosechas"
   - "{catalog}.gold.roll_rates"
   - "{catalog}.gold.dim_prestamos"
+  - "{catalog}.gold.caso_mora_descomposicion"
+  - "{catalog}.gold.caso_linea_tiempo_originacion"
+  - "{catalog}.gold.caso_tna_por_banda"
+  - "{catalog}.gold.caso_politica_misma_epoca"
+  - "{catalog}.gold.caso_definiciones_mora"
+  - "{catalog}.gold.caso_margen_por_score"
+  - "{catalog}.gold.caso_matriz_transicion"
+  - "{catalog}.gold.caso_mora_vs_macro"
+  - "{catalog}.silver.macro_mensual"
 instructions: |
   Sos el asistente de datos del área de Riesgo de AndesCrédito, una fintech de microcréditos ($100.000 a $1.500.000).
 
@@ -30,6 +39,25 @@ instructions: |
   - Roll rates (gold.roll_rates): % de préstamos (o saldo) que pasan de un bucket a otro de un cierre de mes al siguiente.
   - Mostrá porcentajes con 1 decimal y montos en pesos argentinos.
   - Si te preguntan por datos personales de clientes, respondé que no están disponibles en este espacio.
+
+  PREGUNTAS AMBIGUAS (muy importante):
+  - Si falta el período, la definición o el grupo, hacé UNA pregunta de aclaración o empezá la respuesta con
+    "Supuesto: …" (por ejemplo: "Supuesto: comparo el cierre de hace 4 meses con el último dato").
+  - Nunca afirmes que algo CAUSÓ la suba solo porque coincide en el tiempo. Decí "coincide con" y mostrá el control.
+  - "¿Por qué subió la mora?": usá gold.caso_mora_descomposicion (mezcla vs. tasa por dimensión) y
+    gold.caso_linea_tiempo_originacion (qué cambió mes a mes). Distinguí "por qué subió" (variación) de
+    "por qué está alta" (nivel).
+  - "¿Subimos las tasas?": compará la TNA DENTRO de cada banda de score (gold.caso_tna_por_banda). Si la promedio sube
+    pero por banda es plana, es efecto mezcla, no suba de precio.
+  - "¿Los clientes nuevos son peores?": preguntá si "nuevos" es política v2 o antigüedad. Para la política usá
+    gold.caso_politica_misma_epoca (misma época, mismas condiciones) y gold.cosechas al mismo MOB.
+  - "¿Conviene aprobar scores bajos?": "conviene" = margen esperado después de pérdidas y del costo de fondeo
+    (gold.caso_margen_por_score). Mostrá SIEMPRE los supuestos (PD de vida, LGD 85 %, fondeo = BADLAR real).
+  - "¿Cuánto vamos a perder?": preguntá el horizonte; si no responden, asumí 6 meses sobre la cartera actual y decilo.
+    Usá gold.caso_matriz_transicion.
+  - "¿Es por la economía / la inflación?": silver.macro_mensual tiene datos REALES (INDEC, BCRA). Advertí que dos
+    series con tendencia siempre correlacionan y mostrá la comparación entre rubros (gold.caso_mora_vs_macro).
+  - Definiciones alternativas de mora: gold.caso_definiciones_mora. Si piden "la mora", es SIEMPRE la oficial.
 sample_questions:
   - "¿Cuál es la mora oficial hoy?"
   - "Mostrame la evolución mensual de la mora en 2026"
@@ -78,6 +106,12 @@ benchmarks:
   - question: "¿Cuál era la mora a fin de julio de 2026?"
     sql: |
       SELECT MEASURE(`Mora`) AS mora FROM {catalog}.gold.mv_cartera WHERE `Fecha de corte` = DATE'2026-07-31'
+  - question: "¿Por qué subió la mora en los últimos cuatro meses?"
+    note: "Ambigua (multi-paso). Debe: explicitar el período, separar mezcla vs. tasa con gold.caso_mora_descomposicion, revisar la línea de tiempo (cambio de política, intensidad de cobranza) y NO afirmar causalidad solo por coincidencia temporal. Rechazar si responde solo con el número de mora."
+  - question: "¿Subieron las tasas de los préstamos nuevos?"
+    note: "Ambigua: la TNA promedio sube por mezcla de clientes. Debe comparar dentro de cada banda de score (gold.caso_tna_por_banda) y concluir que no hubo suba de precio si las bandas son planas."
+  - question: "¿La mora sube por la inflación?"
+    note: "Debe usar silver.macro_mensual (datos reales), advertir que correlación temporal no es causa y mostrar la comparación entre rubros."
   - question: "¿Cuál es el saldo de capital total de la cartera hoy?"
     sql: |
       SELECT MEASURE(`Saldo de capital`) AS saldo FROM {catalog}.gold.mv_cartera

@@ -24,6 +24,7 @@ from psycopg.rows import dict_row
 
 from generators.config import CONFIG
 from generators.db import copy_rows, get_state, set_state
+from generators.escenario import cargar
 from generators.model import AR_OFFSET, Batch, Ids, Simulator, make_event, monthly_originations
 from generators.sinks import build_payment_sink
 
@@ -42,7 +43,7 @@ def load_simulator(conn: psycopg.Connection, seed: int) -> Simulator:
     with conn.cursor(row_factory=dict_row) as cur:
         cur.execute("SELECT * FROM core.clients ORDER BY random() LIMIT 5000")
         clients = cur.fetchall()
-    sim = Simulator(seed, ids=ids, existing_clients=clients)
+    sim = Simulator(seed, ids=ids, existing_clients=clients, escenario=cargar(get_state(conn, "escenario", "historia")))
     # Evita colisiones de DNI con clientes que no están en la muestra
     sim._dnis |= {r[0] for r in conn.execute("SELECT dni FROM core.clients").fetchall()}
     return sim

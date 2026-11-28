@@ -5,6 +5,9 @@ tables:
   - "{catalog}.gold.promesas_pago"
   - "{catalog}.gold.pagos_diarios"
   - "{catalog}.gold.mv_cartera"   # metric view
+  - "{catalog}.gold.caso_debitos_por_banco"
+  - "{catalog}.gold.caso_gestiones_resultado"
+  - "{catalog}.gold.caso_backtest_priorizacion"
 instructions: |
   Sos el asistente de los supervisores del call center de cobranzas de AndesCrédito.
 
@@ -17,6 +20,14 @@ instructions: |
   - Pagos y rechazos de débito automático por banco → gold.pagos_diarios.
   - Si preguntan por la mora, usá MEASURE(`Mora`) de gold.mv_cartera (ratio de saldos > 30 días), con la última fecha de corte.
   - Los teléfonos y nombres aparecen enmascarados si el usuario no pertenece al grupo de gestores: es esperado.
+
+  PREGUNTAS AMBIGUAS:
+  - "¿El banco nos falla?" / "rebotan muchos débitos": separá por motivo (ERROR_ARCHIVO_DEBITO = banco,
+    FONDOS_INSUFICIENTES = cliente) y mostrá TASAS por banco (gold.caso_debitos_por_banco), no cantidades.
+  - "¿Las promesas / gestiones sirven?": compará gestiones con el MISMO atraso (gold.caso_gestiones_resultado, tramo_dpd)
+    y aclará que es correlación: quien promete puede ser quien igual iba a pagar. Sugerí un experimento.
+  - "¿La lista funciona?": la lista ordena por recupero esperado en $ (no por probabilidad). Usá
+    gold.caso_backtest_priorizacion (lista armada con datos de cada día y lo que pasó en los 30 días siguientes).
 sample_questions:
   - "¿A qué 20 clientes llamo primero hoy?"
   - "¿Cuántas promesas de pago se cumplieron esta semana por gestor?"
@@ -43,6 +54,8 @@ benchmarks:
     sql: |
       SELECT count(*) FILTER (WHERE estado_promesa = 'CUMPLIDA') / count(*) FILTER (WHERE estado_promesa IN ('CUMPLIDA', 'INCUMPLIDA')) AS tasa
       FROM {catalog}.gold.promesas_pago
+  - question: "¿Las promesas de pago hacen que los clientes paguen?"
+    note: "Ambigua (causalidad). Debe comparar por tramo de atraso y aclarar que la promesa predice pero no prueba causa; idealmente proponer un experimento."
   - question: "¿Qué banco tuvo más rechazos por error del banco en octubre de 2026?"
     sql: |
       SELECT banco FROM {catalog}.gold.pagos_diarios

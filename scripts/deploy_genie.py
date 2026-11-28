@@ -56,7 +56,7 @@ def build_serialized_space(cfg: dict, broken: bool = False) -> dict:
     bms = []
     for b in cfg.get("benchmarks", []):
         q = {"id": hid("bm", b["question"]), "question": [b["question"]],
-             "answer": [{"format": "SQL", "content": [b["sql"].strip()]}]}
+             "answer": [{"format": "SQL", "content": [b["sql"].strip()] if b.get("sql") else []}]}
         if b.get("note"):
             q["evaluation_note"] = [b["note"]]
         bms.append(q)

@@ -46,6 +46,19 @@ curl -s localhost:8000/buro/v1/informes/30123456 -H "X-API-Key: dev-bureau-key"
 psql "$PG_DSN" -c "SELECT status, count(*) FROM core.loans GROUP BY 1"
 ```
 
+### 2b. Escenario ciego (los casos de negocio)
+
+```bash
+python scripts/fetch_public_data.py              # actualiza los datos reales (INDEC + BCRA)
+python -m generators.seed --reset --escenario ciego   # sortea y sella qué le pasó a la empresa
+python src/jobs/extract_core.py --landing-root data/landing
+python src/jobs/extract_collections.py --landing-root data/landing
+python scripts/casos/analizar.py                 # vistas gold.caso_* con Spark local → docs/casos/
+# analizar y commitear conclusiones ANTES de:
+python -m generators.escenario revelar
+python scripts/casos/contrafactual.py            # cuánto aportó realmente cada causa
+```
+
 ## 3. Core en Neon
 
 1. En console.neon.tech: **New project** → nombre `andes-credito`, región más cercana (AWS São Paulo).

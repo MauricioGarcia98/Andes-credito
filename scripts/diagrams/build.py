@@ -28,7 +28,7 @@ def general():
                 "Fintech de microcréditos: de los sistemas de la empresa a las decisiones del directorio")
     x = 42
     for s, th in [("~35.000 préstamos activos", "blue"), ("mora 6 % → 9 % en 4 meses", "red"),
-                  ("5 fuentes vivas", "yellow"), ("6 incidentes de producción", "orange"),
+                  ("5 fuentes simuladas + datos reales INDEC/BCRA", "yellow"), ("6 incidentes de producción", "orange"),
                   ("3 Genie Agents", "violet"), ("dev + prod con CI/CD", "green")]:
         x += d.chip(x, 112, s, th, size=16, h=34) + 14
 
@@ -702,6 +702,79 @@ def orquestacion():
     d.note(1510, 960, 820, 120, "Cuándo usarlo:\n• un reverso o un borrado más viejo que la ventana de 7 días\n"
            "• un cambio en la regla de días de atraso → desde 2025-08-01\n• después de arreglar un incidente (paso 7 del ciclo)", "violet")
     d.footer(40, 1190)
+    return d
+
+
+# =============================================================================== 11 casos
+@diagram
+def casos():
+    d = Diagram("11-casos-y-escenario-ciego", "Casos de negocio, escenario ciego y datos reales",
+                "Cómo se garantiza que las respuestas no estén 'arregladas' por quien inventó los datos")
+    # Escenario ciego
+    d.zone(40, 140, 1140, 560, "1 · Escenario ciego", "violet", "lock", "nadie sabe la respuesta hasta el final")
+    cat = d.card(70, 230, 330, 300, "Catálogo de causas", "política más laxa\nfalla de débito de un banco\nsuba de tasa\n"
+                 "recorte de cobranzas\nfraude por un partner\nmás préstamos a 18 meses", "gray", "doc", body_size=15)
+    sor = d.card(450, 230, 300, 130, "Sorteo secreto", "2 a 4 causas, fechas\ny fuerzas al azar", "violet", "sparkle")
+    sel = d.card(450, 400, 300, 130, "Sello SHA-256", "se publica solo el hash\n(el detalle queda fuera del repo)", "violet",
+                 "lock")
+    sim = d.card(800, 230, 350, 130, "Simulador de la empresa", "16 meses de préstamos, pagos,\ngestiones y rechazos", "blue",
+                 "gear")
+    rev = d.card(800, 400, 350, 130, "Revelar al final", "python -m generators.escenario revelar\n(el hash tiene que coincidir)",
+                 "red", "check", mono_body=False)
+    d.arrow(start=cat, end=sor, stroke=C["gray"])
+    d.arrow(start=sor, end=sim, stroke=C["violet"])
+    d.arrow(start=sor, end=sel, stroke=C["violet"])
+    d.arrow(start=sel, end=rev, stroke=C["violet"], dashed=True)
+    d.note(70, 570, 1080, 100, "Las conclusiones del análisis se commitean ANTES de revelar: el historial de git es la prueba.\n"
+           "Resultado: 2 de 2 causas, fechas y parámetros exactos · 4 de 4 descartes · error: no separó la maduración de la cartera.",
+           "violet", size=16)
+
+    # Datos reales
+    d.zone(1220, 140, 1140, 560, "2 · Datos reales de Argentina", "cyan", "bank", "la única fuente no simulada")
+    ind = d.card(1250, 230, 330, 140, "INDEC (datos.gob.ar)", "IPC · índice de salarios\nEMAE por sector", "cyan", "chart")
+    bcra = d.card(1250, 420, 330, 140, "BCRA (API pública)", "BADLAR · préstamos personales\ninflación · tipo de cambio",
+                  "cyan", "bank")
+    mac = d.card(1640, 230, 330, 140, "Riesgo por rubro", "actividad del sector y salario\nreal mueven la mora simulada",
+                 "orange", "bolt")
+    sil = d.card(1640, 420, 330, 140, "silver.macro_mensual", "en el lakehouse, para cruzar\ncon la mora y para Genie", "silver",
+                 "table")
+    hall = d.card(2020, 230, 310, 330, "Lo que dicen", "• salario real: de +14 %\n  (2025) a −3 % (2026)\n"
+                  "• comercio e industria\n  caen; gastronomía crece\n• BADLAR 22,4 % =\n  costo de fondeo (caso 3)",
+                  "yellow", "search", body_size=15)
+    d.arrow(start=ind, end=mac, stroke=C["cyan"])
+    d.arrow(start=ind, end=sil, stroke=C["cyan"])
+    d.arrow(start=bcra, end=sil, stroke=C["cyan"])
+    d.arrow(start=mac, end=hall, stroke=C["gray"], dashed=True)
+    d.note(1250, 600, 1080, 70, "Snapshot versionado en generators/data/macro_real.json (reproducible) + job extract_public_data en vivo.",
+           "cyan", size=16)
+
+    # Método
+    d.zone(40, 740, 2320, 330, "3 · Método de cada caso (como en una empresa)", "green", "check")
+    steps = [("Pregunta", "como llega:\nvaga y urgente", "person"), ("Ambigüedad", "¿qué período, qué\ndefinición, qué grupo?", "warning"),
+             ("Aclarar", "preguntas al área\ny supuestos", "headset"), ("Definir", "una definición\nescrita y con dueño", "doc"),
+             ("Analizar", "vistas gold.caso_*\n+ controles de mezcla", "table"), ("Decidir", "qué hace la empresa\ny cuánta plata", "coin"),
+             ("Genie", "qué debe responder\n+ benchmark en CI", "robot")]
+    prev = None
+    for i, (t, b, ic) in enumerate(steps):
+        cid = d.card(70 + i * 325, 840, 295, 130, t, b, "green" if i not in (1, 6) else ("orange" if i == 1 else "violet"), ic,
+                     body_size=14, icon_size=44)
+        if prev:
+            d.arrow(start=prev, end=cid, stroke=C["green"], sw=3)
+        prev = cid
+    d.text(70, 1000, "8 casos: ¿por qué subió la mora? · ¿cuál es la mora? · ¿conviene prestar a scores bajos? · ¿banco o clientes? · "
+           "¿sirven las promesas? · ¿cuánto vamos a perder? · ¿sirve la lista? · ¿es la economía?", 16, C["gray"])
+
+    # Laboratorio
+    d.zone(40, 1110, 2320, 260, "4 · Verdad de laboratorio: aporte real de cada causa (contrafactuales con la misma semilla)",
+           "red", "search")
+    x = 70
+    for s_, th in [("mora real: 5,4 % → 9,2 %", "gray"), ("sin recorte de cobranzas: −0,9 pts hoy", "pink"),
+                   ("sin política laxa: −0,65 pts hoy / −1,2 de la suba", "violet"), ("sin economía real: −0,4 pts hoy", "cyan"),
+                   ("sin causas internas: igual sube 2,3 (maduración)", "orange")]:
+        x += d.chip(x, 1210, s_, th, size=17, h=48) + 22
+    d.text(70, 1290, "Lección: '¿cuánto explica cada causa?' depende de si se pregunta por la suba o por el nivel; "
+           "y una cartera joven sube de mora aunque no pase nada.", 17, C["red"], HAND)
+    d.footer(40, 1400)
     return d
 
 

@@ -51,6 +51,64 @@
 
 ---
 
-## Parte B · Revelación
+## Parte B · Revelación (después de commitear la Parte A)
 
-> Se completa al correr `python -m generators.escenario revelar` (después de commitear la Parte A).
+```
+$ python -m generators.escenario revelar
+sello publicado : 5cb5879460d44cd2a7473dbc8d8e741df9b4f15ea55d6f4b3b77ae035886d93a
+sello recalculado: 5cb5879460d44cd2a7473dbc8d8e741df9b4f15ea55d6f4b3b77ae035886d93a  → COINCIDE ✓
+
+Escenario sorteado (2 causas internas):
+  • recorte_cobranzas    desde 2026-02-01   {'mult_cura': 0.35, 'dias_entre_gestiones': 15}
+  • politica_laxa        desde 2026-04-01   {'score_minimo': 500, 'monto_maximo': 1200000, 'mult_riesgo': 1.16}
++ siempre: economía real (EMAE por rubro y salario real, INDEC)
+```
+
+### ¿Qué tan bien le fue al análisis?
+
+| | Predicción (Parte A) | Realidad | |
+|---|---|---|---|
+| Causas presentes | política laxa + recorte de cobranzas | política laxa + recorte de cobranzas | ✅ 2 de 2 |
+| Fechas | abr-2026 y feb-2026 | 2026-04-01 y 2026-02-01 | ✅ exactas |
+| Score mínimo / monto máximo | 500 / $1.200.000 | 500 / $1.200.000 | ✅ exactos |
+| Causas descartadas | banco, tasa, fraude, plazos | ninguna de esas estaba | ✅ 4 de 4 |
+| Efecto de la política sobre los que también entraban con v1 | no se vio (se usaron como control) | también empeoraron ×1,16 | ⚠️ el control estaba contaminado |
+| Peso de cada causa | ver abajo | ver abajo | ⚠️ parcial |
+
+### La verdad de laboratorio: contrafactuales
+
+Como la empresa es simulada, se puede hacer lo que en la vida real es imposible: volver a correr la misma empresa,
+con la misma semilla, **sacando una causa por vez** (`scripts/casos/contrafactual.py`, escala 0,5).
+
+| Variante | Mora 31/07 | Mora 27/11 | Suba |
+|---|---|---|---|
+| Escenario real | 5,44 % | 9,18 % | +3,74 |
+| Sin recorte de cobranzas | 5,12 % | 8,28 % | +3,16 |
+| Sin política laxa | 5,97 % | 8,53 % | +2,56 |
+| Sin causas internas (solo economía y maduración) | 5,60 % | 7,91 % | +2,31 |
+| Sin economía real (macro neutra) | 5,18 % | 8,76 % | +3,58 |
+
+| Causa | Estimación del análisis | Real (aporte a la mora de hoy) | Real (aporte a la suba) |
+|---|---|---|---|
+| Recorte de cobranzas | ≈ 1 punto | **0,9** | 0,6 |
+| Política laxa | ≈ 1,5-2 puntos | **0,65** | **1,2** |
+| Economía real | bajo-medio, no medible | **0,4** | 0,2 |
+| Maduración de una cartera joven | "parte de la política" | — | **≈ 2,1** (sube 2,3 sin causas internas; 0,2 de eso es economía) |
+
+### Lo que aprendimos (y por qué esto es "como en una empresa")
+
+1. **Encontrar las causas fue posible solo con datos**: las dos causas, sus fechas y sus parámetros salieron de la
+   línea de tiempo y de los controles de mezcla. El dashboard de mora solo no lo mostraba.
+2. **"¿Cuánto explica cada causa?" depende de la pregunta**: la política explica 1,2 puntos de la *suba* pero solo
+   0,65 del *nivel* de hoy, porque en julio los préstamos nuevos "diluían" la mora (eran muchos y todavía no
+   habían tenido tiempo de atrasarse). Por eso en el caso 1 lo primero es aclarar la pregunta.
+3. **El error más grande fue no modelar la maduración**: una cartera que arrancó en agosto de 2025 sube de mora
+   aunque no pase nada, porque los préstamos van llegando a la edad en que aparecen los atrasos. En una empresa
+   real se resuelve con **curvas de cosecha de referencia** (cómo madura una cosecha "normal") y comparando
+   contra esa curva, no contra el mes anterior.
+4. **Los grupos de control también pueden estar contaminados**: los clientes v2 con score ≥ 580 parecían un buen
+   control, pero la política nueva también les subió el monto y el riesgo.
+5. **La economía real no se puede separar con 16 meses de historia de una sola empresa**: hace falta un grupo de
+   control externo (por ejemplo, la mora del sistema financiero por tipo de crédito que publica el BCRA).
+
+> Nota: los contrafactuales son una sola corrida por variante; el ruido aleatorio es de ±0,2 puntos aproximadamente.

@@ -78,6 +78,10 @@ if __name__ == "__main__":
         if not space_id:
             raise SystemExit(f"No existe el agente {cfg['title']}: corré scripts/deploy_genie.py")
         for b in cfg.get("benchmarks", []):
+            if not b.get("sql"):
+                # pregunta ambigua sin respuesta única: se evalúa a mano con evaluation_note (modo agente)
+                print(f"[MANUAL] {name}: {b['question']} → criterio: {b.get('note', '')}")
+                continue
             expected = first_cell(run_sql(w, a.warehouse_id, b["sql"]))
             gen_sql, data = ask(w, space_id, b["question"])
             observed = first_cell(data)

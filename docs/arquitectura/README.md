@@ -1,6 +1,6 @@
 # Arquitectura y diseño
 
-Diez diagramas Excalidraw **editables** (abrí cualquier `.excalidraw` en [excalidraw.com](https://excalidraw.com)
+Once diagramas Excalidraw **editables** (abrí cualquier `.excalidraw` en [excalidraw.com](https://excalidraw.com)
 o con la extensión de VS Code). Los íconos están dibujados con primitivas de Excalidraw, así que todo se puede
 mover y editar.
 
@@ -19,6 +19,7 @@ Se generan con código: `python scripts/diagrams/build.py && node scripts/render
 | 08 | [Incidentes](img/08-incidentes.png) | El ciclo de 8 pasos y los 6 incidentes provocados |
 | 09 | [Modelo de datos](img/09-modelo-de-datos.png) | Entidades del core, eventos, snapshot y Metric View |
 | 10 | [Orquestación](img/10-orquestacion.png) | Los 3 jobs y sus dependencias |
+| 11 | [Casos, escenario ciego y datos reales](img/11-casos-y-escenario-ciego.png) | Cómo se garantiza que el análisis no esté "arreglado" y el método de cada caso |
 
 ## 01 · General
 ![](img/01-general.png)
@@ -40,3 +41,5 @@ Se generan con código: `python scripts/diagrams/build.py && node scripts/render
 ![](img/09-modelo-de-datos.png)
 ## 10 · Orquestación
 ![](img/10-orquestacion.png)
+## 11 · Casos, escenario ciego y datos reales
+![](img/11-casos-y-escenario-ciego.png)

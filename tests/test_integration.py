@@ -164,3 +164,23 @@ def test_dashboard_y_genie_usan_tablas_que_existen():
     for name in ["portfolio_snapshot", "cosechas", "pagos_diarios", "priorizacion_cobranza", "roll_rates",
                  "promesas_pago", "costos_buro_diario", "mv_cartera", "dim_prestamos", "conciliacion_core"]:
         assert name in sql, name
+
+
+def test_originacion_en_vivo_en_horario_comercial(env):
+    """Bug real: las originaciones en vivo (solo de 8 a 21 hs) dejaban el plan sin banderas y fallaba el COPY."""
+    import psycopg
+
+    from generators import live
+    from generators.escenario import historia
+    from generators.model import AR_OFFSET
+
+    with psycopg.connect(env["dsn"]) as conn:
+        sim = live.load_simulator(conn, 7)
+        sim.esc = historia()
+        now = datetime(2026, 11, 20, 15, tzinfo=UTC) + AR_OFFSET
+        n = live.originate(conn, sim, now - timedelta(hours=6), now, scale=0.05)
+        conn.commit()
+        assert n > 0
+        pend = conn.execute("SELECT count(*) FROM sim.payment_plan WHERE NOT pay_done AND loan_id IN "
+                            "(SELECT loan_id FROM core.loans ORDER BY loan_id DESC LIMIT %s)", (n,)).fetchone()[0]
+        assert pend > 0

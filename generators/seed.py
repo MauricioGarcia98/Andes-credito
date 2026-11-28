@@ -20,6 +20,7 @@ import psycopg
 
 from generators.config import CONFIG
 from generators.db import apply_schema, copy_rows, set_state
+from generators.escenario import historia, sellar, sortear
 from generators.model import (
     AR_OFFSET,
     COLLECTORS,
@@ -37,8 +38,8 @@ log = logging.getLogger("seed")
 TEAMS = ["Temprana (1-30)", "Media (31-90)", "Tardía (90+)"]
 
 
-def simulate(now: datetime, scale: float, seed: int) -> tuple[Simulator, Batch]:
-    sim = Simulator(seed)
+def simulate(now: datetime, scale: float, seed: int, escenario=None) -> tuple[Simulator, Batch]:
+    sim = Simulator(seed, escenario=escenario)
     batch = Batch()
     d = CONFIG.start_date
     today = (now - AR_OFFSET).date()
@@ -59,6 +60,8 @@ def main() -> None:
     ap.add_argument("--scale", type=float, default=CONFIG.scale)
     ap.add_argument("--duplicate-rate", type=float, default=0.01, help="duplicados naturales en el export histórico")
     ap.add_argument("--now", help="fecha/hora de corte ISO (default: ahora)")
+    ap.add_argument("--escenario", choices=["historia", "ciego"], default="historia",
+                    help="historia = causas conocidas; ciego = se sortean en secreto y se sellan (ver generators/escenario.py)")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
@@ -66,7 +69,13 @@ def main() -> None:
     if now.tzinfo is None:
         now = now.replace(tzinfo=UTC)
     t0 = time.time()
-    sim, batch = simulate(now, args.scale, CONFIG.seed)
+    if args.escenario == "ciego":
+        esc = sortear()
+        log.info("escenario CIEGO sorteado y sellado: sha256=%s (detalle en data/, no mirar hasta el final)", sellar(esc))
+        seed = esc.semilla % (2**31)
+    else:
+        esc, seed = historia(), CONFIG.seed
+    sim, batch = simulate(now, args.scale, seed, esc)
     log.info("simulados %s préstamos, %s cuotas en %.1fs", len(batch.loans), len(batch.installments), time.time() - t0)
 
     # Estado del core a "now" + eventos históricos del procesador
@@ -116,6 +125,7 @@ def main() -> None:
             log.info("COPY %s: %s filas", table, copy_rows(conn, table, rows))
         set_state(conn, "last_tick", now.isoformat())
         set_state(conn, "chaos.duplicate_rate", "0.02")
+        set_state(conn, "escenario", esc.modo)
         conn.commit()
 
     writer = make_writer(CONFIG.landing_target)

@@ -1,20 +1,15 @@
 """Modelo de negocio simulado de AndesCrédito.
 
-Todo lo que pasa en la "empresa" sale de acá: solicitudes, aprobaciones,
-cronogramas, si una cuota se paga (y cuándo), rechazos de débito, reversos y
-gestiones de cobranza.
+Todo lo que pasa en la "empresa" sale de acá: solicitudes, aprobaciones, cronogramas, si una cuota se paga
+(y cuándo), rechazos de débito, reversos y gestiones de cobranza.
 
-La historia que los datos cuentan (y que el análisis tiene que descubrir):
+¿Qué hace subir la mora? Dos fuerzas que el análisis tiene que separar:
 
-1. **Originación más laxa**: desde 2026-06 rige la política ``v2`` que aprueba
-   scores desde 480 (antes 580) y montos más altos. Las cosechas de jun-2026 en
-   adelante se deterioran más rápido.
-2. **Canal de cobro que falla**: desde 2026-09 el débito automático de
-   "Banco del Plata" rechaza ~15 % de los débitos con ``ERROR_ARCHIVO_DEBITO``.
-   La mitad de esos clientes paga después por transferencia; el resto entra en mora.
-3. **Segmento golpeado**: gastronomía empeora desde 2026-07.
-
-Resultado esperado: la mora oficial pasa de ~6 % a ~9 % en los últimos 4 meses.
+1. **La economía real** (no la controla nadie): el riesgo mensual de cada cliente se multiplica según la
+   actividad real de su rubro (EMAE sectorial de INDEC, interanual, suavizado 3 meses y con 2 meses de rezago) y el
+   salario real (salarios privados / IPC). Datos en ``generators/data/macro_real.json``.
+2. **Lo que pasó adentro de la empresa** (``generators/escenario.py``): en modo ``historia`` es un escenario fijo
+   y documentado; en modo ``ciego`` se sortea en secreto y se revela al final del análisis.
 """
 
 from __future__ import annotations
@@ -24,19 +19,18 @@ import random
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, time, timedelta
 from decimal import ROUND_HALF_EVEN, Decimal
+from pathlib import Path
 
 from faker import Faker
 
+from generators.escenario import Escenario, cargar
 from source_apis.app.bureau_model import bureau_score
 
 CENT = Decimal("0.01")
 AR_OFFSET = timedelta(hours=3)  # Argentina = UTC-3
 
-POLICY_V2_FROM = date(2026, 6, 1)
-BANK_FAILURE_FROM = date(2026, 9, 1)
-GASTRO_SHOCK_FROM = date(2026, 7, 1)
-
-FAILING_BANK = "Banco del Plata"
+MACRO_PATH = Path(__file__).resolve().parent / "data" / "macro_real.json"
+SENS_EMAE, SENS_SALARIO, MACRO_LAG_MESES = 2.5, 3.0, 2
 BANKS = [("Banco Austral", 0.27), ("Banco del Plata", 0.22), ("Banco Pampa", 0.2), ("Banco Cuyo", 0.13),
          ("Billetera Ñandú", 0.18)]
 PROVINCES = [("Buenos Aires", 0.38), ("CABA", 0.17), ("Córdoba", 0.12), ("Santa Fe", 0.1), ("Mendoza", 0.07),
@@ -130,8 +124,41 @@ class Batch:
     actions: list[dict] = field(default_factory=list)
 
 
+class Macro:
+    """Multiplicador de riesgo por rubro y mes a partir de datos reales de INDEC."""
+
+    def __init__(self, path: Path = MACRO_PATH):
+        import json
+
+        d = json.loads(path.read_text(encoding="utf-8"))["drivers"]
+        self.emae = d["emae_yoy"]
+        self.salario = d["salario_real_yoy"]
+        self._cache: dict = {}
+
+    @staticmethod
+    def _smooth(series: dict, month: str, k: int = 3) -> float:
+        keys = sorted(m for m in series if m <= month)
+        vals = [series[m] for m in keys[-k:]]
+        return sum(vals) / len(vals) if vals else 0.0
+
+    def mult(self, activity: str, d: date) -> float:
+        key = (activity, d.year, d.month)
+        if key not in self._cache:
+            y, m = d.year, d.month - MACRO_LAG_MESES
+            while m < 1:
+                y, m = y - 1, m + 12
+            month = f"{y:04d}-{m:02d}"
+            e = self._smooth(self.emae.get(activity, self.emae["SERVICIOS"]), month)
+            w = self._smooth(self.salario, month)
+            self._cache[key] = max(0.5, min(2.5, math.exp(-SENS_EMAE * e - SENS_SALARIO * w)))
+        return self._cache[key]
+
+
 class Simulator:
-    def __init__(self, seed: int, ids: Ids | None = None, existing_clients: list[dict] | None = None):
+    def __init__(self, seed: int, ids: Ids | None = None, existing_clients: list[dict] | None = None,
+                 escenario: Escenario | None = None, macro: Macro | None = None):
+        self.esc = escenario or cargar()
+        self.macro = macro or Macro()
         self.rng = random.Random(seed)
         self.fake = Faker("es_AR")
         Faker.seed(seed)
@@ -175,19 +202,30 @@ class Simulator:
             client = self._new_client(created_at)
             batch.clients.append(client)
 
-        policy = "v2" if d_local >= POLICY_V2_FROM else "v1"
+        esc = self.esc
+        laxa = esc.activo("politica_laxa", d_local)
+        policy = "v2" if laxa else "v1"
         score = max(300, min(900, bureau_score(client["dni"]) + self.rng.randint(-25, 25)))
-        cutoff = 480 if policy == "v2" else 580
-        max_amount = 1_500_000 if policy == "v2" else 1_000_000
+        cutoff = laxa.params["score_minimo"] if laxa else 580
+        max_amount = laxa.params["monto_maximo"] if laxa else 1_000_000
         amount = Decimal(int(math.exp(self.rng.uniform(math.log(100_000), math.log(max_amount))) // 1000 * 1000))
-        term = pick(self.rng, TERMS)
-        approved = score >= cutoff and not (score < cutoff + 40 and self.rng.random() < 0.3)
+        plazos = esc.activo("mezcla_plazos", d_local)
+        if plazos:
+            sh = plazos.params["share_18_meses"]
+            term = pick(self.rng, [(6, (1 - sh) * 0.3), (9, (1 - sh) * 0.25), (12, (1 - sh) * 0.45), (18, sh)])
+        else:
+            term = pick(self.rng, TERMS)
+        fraude = esc.activo("fraude_partner", d_local)
+        share_partner = fraude.params["share_partner"] if fraude else 0.12
+        origin = pick(self.rng, [("APP", 0.82 - share_partner), ("REFERIDO", 0.18), ("PARTNER", share_partner)])
+        is_fraud = bool(fraude and origin == "PARTNER" and self.rng.random() < fraude.params["tasa_fraude"])
+        approved = (score >= cutoff and not (score < cutoff + 40 and self.rng.random() < 0.3)) or is_fraud
         app = {
             "application_id": self.ids.next("application"),
             "client_id": client["client_id"],
             "requested_amount": q(amount),
             "term_months": term,
-            "origin_channel": pick(self.rng, [("APP", 0.7), ("REFERIDO", 0.18), ("PARTNER", 0.12)]),
+            "origin_channel": origin,
             "policy_version": policy,
             "bureau_score": score,
             "decision": "APROBADA" if approved else "RECHAZADA",
@@ -199,7 +237,9 @@ class Simulator:
         if not approved:
             return
 
-        rate = Decimal(str(round(0.62 + (900 - score) / 600 * 0.55 + self.rng.uniform(-0.03, 0.03), 4)))
+        suba = esc.activo("suba_de_tasa", d_local)
+        rate = Decimal(str(round(0.62 + (900 - score) / 600 * 0.55 + self.rng.uniform(-0.03, 0.03)
+                                 + (suba.params["puntos_tna"] if suba else 0), 4)))
         channel = "DEBITO_AUTOMATICO" if self.rng.random() < 0.68 else "TRANSFERENCIA"
         bank = pick(self.rng, BANKS)
         disbursed = d_local + timedelta(days=self.rng.randint(0, 2))
@@ -230,19 +270,27 @@ class Simulator:
             })
             insts.append(row)
         batch.installments.extend(insts)
+        loan["_fraude"] = is_fraud
+        loan["_mult_tasa"] = suba.params["mult_riesgo"] if suba else 1.0
         batch.plan.extend(self.plan_payments(client, app, loan, insts))
+        loan.pop("_fraude")
+        loan.pop("_mult_tasa")
 
     # ------------------------------------------------------------ comportamiento
-    def monthly_default_hazard(self, client: dict, app: dict, d: date) -> float:
+    BASE_HAZARD = 0.0125
+
+    def monthly_default_hazard(self, client: dict, app: dict, d: date, loan: dict | None = None) -> float:
         score = app["bureau_score"]
-        h = 0.0165 * math.exp((640 - score) / 95)
-        if app["policy_version"] == "v2":
-            h *= 1.1  # además de aprobar peores scores, los montos altos estiran la capacidad de pago
-        if client["activity"] == "GASTRONOMIA" and d >= GASTRO_SHOCK_FROM:
-            h *= 1.5
+        h = self.BASE_HAZARD * math.exp((640 - score) / 95)
+        h *= self.macro.mult(client["activity"], d)          # economía real del rubro + salario real
+        laxa = self.esc.get("politica_laxa")
+        if app["policy_version"] == "v2" and laxa:
+            h *= laxa.params["mult_riesgo"]                 # montos altos estiran la capacidad de pago
+        if loan is not None:
+            h *= loan.get("_mult_tasa", 1.0)
         if client["segment"] == "PYME":
             h *= 0.8
-        return min(h, 0.25)
+        return min(h, 0.3)
 
     def plan_payments(self, client: dict, app: dict, loan: dict, insts: list[dict]) -> list[dict]:
         rng = self.rng
@@ -264,10 +312,16 @@ class Simulator:
                 "planned_ts": None,
                 "pay_channel": None,
                 "reverse_ts": None,
+                "attempt_done": False,
+                "pay_done": False,
+                "reverse_done": False,
             }
-            if defaulted_at is None and rng.random() < self.monthly_default_hazard(client, app, due):
+            if loan.get("_fraude") and defaulted_at is None:
+                defaulted_at = due  # fraude: no paga ni la primera cuota y nunca se cura
+            elif defaulted_at is None and rng.random() < self.monthly_default_hazard(client, app, due, loan):
                 defaulted_at = due
-                if rng.random() < 0.25:
+                recorte = self.esc.activo("recorte_cobranzas", due)
+                if rng.random() < 0.25 * (recorte.params["mult_cura"] if recorte else 1.0):
                     cure_at = due + timedelta(days=rng.randint(25, 80))
             debit = loan["collection_channel"] == "DEBITO_AUTOMATICO"
 
@@ -284,11 +338,13 @@ class Simulator:
                 row["planned_ts"] = ar_ts(cure_at, 9 + rng.random() * 10)
                 row["pay_channel"] = "TRANSFERENCIA"
             else:
-                bank_fails = debit and loan["bank"] == FAILING_BANK and due >= BANK_FAILURE_FROM and rng.random() < 0.15
+                falla = self.esc.activo("falla_debito_banco", due)
+                bank_fails = (debit and falla is not None and loan["bank"] == falla.params["banco"]
+                              and rng.random() < falla.params["tasa_rechazo"])
                 if bank_fails:
                     row["attempt_ts"] = ar_ts(due, 6 + rng.random() * 3)
                     row["attempt_reason"] = "ERROR_ARCHIVO_DEBITO"
-                    if rng.random() < 0.5:
+                    if rng.random() < falla.params["tasa_pago_alternativo"]:
                         row["planned_ts"] = ar_ts(due + timedelta(days=rng.randint(2, 25)), 9 + rng.random() * 12)
                         row["pay_channel"] = "TRANSFERENCIA"
                     # si no paga por otra vía, queda impaga (mora "operativa")
@@ -333,7 +389,9 @@ class Simulator:
                 if ts > now:
                     break
                 actions.append(self.make_action(loan_plan[0], ts, next_pay, amount_due))
-            day += timedelta(days=rng.randint(4, 8))
+            recorte = self.esc.activo("recorte_cobranzas", day)
+            lo = recorte.params["dias_entre_gestiones"] if recorte else 4
+            day += timedelta(days=rng.randint(lo, lo + 4))
         return actions
 
     def make_action(self, p: dict, ts: datetime, next_pay: datetime | None, amount_due: Decimal) -> dict:

@@ -70,10 +70,28 @@ def build(spark, landing: Path, events: Path | None):
     ev.createOrReplaceTempView("payment_events")
     print(f"bronze.payment_events: {ev.count():,} eventos ({ev.count() - ev.select('event_id').distinct().count():,} "
           "entregas duplicadas)")
+    # macro real (INDEC + BCRA): snapshot versionado → misma vista silver del pipeline
+    import json
+
+    macro = json.loads((ROOT / "generators" / "data" / "macro_real.json").read_text(encoding="utf-8"))
+    rows = [(serie, macro["fuentes"][serie]["fuente"], date.fromisoformat(m + "-01"), float(v))
+            for serie, ms in macro["mensual"].items() for m, v in ms.items()]
+    spark.createDataFrame(rows, "serie STRING, fuente STRING, fecha DATE, valor DOUBLE") \
+        .withColumn("_fetched_at", F.current_timestamp()).createOrReplaceTempView("macro_series")
+    spark.sql(mv_select(ROOT / "src/pipelines/transformations/silver/macro.sql", "silver.macro_mensual")) \
+        .write.mode("overwrite").saveAsTable("silver.macro_mensual")
     spark.sql(mv_select(ROOT / "src/pipelines/transformations/silver/payments.sql", "silver.payments")) \
         .write.mode("overwrite").saveAsTable("silver.payments")
     dim_sql = mv_select(ROOT / "src/pipelines/transformations/gold/gold.sql", "gold.dim_prestamos")
     spark.sql(dim_sql).write.mode("overwrite").saveAsTable("gold.dim_prestamos")
+    # gestiones de cobranza: último estado por action_id (como AUTO CDC en silver)
+    ca = spark.read.schema(
+        "action_id BIGINT, loan_id BIGINT, client_id BIGINT, collector_id BIGINT, collector_name STRING, "
+        "collector_team STRING, action_ts TIMESTAMP, channel STRING, result STRING, notes STRING, "
+        "updated_at TIMESTAMP, _extracted_at TIMESTAMP").json(str(landing / "collections" / "actions"))
+    wa = Window.partitionBy("action_id").orderBy(F.col("updated_at").desc(), F.col("_extracted_at").desc())
+    ca.withColumn("_rn", F.row_number().over(wa)).where("_rn = 1").drop("_rn") \
+        .write.mode("overwrite").saveAsTable("silver.collection_actions")
     print(f"silver.payments: {spark.table('silver.payments').count():,} pagos únicos")
 
 
@@ -116,7 +134,7 @@ def charts(spark):
                 df[c] = df[c].astype(float)
         return df
 
-    BLUE, RED, GRAY, AMBER, TEAL = "#1971c2", "#e03131", "#868e96", "#f08c00", "#099268"
+    BLUE, RED, GRAY, TEAL = "#1971c2", "#e03131", "#868e96", "#099268"
 
     mora = spark.sql("""
         SELECT snapshot_date,
@@ -177,10 +195,6 @@ def charts(spark):
     ax.plot(x, mora.mora, color=RED, lw=3, label="Mora oficial (saldo +30 días / saldo)")
     ax.plot(x, mora.mora_cantidad, color=GRAY, lw=2, ls="--", label="'Mora' contando préstamos (lo que dijo Genie, #6)")
     ax.fill_between(x, mora.mora, alpha=0.08, color=RED)
-    ax.axvline(date(2026, 6, 1), color=AMBER, lw=1.5, ls=":")
-    ax.text(date(2026, 6, 4), ax.get_ylim()[1] * 0.92 if ax.get_ylim()[1] else 0.1, "política v2", color=AMBER, fontsize=10)
-    ax.axvline(date(2026, 9, 1), color=BLUE, lw=1.5, ls=":")
-    ax.text(date(2026, 9, 4), ax.get_ylim()[1] * 0.80, "falla débito\nBanco del Plata", color=BLUE, fontsize=10)
     for d_, v in zip(x, mora.mora, strict=False):
         if d_.month in (7, 11) and d_.year == 2026:
             ax.annotate(f"{v:.1%}".replace(".", ","), (d_, v), textcoords="offset points", xytext=(0, 9), ha="center",
@@ -191,7 +205,7 @@ def charts(spark):
     ax.legend(loc="upper left", frameon=False, fontsize=10)
 
     ax = fig.add_subplot(gs[0, 2])
-    ax.barh(act.activity, act.mora, color=[RED if a == "GASTRONOMIA" else "#adb5bd" for a in act.activity])
+    ax.barh(act.activity, act.mora, color=[RED if v == act.mora.max() else "#adb5bd" for v in act.mora])
     ax.xaxis.set_major_formatter(PercentFormatter(1, decimals=0))
     ax.set_title("Mora por actividad (hoy)")
     ax.grid(axis="y", visible=False)
@@ -220,10 +234,11 @@ def charts(spark):
         ax.plot(c.mob, c.mora30, color=color, lw=3, marker="o", label=f"cosechas {pol}")
     ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=1))
     ax.set_xlabel("meses en libros (MOB)")
-    ax.set_title("Mismo MOB, distinta política: v2 es peor")
+    ax.set_title("Mismo MOB: v2 peor (mezcla causas, ver caso 1)")
     ax.legend(frameon=False, fontsize=10)
 
-    fig.text(0.05, 0.015, "Datos 100 % simulados (generators/). Reproducible: python scripts/local_lakehouse.py",
+    fig.text(0.05, 0.015, "Datos simulados (generators/, escenario ciego) + economía real (INDEC). "
+             "Reproducible: python scripts/local_lakehouse.py",
              fontsize=9.5, color=GRAY)
     path = OUT / "11-analisis-local.png"
     fig.savefig(path)

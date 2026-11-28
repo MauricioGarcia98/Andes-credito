@@ -39,10 +39,19 @@ resources:
             python_file: ../src/jobs/extract_collections.py
             parameters: [ "--landing-root", "/Volumes/${var.catalog}/raw/landing", "--secret-scope", "${var.secret_scope}" ]
 
+        - task_key: extract_public_data
+          environment_key: default
+          max_retries: 2
+          min_retry_interval_millis: 120000
+          spark_python_task:
+            python_file: ../src/jobs/extract_public_data.py
+            parameters: [ "--landing-root", "/Volumes/${var.catalog}/raw/landing" ]
+
         - task_key: pipeline
           depends_on:
             - task_key: extract_core
             - task_key: extract_collections
+            - task_key: extract_public_data
           pipeline_task:
             pipeline_id: ${resources.pipelines.andes_credito_pipeline.id}
 
@@ -107,8 +116,14 @@ resources:
           spark_python_task:
             python_file: ../src/jobs/extract_collections.py
             parameters: [ "--landing-root", "/Volumes/${var.catalog}/raw/landing", "--secret-scope", "${var.secret_scope}" ]
+        - task_key: extract_public_data
+          depends_on: [ { task_key: ddl } ]
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/extract_public_data.py
+            parameters: [ "--landing-root", "/Volumes/${var.catalog}/raw/landing" ]
         - task_key: pipeline
-          depends_on: [ { task_key: extract_core_full }, { task_key: extract_collections } ]
+          depends_on: [ { task_key: extract_core_full }, { task_key: extract_collections }, { task_key: extract_public_data } ]
           pipeline_task:
             pipeline_id: ${resources.pipelines.andes_credito_pipeline.id}
         - task_key: snapshot_backfill
@@ -123,7 +138,7 @@ resources:
           spark_python_task:
             python_file: ../src/jobs/run_sql.py
             parameters: [ "--catalog", "${var.catalog}", "--base-dir", "${workspace.file_path}/src",
-                          "--files", "sql/gold/views.sql", "sql/governance/grants.sql" ]
+                          "--files", "sql/gold/views.sql", "sql/gold/casos.sql", "sql/governance/grants.sql" ]
 
     # ------------------------------------------------------------------
     # Reproceso manual de un rango del snapshot (postmortems #2 y #5)

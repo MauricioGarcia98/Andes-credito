@@ -49,3 +49,15 @@ FROM STREAM read_files(
   schema => 'ticket_id STRING, opened_by STRING, area STRING, priority STRING, title STRING, description STRING,
              status STRING, related_incident STRING, resolution STRING, event_ts TIMESTAMP'
 );
+
+-- Datos públicos REALES (INDEC + BCRA): la única fuente no simulada del proyecto.
+CREATE OR REFRESH STREAMING TABLE macro_series (
+  CONSTRAINT tiene_valor EXPECT (valor IS NOT NULL) ON VIOLATION DROP ROW
+)
+COMMENT 'Series públicas reales: IPC, salarios, EMAE por sector (INDEC) y tasas / tipo de cambio (BCRA)'
+AS SELECT *, current_timestamp() AS _ingested_at
+FROM STREAM read_files(
+  '${landing_root}/public/series',
+  format => 'json',
+  schema => 'serie STRING, fuente STRING, fecha DATE, valor DOUBLE, _fetched_at TIMESTAMP'
+);
