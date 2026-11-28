@@ -76,6 +76,17 @@ En `https://<workspace>#secrets/createScope`: nombre `andes-credito`, DNS y Reso
 Son públicas y sin credenciales. Desde Databricks serverless tienen que estar permitidas en la red (lo están por
 defecto, salvo que tu cuenta tenga políticas de red restrictivas).
 
+## Estado al 28/11/2026
+
+| Acceso | Estado |
+|---|---|
+| Databricks Free Edition + token (formulario seguro) | ✅ usado: deploy, jobs, Genie, evaluación |
+| SQL warehouse `Serverless Starter` | ✅ |
+| Grupos | ✅ creados en el workspace. En Free Edition los grupos del workspace **no** son principales de Unity Catalog: los `GRANT` corren en modo *best-effort* (`run_sql.py --best-effort`) y las máscaras usan `is_member()` |
+| Neon | ✅ proyecto `andes-credito`, core cargado. Desde el contenedor de Claude el puerto 5432 está bloqueado: la carga se hizo por la API HTTP de Neon (`infra/postgres/neon_http_copy.py`). Databricks serverless sí llega por 5432 |
+| Azure | ⏸ no usado (opcional). Sin Event Hubs: los pagos entran como archivos al Volume (`scripts/upload_landing.py`, en partes de ~8 MB) |
+| GitHub secrets / service principal | ⏸ pendiente para CI/CD a prod |
+
 ## Qué puedo hacer yo con cada acceso
 
 | Con… | Hago… |

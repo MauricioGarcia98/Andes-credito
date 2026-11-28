@@ -26,7 +26,7 @@ ORDER BY c.created_at DESC
 LIMIT {limit}
 """
 
-if __name__ == "__main__":
+def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--catalog", required=True)
     ap.add_argument("--landing-root", required=True)
@@ -35,6 +35,12 @@ if __name__ == "__main__":
     ap.add_argument("--max-cost", default="800000")
     ap.add_argument("--ttl-days", type=int, default=180)
     a = ap.parse_args()
+
+    try:
+        base_url = get_secret(a.secret_scope, "api-base-url", "API_URL")
+    except Exception as exc:
+        log.warning("API del buró no configurada en este entorno (%s): se omite esta corrida", exc)
+        return
 
     from databricks.sdk.runtime import spark  # type: ignore
 
@@ -48,10 +54,10 @@ if __name__ == "__main__":
     masked = [d for d in dnis if not d.isdigit()]
     if masked:
         # silver.clients tiene máscara de PII: la identidad del job tiene que estar en pii_readers.
-        raise SystemExit(f"{len(masked)} DNIs llegan enmascarados: agregá la identidad del job al grupo pii_readers")
+        raise RuntimeError(f"{len(masked)} DNIs llegan enmascarados: agregá la identidad del job al grupo pii_readers")
 
     client = BureauClient(
-        get_secret(a.secret_scope, "api-base-url", "API_URL"),
+        base_url,
         get_secret(a.secret_scope, "bureau-api-key", "BUREAU_API_KEY"),
         max_queries=a.max_queries,
         max_cost=Decimal(a.max_cost),
@@ -65,3 +71,7 @@ if __name__ == "__main__":
     }], prefix="run")
     log.info("buró: %s pendientes, %s consultados, %s intentos, %s fallas, costo $%s",
              len(dnis), s.queried, s.attempts, s.failures, s.cost)
+
+
+if __name__ == "__main__":
+    main()

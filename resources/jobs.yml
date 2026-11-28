@@ -138,7 +138,8 @@ resources:
           spark_python_task:
             python_file: ../src/jobs/run_sql.py
             parameters: [ "--catalog", "${var.catalog}", "--base-dir", "${workspace.file_path}/src",
-                          "--files", "sql/gold/views.sql", "sql/gold/casos.sql", "sql/governance/grants.sql" ]
+                          "--files", "sql/gold/views.sql", "sql/gold/casos.sql", "sql/governance/grants.sql",
+                          "--best-effort", "sql/governance/grants.sql" ]
 
     # ------------------------------------------------------------------
     # Reproceso manual de un rango del snapshot (postmortems #2 y #5)

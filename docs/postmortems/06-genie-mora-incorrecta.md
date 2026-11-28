@@ -3,10 +3,16 @@
 **Estado:** resuelto · **Severidad:** alta (directorio) · **Ticket:** "Genie dice otra cosa que el dashboard" (Directorio)
 
 ## Resumen
-Un director le preguntó a Genie "¿cuál es la mora?" y obtuvo un número cercano al 12 %; el dashboard de Riesgo
-decía 9 %. Genie no estaba equivocado al azar: contaba **préstamos** con más de 30 días de atraso sobre el total
-de préstamos (la forma en que Cobranzas calculaba "la mora"). La mora oficial es por **saldo**. Los préstamos
-morosos suelen ser los más chicos y nuevos (originados con la política v2), así que contar préstamos da más alto.
+Un director le preguntó a Genie "¿cuál es la mora?" y obtuvo **5,82 %**; el dashboard de Riesgo decía **9,2 %**.
+Genie dijo que era "el último corte", pero promedió la marca `en_mora` sobre **todas las filas del snapshot**:
+485 fechas de corte mezcladas, contando préstamos y no saldo. La respuesta sonaba razonable y estaba mal por dos
+motivos a la vez.
+
+> **Lo que esperábamos vs. lo que pasó.** Antes de correrlo en Databricks escribimos que Genie iba a contar
+> préstamos en vez de saldo y que daría cerca del 12 %. Al reproducirlo en el workspace real (28/11/2026), el error
+> fue otro: no filtró la fecha. Eso es lo importante: **no se puede adivinar cómo va a fallar un agente sin
+> definiciones**, así que la defensa no puede ser "prever el error", tiene que ser la metric view más las preguntas
+> de evaluación.
 
 ## Impacto
 - El directorio recibió dos números distintos para la misma métrica el día antes de su reunión.
@@ -36,8 +42,23 @@ del agente) y `scripts/genie_eval.py` (la pregunta "¿Cuál es la mora?" falla).
 - Cualquier métrica nueva entra primero a la Metric View con dueño, después al agente.
 
 ## Evidencia
+
+Respuestas reales del agente roto y del arreglado: `docs/casos/genie_respuestas/riesgo-roto.json` y
+`riesgo-arreglado.json`, captura en [`docs/capturas/databricks/23-genie-incidente6.png`](../capturas/databricks/23-genie-incidente6.png).
+
+| Cálculo | Resultado (28/11/2026) |
+|---|---|
+| Lo que hizo Genie roto: promedio de `en_mora` en todas las fechas | **5,82 %** |
+| Contar préstamos en mora, último corte (la definición vieja de Cobranzas) | 10,35 % |
+| **Oficial:** `MEASURE(Mora)` de `gold.mv_cartera`, último corte (lo que responde Genie arreglado) | **9,24 %** |
+
+Tres números distintos para "la mora", todos con una consulta que parece correcta.
+
 ```sql
--- oficial (saldos) vs. la que daba Genie (cantidades)
+-- lo que hizo Genie roto
+SELECT avg(CASE WHEN en_mora THEN 1 ELSE 0 END) FROM andes_credito_dev.gold.portfolio_snapshot;  -- 0,0582
+
+-- oficial (saldos) vs. la definición vieja de Cobranzas (cantidades)
 SELECT MEASURE(`Mora`) AS mora_oficial,
        MEASURE(`Préstamos en mora`) / MEASURE(`Préstamos vigentes`) AS mora_por_cantidad
 FROM andes_credito_dev.gold.mv_cartera

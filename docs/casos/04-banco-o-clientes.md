@@ -37,4 +37,26 @@ Recupero dentro de 30 días de los rechazos por falta de fondos: **1,6 % a 2,6 %
 | "¿Qué banco rechaza más débitos?" | Separar por motivo y mostrar **tasas** por banco, no cantidades. |
 | "¿El banco nos falla?" | Responder con la tasa de `ERROR_ARCHIVO_DEBITO` por banco y el recupero a 30 días. |
 
-Respuesta real de Genie: **pendiente** (workspace).
+<!-- genie:inicio -->
+
+### Respuesta real de Genie
+
+Workspace Databricks Free Edition, catálogo `andes_credito_dev`, 28/11/2026. Texto tal cual lo devolvió la Conversation API (`scripts/genie_ask.py`); captura en [`docs/capturas/databricks/24-genie-ambiguas.png`](../capturas/databricks/24-genie-ambiguas.png).
+
+**¿El banco nos está fallando con los débitos?** · ✅ bien
+
+> Estás buscando ver las tasas de rechazo de débitos automáticos por banco, separando los rechazos causados por errores del banco y por fondos insuficientes del cliente, ordenados de mayor a menor tasa de error del banco.
+>
+> Según los datos, la tasa de error atribuida al banco en los débitos automáticos es **0%** en todos los casos analizados. Esto indica que **ningún banco está fallando por motivos propios** en el proceso de débito; los rechazos se deben exclusivamente a fondos insuficientes de los clientes. Las tasas de rechazo por fondos insuficientes varían entre los bancos, llegando hasta un máximo de **7,43%** en Banco Cuyo.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT `bank`, `tasa_error_banco`, `tasa_sin_fondos` FROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco` WHERE `bank` IS NOT NULL AND `tasa_error_banco` IS NOT NULL AND `tasa_sin_fondos` IS NOT NULL ORDER BY `tasa_error_banco` DESC
+```
+
+</details>
+
+*Nota:* Separa rechazos por error del banco de fondos insuficientes y concluye que no es el banco.
+
+<!-- genie:fin -->

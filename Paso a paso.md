@@ -184,12 +184,35 @@ python scripts/ticket.py close TCK-XXXX --resolution "Ver docs/postmortems/0N-..
 4. Actions → deploy → Run workflow → `prod` → aprobar → deploy + Genie + **evaluación de Genie** (bloquea si falla).
 5. Primera vez en prod: `databricks bundle run andes_credito_bootstrap -t prod`.
 
-## 11. Variante Databricks Free Edition (ensayo sin costo)
+## 11. Variante Databricks Free Edition (la que está desplegada)
 
-- Sin Event Hubs ni App Service: `PAYMENTS_SINK=files`, `LANDING_TARGET=dbfs:/Volumes/andes_credito_dev/raw/landing`.
-- El core y la API pueden quedar en Codespaces: los extractores corren **en Codespaces** contra la API local y
-  escriben al Volume con el SDK; en Databricks corrés solo `pipeline`, `snapshot` y `quality_checks`.
-- `SIM_SCALE=0.1` para que todo entre en la cuota diaria.
+Así se desplegó el 28/11/2026, sin Azure y sin costo. Diferencias con la versión completa:
+
+| Tema | En Free Edition |
+|---|---|
+| Core | Neon. Si tu red bloquea el 5432, cargalo por HTTPS: `PG_DSN=<local> NEON_DSN=<neon> python infra/postgres/neon_http_copy.py` |
+| Pagos | sin Event Hubs: archivos al Volume. `python scripts/upload_landing.py --catalog andes_credito_dev payments collections` (parte los JSONL en ~8 MB) |
+| Secretos | secret scope común: `databricks secrets create-scope andes-credito` y `put-secret` para `pg-core-dsn` (los de la API quedan sin cargar: los extractores de buró y cobranzas avisan y salen sin fallar) |
+| Grupos y GRANT | los grupos del workspace no son principales de Unity Catalog: los `GRANT` corren *best-effort* y las máscaras de PII usan `is_member()` |
+| Target dev | `presets` (pipeline en development, schedules en pausa) en vez de `mode: development`, para que los esquemas se llamen `bronze`/`silver`/`gold` y no `dev_<usuario>_bronze` |
+
+```bash
+export BUNDLE_VAR_warehouse_id=<id del warehouse>
+databricks bundle deploy -t dev
+databricks bundle run andes_credito_bootstrap -t dev      # ~20 min la primera vez
+python scripts/dbx_watch_run.py <run_id>                   # muestra el error de la tarea que falle
+databricks bundle run andes_credito_hourly -t dev          # ~4 min
+python scripts/deploy_genie.py --catalog andes_credito_dev --warehouse-id $BUNDLE_VAR_warehouse_id
+python scripts/genie_eval.py  --catalog andes_credito_dev --warehouse-id $BUNDLE_VAR_warehouse_id   # 10/10
+python scripts/genie_ask.py   --catalog andes_credito_dev --agent riesgo --json "¿Cuál es la mora?"
+python scripts/casos/pegar_genie.py                         # pega las respuestas en docs/casos/
+python scripts/render/databricks_evidence.py --refresh && node scripts/render/screenshot.js docs/capturas/databricks/html/*.html
+```
+
+Errores que aparecieron en la primera corrida y cómo quedaron resueltos (ya están en el repo):
+`__file__` no existe en serverless (se usa `sys.argv[0]`); `SystemExit(0)` marca la tarea como fallida (se usa
+`return`); `ai_extract` 2.1 devuelve `{campo: {value: ...}}` (se parsean las dos formas); el upload de un archivo de
+30 MB por el SDK se cortaba (se parte en 8 MB).
 
 ## 12. Apagar todo
 

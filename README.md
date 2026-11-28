@@ -153,6 +153,11 @@ Los agentes son **código** (`src/genie/*.yml`): instrucciones, SQL de ejemplo y
 respuesta correcta. `scripts/deploy_genie.py` los despliega y `scripts/genie_eval.py` mide si responden bien
 (bloquea el deploy a prod si alguna respuesta no coincide).
 
+**En el workspace real:** 10/10 benchmarks. Las preguntas ambiguas, lo que contestó Genie y cómo se corrigió
+están en [docs/objetivo.md](docs/objetivo.md#lo-que-contestó-genie-de-verdad-databricks-28112026). El incidente 6
+reproducido en vivo: el agente sin definiciones dijo **5,82 %**, el arreglado **9,2 %**
+([captura](docs/capturas/databricks/23-genie-incidente6.png), [postmortem](docs/postmortems/06-genie-mora-incorrecta.md)).
+
 ---
 
 ## Estructura del repo

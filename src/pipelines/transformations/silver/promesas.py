@@ -35,8 +35,14 @@ def payment_promises():
     extracted = actions.withColumn(
         "x", F.expr(f"ai_extract(notes, '{EXTRACT_SCHEMA}', map('version', '2.1', 'instructions', '{INSTRUCTIONS}'))")
     )
+    # ai_extract 2.1 devuelve cada campo como objeto {"value": ...}; versiones anteriores, el valor directo.
+    def campo(nombre: str):
+        return F.expr(f"coalesce(x:response.{nombre}.value::string, x:response.{nombre}::string)")
+
+    # Monto en formato argentino ("$45.300" o "45300"): se dejan dígitos y coma decimal.
+    monto = F.regexp_replace(F.regexp_replace(campo("monto_promesa"), r"[^0-9,]", ""), ",", ".")
     # La fecha viene sin año: se asume el año de la gestión (o el siguiente si queda antes de la gestión).
-    raw_date = F.expr("x:response.fecha_promesa::string")
+    raw_date = campo("fecha_promesa")
     d = F.to_date(F.concat(raw_date, F.lit("/"), F.year("action_ts").cast("string")), "dd/MM/yyyy")
     promise_date = F.when(d < F.to_date("action_ts"), F.add_months(d, 12)).otherwise(d)
     return extracted.select(
@@ -50,8 +56,8 @@ def payment_promises():
         "channel",
         "notes",
         promise_date.alias("promise_date"),
-        F.expr("try_cast(x:response.monto_promesa::string AS DECIMAL(18,2))").alias("promise_amount"),
-        F.expr("x:response.medio_de_pago::string").alias("promise_method"),
+        monto.try_cast("decimal(18,2)").alias("promise_amount"),
+        campo("medio_de_pago").alias("promise_method"),
         F.expr("x:error_message::string").alias("extraction_error"),
         "_ingested_at",
     )

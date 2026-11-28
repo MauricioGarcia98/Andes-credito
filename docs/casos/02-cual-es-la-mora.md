@@ -40,4 +40,85 @@ Todas son "la mora", con distinto numerador, denominador y corte:
 | "¿Cuál es la mora de cobranzas?" | Aclarar que la oficial es por saldo +30 días; ofrecer "atraso de 1 día o más" (13,2 %) con ese nombre. |
 | "¿Cuántos préstamos están en mora?" | Es una cantidad, no un ratio: `MEASURE(\`Préstamos en mora\`)`. |
 
-Benchmark en CI: "¿Cuál es la mora?" (`src/genie/riesgo.yml`). Respuesta real de Genie: **pendiente** (workspace).
+<!-- genie:inicio -->
+
+### Respuesta real de Genie
+
+Workspace Databricks Free Edition, catálogo `andes_credito_dev`, 28/11/2026. Texto tal cual lo devolvió la Conversation API (`scripts/genie_ask.py`); captura en [`docs/capturas/databricks/24-genie-ambiguas.png`](../capturas/databricks/24-genie-ambiguas.png).
+
+**¿Cuál es la mora?** (agente roto) · ❌ mal
+
+> Quieres conocer el porcentaje promedio de préstamos que están en mora según el último día disponible en los datos.
+>
+> El porcentaje de mora es **5.82%** según el último corte de fecha, que corresponde al **28 de noviembre de 2026**. Este valor representa la proporción de créditos en mora en el portafolio en esa fecha.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT DATE_TRUNC('DAY', MAX(`snapshot_date`)) AS fecha_corte, AVG(CASE WHEN `en_mora` THEN 1 ELSE 0 END) AS pct_mora FROM `andes_credito_dev`.`gold`.`portfolio_snapshot` WHERE `en_mora` IS NOT NULL;
+```
+
+</details>
+
+*Nota:* Agente sin metric view ni instrucciones (incidente 6): promedia la marca en_mora sobre todas las filas del snapshot y dice 5,82% "al último corte".
+
+**¿Cuál es la mora?** (agente arreglado) · ✅ bien
+
+> Entiendo que quieres conocer la mora oficial más reciente disponible.
+>
+> La **mora** al cierre del 28/11/2026 es **9,2%** sobre el saldo de capital total, según la definición oficial de Riesgo. El saldo en mora es **$965.216.134,73** y el saldo de capital total es **$10.449.545.988,68**. Este valor refleja la situación más reciente disponible.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT `Fecha de corte`, MEASURE(`Mora`) AS mora, MEASURE(`Saldo en mora`) AS saldo_en_mora, MEASURE(`Saldo de capital`) AS saldo
+FROM andes_credito_dev.gold.mv_cartera
+WHERE `Fecha de corte` = (SELECT max(`Fecha de corte`) FROM andes_credito_dev.gold.mv_cartera)
+GROUP BY ALL
+```
+
+</details>
+
+*Nota:* Con la metric view gold.mv_cartera y la instrucción de definición oficial: 9,2%, igual que el análisis local y el dashboard.
+
+**¿Cuál es la mora de cobranzas?** · ❌ mal
+
+> Entiendo que quieres ver la tasa de mora actual desglosada por canal de cobro, mostrando para cada canal la proporción de saldo en mora respecto al saldo total y el saldo total de capital vigente.
+>
+> La mora de cobranzas al cierre más reciente es de **9,3%** para el canal de **TRANSFERENCIA** y de **9,2%** para **DEBITO_AUTOMATICO**. El canal con mayor saldo de capital es DEBITO_AUTOMATICO, con $7.117 millones. Ambos canales muestran niveles de mora similares, con una diferencia menor al 0,2% entre ellos.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT `Canal de cobro`, MEASURE(`Mora`) AS mora, MEASURE(`Saldo de capital`) AS saldo
+FROM andes_credito_dev.gold.mv_cartera
+WHERE `Fecha de corte` = (SELECT max(`Fecha de corte`) FROM andes_credito_dev.gold.mv_cartera)
+  AND `Canal de cobro` IS NOT NULL
+GROUP BY ALL
+ORDER BY mora DESC
+```
+
+</details>
+
+*Nota:* Interpretó "de cobranzas" como "por canal de cobro" y devolvió la mora oficial abierta por canal.
+
+**¿Cuál es la mora de cobranzas?** (iteración 2) · ✅ bien
+
+> Entiendo que quieres conocer la mora de cobranzas más reciente, que se mide como el saldo con más de 30 días de atraso según la definición oficial, junto con el saldo con 1 día de atraso que representa la mora según cobranzas, además de la cantidad de casos con 30 días de atraso y el saldo con 90 días de atraso.
+>
+> Para el cierre del 28/11/2026, la **mora de cobranzas** (saldo con 1 o más días de atraso) es **13,2 %**. La mora oficial de Riesgo (saldo con más de 30 días de atraso) es **9,2 %**. Ambas cifras corresponden al stock de cartera en esa fecha.
+>
+> ¿Quieres que te muestre también la evolución histórica de la mora de cobranzas y la mora oficial para comparar tendencias?
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT snapshot_date, oficial_saldo_30, saldo_1_dia AS mora_cobranzas_1_dia, cantidad_30, saldo_90
+FROM andes_credito_dev.gold.caso_definiciones_mora ORDER BY snapshot_date DESC LIMIT 1
+```
+
+</details>
+
+*Nota:* Iteración 2 (instrucción: para Cobranzas la mora es desde 1 día): 13,2% de cobranzas vs 9,2% oficial, y explica la diferencia.
+
+<!-- genie:fin -->

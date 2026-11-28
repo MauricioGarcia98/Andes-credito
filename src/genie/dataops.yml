@@ -45,5 +45,5 @@ benchmarks:
     sql: "SELECT count(*) AS n FROM {catalog}.ops.tickets WHERE status <> 'RESUELTO'"
   - question: "¿Cuánto costó el buró en total en los últimos 7 días?"
     sql: |
-      SELECT sum(costo_estimado_por_intentos_ars) AS costo FROM {catalog}.gold.costos_buro_diario
+      SELECT coalesce(sum(costo_estimado_por_intentos_ars), 0) AS costo FROM {catalog}.gold.costos_buro_diario
       WHERE fecha >= current_date() - 7

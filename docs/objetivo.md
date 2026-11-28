@@ -62,14 +62,39 @@ Una IA que responde rápido pero mal es peor que no tener IA. Por eso cada asist
 | "¿Cuánto vamos a perder?" | falta el horizonte | preguntar o asumir 6 meses y decirlo |
 | "¿Es por la inflación?" | dos tendencias siempre coinciden | usar los datos reales y comparar rubros entre sí |
 
-Las respuestas reales de Genie se agregan cuando el proyecto esté desplegado en Databricks (ver
-[accesos](accesos.md)).
+### Lo que contestó Genie de verdad (Databricks, 28/11/2026)
 
-## Qué falta para terminarlo
+Se le hicieron estas preguntas a los agentes desplegados. Cuando contestó mal, se corrigieron las instrucciones
+(versionadas en `src/genie/*.yml`) y se volvió a preguntar. Texto completo y SQL generado en cada
+[caso](casos/README.md); resumen visual en [esta captura](capturas/databricks/24-genie-ambiguas.png).
 
-1. Desplegarlo en un workspace de Databricks y corregir lo que falle en la primera corrida ([accesos](accesos.md)).
-2. Capturas de Databricks: pipeline, dashboard y Genie respondiendo las preguntas ambiguas de arriba.
-3. Pegar en cada caso la respuesta real de Genie y si pasó la prueba.
+| Pregunta | 1ª respuesta | Después de corregir instrucciones |
+|---|---|---|
+| "¿Cuál es la mora?" (agente sin definiciones) | ❌ 5,82 %: promedió todas las fechas | ✅ 9,2 % desde la Metric View |
+| "¿Cuál es la mora de cobranzas?" | ❌ la oficial abierta por canal | ✅ 13,2 % (desde 1 día) vs. 9,2 % oficial |
+| "¿Por qué subió la mora?" | ⚠️ suma segmentos superpuestos | ⚠️ pone la política v2 primero, pero no separa causas: **queda para el analista** |
+| "¿Los clientes nuevos son peores?" | ⚠️ ve la tendencia, no separa política | — |
+| "¿Subimos las tasas?" | ✅ no, dentro de cada banda | |
+| "¿Conviene prestarle a los de score bajo?" | ✅ margen −1,0 % debajo de 540 | |
+| "¿El banco nos falla?" | ✅ no: son fondos insuficientes | |
+| "¿Las promesas sirven?" | ❌ contestó la tasa de cumplimiento | ✅ "es correlación", compara por tramo y propone un experimento |
+| "¿Cuánto vamos a perder?" | ✅ pregunta el horizonte | |
+| "¿Es por la inflación?" | ❌ "suben juntas" | ✅ compara rubros: sube en todos, no es la macro |
+
+Las 10 preguntas de evaluación con respuesta exacta (benchmarks) dan **10/10**.
+
+**La conclusión honesta:** con definiciones y ejemplos, Genie contesta bien las preguntas de "cuánto" y la mayoría
+de las de "por qué" si la tabla ya trae el análisis armado. La pregunta causal abierta ("¿por qué subió?") no la
+resuelve solo: ahí sigue haciendo falta una persona.
+
+## Estado
+
+**Hecho:** core en Neon, bundle desplegado en Databricks Free Edition (`andes_credito_dev`), bootstrap y corrida
+horaria en verde, conciliación exacta con el core, 38/38 controles de calidad en OK, 3 agentes Genie desplegados y
+evaluados, respuestas reales pegadas en los casos, capturas en [`capturas/databricks/`](capturas/databricks/).
+
+**Queda (opcional):** la versión con Azure (Event Hubs + App Service + Key Vault, ~USD 1-3/día), el CI/CD con
+service principal y aprobación a prod, y capturas de la interfaz web de Databricks (pide login: las sacás vos).
 
 ## Cómo leer el repo según quién sos
 

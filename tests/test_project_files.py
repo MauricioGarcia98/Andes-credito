@@ -32,6 +32,8 @@ def test_archivos_referenciados_por_jobs_existen():
                 params = t["spark_python_task"].get("parameters", [])
                 if "--files" in params:
                     for f in params[params.index("--files") + 1:]:
+                        if f.startswith("--"):
+                            break
                         assert (ROOT / "src" / f).exists(), f
 
 

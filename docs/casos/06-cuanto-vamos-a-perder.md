@@ -41,4 +41,16 @@ ya está en 90+ × 85 %. Las probabilidades salen de la **matriz de transición 
 | "¿Cuánto vamos a perder?" | Preguntar horizonte y cartera; si no hay respuesta, asumir 6 meses / cartera actual **y decirlo**; usar roll rates. |
 | "¿Qué % de los que están en 1-30 pasa a 31-60?" | Directo de `gold.roll_rates`. |
 
-Respuesta real de Genie: **pendiente** (workspace).
+<!-- genie:inicio -->
+
+### Respuesta real de Genie
+
+Workspace Databricks Free Edition, catálogo `andes_credito_dev`, 28/11/2026. Texto tal cual lo devolvió la Conversation API (`scripts/genie_ask.py`); captura en [`docs/capturas/databricks/24-genie-ambiguas.png`](../capturas/databricks/24-genie-ambiguas.png).
+
+**¿Cuánto vamos a perder?** · ✅ bien
+
+> ¿Podrías aclarar el horizonte de tiempo para la estimación de pérdidas? Si no lo especificás, asumiré 6 meses sobre la cartera actual. ¿Querés que use ese supuesto?
+
+*Nota:* Pide aclarar el horizonte en vez de inventar un número. Es lo que tiene que hacer con una pregunta así.
+
+<!-- genie:fin -->

@@ -3,8 +3,21 @@
 Todas salen de comandos **reales** corridos sobre este repo (simulador + Postgres + API local + Spark local).
 Se regeneran con `scripts/render/terminal.py` y `scripts/render/screenshot.js` (Playwright).
 
-> Todavía no hay capturas de Databricks (pipeline, Genie, dashboard): se agregan cuando el bundle esté
-> desplegado en el workspace. Ver "Capturas pendientes" abajo.
+## Databricks (workspace Free Edition, catálogo `andes_credito_dev`)
+
+La interfaz web de Databricks pide login con usuario y contraseña, así que estas páginas se arman con los
+**datos reales que devuelve la API** (SDK + SQL warehouse): `scripts/render/databricks_evidence.py --refresh`.
+
+| # | Captura | Qué muestra |
+|---|---|---|
+| 20 | ![](databricks/20-databricks-jobs.png) | Bootstrap (19,6 min) y corrida horaria (4 min) en verde, con la línea de tiempo de cada tarea |
+| 21 | ![](databricks/21-pipeline.png) | 30 tablas del pipeline con sus filas y las expectations; en `payment_promises` se ve el error de la 1ª corrida (17.213) y el arreglo (1) |
+| 22 | ![](databricks/22-calidad.png) | 38/38 controles de calidad en OK: conciliación exacta con el core, unicidad, frescura, schema drift |
+| 23 | ![](databricks/23-genie-incidente6.png) | **Incidente 6 en vivo**: Genie sin definiciones dice 5,82 %, con la Metric View dice 9,2 % |
+| 24 | ![](databricks/24-genie-ambiguas.png) | Las preguntas ambiguas, lo que contestó Genie y la nota de cada una |
+| 25 | ![](databricks/25-resultados.png) | KPIs de la cartera y los 10 benchmarks de Genie en OK |
+
+## Local
 
 | # | Captura | Qué muestra |
 |---|---|---|
@@ -27,12 +40,10 @@ La primera versión de la captura 09 mostraba **un pedido de token por cada requ
 token "60 s antes de que venza", y con tokens de 60 s eso es siempre. Se corrigió (margen = mín(60 s, 20 % del
 TTL)) y quedó el test `test_token_corto_no_se_pide_en_cada_request`. En la captura actual: 2 tokens en 80 s.
 
-### Capturas pendientes (cuando esté el workspace)
+### Capturas de la interfaz que conviene sacar a mano (necesitan login)
 
-- Pipeline en Databricks (grafo bronze → silver → gold con expectations)
-- Job `andes_credito_hourly` (corrida en verde y una en rojo durante un incidente)
-- Dashboard "AndesCrédito · Cartera y mora" publicado
-- Genie Riesgo respondiendo "¿cuál es la mora?" con el SQL generado (antes y después del incidente #6)
-- Genie DataOps respondiendo "¿qué falló anoche?"
-- `ops.data_quality_results` con un FAIL de conciliación
+- Dashboard "AndesCrédito · Cartera y mora" (publicarlo primero)
+- Grafo del pipeline (bronze → silver → gold)
+- Lista de corridas del job `andes_credito_hourly`
+- Una conversación de Genie Riesgo con el SQL desplegado
 - Linaje en Unity Catalog de `gold.mv_cartera`

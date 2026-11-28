@@ -84,10 +84,15 @@ if __name__ == "__main__":
                 continue
             expected = first_cell(run_sql(w, a.warehouse_id, b["sql"]))
             gen_sql, data = ask(w, space_id, b["question"])
-            observed = first_cell(data)
-            ok = same(expected, observed)
+            # Genie suele agregar columnas de contexto (fecha, segmento): el valor esperado puede estar en
+            # cualquier columna de la primera fila.
+            row = data[0] if data else []
+            match = next((c for c in row if same(expected, c)), None)
+            observed = match if match is not None else first_cell(data)
+            ok = match is not None
             failed += not ok
-            print(f"[{'OK ' if ok else 'MAL'}] {name}: {b['question']}  esperado={expected} genie={observed}")
+            print(f"[{'OK ' if ok else 'MAL'}] {name}: {b['question']}  esperado={expected} genie_fila={row}")
+            print(f"      SQL de Genie: {' '.join((gen_sql or '').split())[:300]}")
             rows.append((name, hid("bm", b["question"]), b["question"], ok, str(expected), str(observed), gen_sql or ""))
     values = ",\n".join(
         "(TIMESTAMP'{}', {}, {}, {}, {}, {}, {}, {})".format(now, *[json.dumps(v) if isinstance(v, str) else str(v).lower()

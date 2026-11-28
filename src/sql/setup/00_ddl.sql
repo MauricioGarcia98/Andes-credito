@@ -11,7 +11,8 @@ RETURNS STRING
 COMMENT 'Enmascara PII (DNI, nombre, email, teléfono) salvo para pii_readers y gestores de cobranza.'
 RETURN CASE
   WHEN valor IS NULL THEN NULL
-  WHEN is_account_group_member('pii_readers') OR is_account_group_member('cobranzas_gestores') THEN valor
+  WHEN is_account_group_member('pii_readers') OR is_account_group_member('cobranzas_gestores')
+    OR is_member('pii_readers') OR is_member('cobranzas_gestores') THEN valor  -- grupos de cuenta o del workspace
   ELSE concat('***', right(valor, 3))
 END;
 

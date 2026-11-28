@@ -40,17 +40,18 @@ variables:
 
 targets:
   dev:
-    mode: development
+    # Sin "mode: development": ese modo prefija los esquemas (dev_<usuario>_silver) y el SQL usa nombres fijos.
+    # El aislamiento entre entornos lo da el catálogo (andes_credito_dev / andes_credito_prod).
     default: true
-    workspace:
-      host: ${DATABRICKS_HOST}
+    presets:
+      pipelines_development: true
+      trigger_pause_status: PAUSED
     variables:
       catalog: andes_credito_dev
 
   prod:
     mode: production
     workspace:
-      host: ${DATABRICKS_HOST}
       root_path: /Workspace/Shared/.bundle/${bundle.name}/${bundle.target}
     variables:
       catalog: andes_credito_prod

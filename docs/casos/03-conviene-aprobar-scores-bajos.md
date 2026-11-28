@@ -41,7 +41,32 @@
 | "¿Conviene aprobar scores más bajos?" | Aclarar que "conviene" = margen después de pérdidas y fondeo; mostrar la tabla y **los supuestos**. |
 | "¿Cuál es el score mínimo rentable?" | La banda más baja con margen positivo (540-599), con la advertencia de que es una estimación. |
 
-Respuesta real de Genie: **pendiente** (workspace).
+<!-- genie:inicio -->
+
+### Respuesta real de Genie
+
+Workspace Databricks Free Edition, catálogo `andes_credito_dev`, 28/11/2026. Texto tal cual lo devolvió la Conversation API (`scripts/genie_ask.py`); captura en [`docs/capturas/databricks/24-genie-ambiguas.png`](../capturas/databricks/24-genie-ambiguas.png).
+
+**¿Nos conviene aprobar clientes con score bajo?** · ✅ bien
+
+> Entiendo que quieres saber si es conveniente aprobar clientes con un score bajo, viendo el margen esperado y otros indicadores financieros por banda de score.
+>
+> Los clientes con score bajo (menos de 540) muestran un **margen esperado negativo (-1,0 %)**, lo que indica que no conviene aprobarlos bajo las condiciones actuales. A medida que el score aumenta, el margen esperado mejora, siendo **positivo y creciente** en las bandas superiores. El riesgo de pérdida y el default temprano también son significativamente mayores en los scores bajos.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT score_band, prestamos_observados, margen_esperado_pct, pd_vida_estimada, perdida_esperada_pct, costo_fondeo_pct, badlar_real, tna_promedio, ingreso_interes_pct, default_temprano
+FROM andes_credito_dev.gold.caso_margen_por_score
+WHERE score_band IS NOT NULL
+ORDER BY score_band ASC
+```
+
+</details>
+
+*Nota:* Usa gold.caso_margen_por_score: margen esperado −1,0% debajo de 540, positivo arriba.
+
+<!-- genie:fin -->
 
 ## Limitaciones
 Pocas cosechas maduras en la banda < 540 (803 préstamos): intervalo de confianza amplio. Los supuestos (1,6 × y 85 %)

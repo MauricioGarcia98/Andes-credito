@@ -48,4 +48,47 @@ es el costo más grande del área.
 | "¿Las promesas sirven?" | Mostrar la tabla por tramo y **aclarar que es correlación**; sugerir el experimento. |
 | "¿Cuál es la tasa de cumplimiento de promesas?" | `CUMPLIDA / (CUMPLIDA + INCUMPLIDA)` de `gold.promesas_pago` (definición en las instrucciones). |
 
-Respuesta real de Genie: **pendiente** (workspace).
+<!-- genie:inicio -->
+
+### Respuesta real de Genie
+
+Workspace Databricks Free Edition, catálogo `andes_credito_dev`, 28/11/2026. Texto tal cual lo devolvió la Conversation API (`scripts/genie_ask.py`); captura en [`docs/capturas/databricks/24-genie-ambiguas.png`](../capturas/databricks/24-genie-ambiguas.png).
+
+**¿Las promesas de pago hacen que los clientes paguen?** · ❌ mal
+
+> Quieres saber cuántas promesas de pago se hicieron y cuántas de ellas se cumplieron, además de la tasa de cumplimiento de esas promesas.
+>
+> De las promesas de pago registradas, **6.396** fueron cumplidas y **10.265** fueron incumplidas. La tasa de cumplimiento es **39%** (6.396 cumplidas de 16.661 promesas totales consideradas). Esto indica que una parte significativa de los clientes cumple sus promesas, pero la mayoría no lo hace.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT `estado_promesa`, COUNT(*) AS promesas, SUM(CASE WHEN `estado_promesa` = 'CUMPLIDA' THEN 1 ELSE 0 END) AS cumplidas, try_divide(SUM(CASE WHEN `estado_promesa` = 'CUMPLIDA' THEN 1 ELSE 0 END), COUNT(*)) AS tasa_cumplimiento FROM `andes_credito_dev`.`gold`.`promesas_pago` WHERE `estado_promesa` IN ('CUMPLIDA', 'INCUMPLIDA') GROUP BY `estado_promesa` ORDER BY `estado_promesa`
+```
+
+</details>
+
+*Nota:* Contesta otra pregunta: la tasa de cumplimiento de promesas (39%). No dice nada sobre si la promesa causa el pago.
+
+**¿Las promesas de pago hacen que los clientes paguen?** (iteración 2) · ✅ bien
+
+> Quieres ver cuántas gestiones se hicieron y el promedio de pagos realizados en los 15 días siguientes, desglosado por el tramo de días de atraso y el resultado de la gestión (promesa, no contesta o rechaza).
+>
+> ¿Quieres que también te muestre el pago promedio en 15 días para gestiones con otros resultados distintos a 'PROMESA', 'NO_CONTESTA' y 'RECHAZA'?
+>
+> Los clientes que prometen pagar tienen una tasa de pago en 15 días más alta que quienes no contestan o rechazan, en todos los tramos de atraso. Por ejemplo, en el tramo 01-15 días, el 73% de quienes prometen pagan en 15 días, frente al 38% de quienes no contestan o rechazan. Sin embargo, esto muestra una correlación y no necesariamente causalidad: quienes prometen pagar pueden ser quienes igual iban a pagar; para saber si las promesas causan el pago, se recomienda hacer un experimento controlado.
+
+<details><summary>SQL que generó Genie</summary>
+
+```sql
+SELECT `tramo_dpd`, `result`, count(*) AS gestiones, avg(`pago_15d`) AS pago_en_15_dias
+FROM `andes_credito_dev`.`gold`.`caso_gestiones_resultado`
+WHERE `result` IN ('PROMESA', 'NO_CONTESTA', 'RECHAZA')
+GROUP BY `tramo_dpd`, `result` ORDER BY `tramo_dpd`, `result`
+```
+
+</details>
+
+*Nota:* Iteración 2 (instrucción: es una pregunta causal, comparar dentro del mismo tramo y avisar el sesgo): compara por tramo, dice que es correlación y propone un experimento.
+
+<!-- genie:fin -->

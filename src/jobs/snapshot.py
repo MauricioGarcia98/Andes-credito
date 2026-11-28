@@ -10,6 +10,7 @@ Los backfills largos se procesan por mes para acotar el join fecha × cuota.
 
 import argparse
 import logging
+import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -36,7 +37,7 @@ if __name__ == "__main__":
     ap.add_argument("--start-date", default="")
     ap.add_argument("--end-date", default="")
     ap.add_argument("--lookback-days", type=int, default=7)
-    ap.add_argument("--base-dir", default=str(Path(__file__).resolve().parents[1]))
+    ap.add_argument("--base-dir", default=str(Path(globals().get("__file__", sys.argv[0])).resolve().parents[1]))
     a = ap.parse_args()
 
     from databricks.sdk.runtime import spark  # type: ignore

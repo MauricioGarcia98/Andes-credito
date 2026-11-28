@@ -161,4 +161,4 @@ if __name__ == "__main__":
                 "%-25s %-45s %-4s observado=%s esperado=%s", r.check_name, r.target, r.status, r.observed, r.expected)
     fails = [r for r in results if r.status == "FAIL"]
     if fails and a.fail_on_error.lower() == "true":
-        raise SystemExit(f"{len(fails)} controles en FAIL: " + ", ".join(f"{r.check_name}:{r.target}" for r in fails))
+        raise RuntimeError(f"{len(fails)} controles en FAIL: " + ", ".join(f"{r.check_name}:{r.target}" for r in fails))

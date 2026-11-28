@@ -38,15 +38,26 @@ def run(landing_root: str, base_url: str, client_id: str, client_secret: str) ->
     return {"rows": len(rows), "files": len(files), "updated_since": state.get("updated_since")}
 
 
-if __name__ == "__main__":
+def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--landing-root", required=True)
     ap.add_argument("--secret-scope", default="andes-credito")
     a = ap.parse_args()
+    try:
+        base_url = get_secret(a.secret_scope, "api-base-url", "API_URL")
+    except Exception as exc:  # Free Edition: la API corre fuera de Databricks y la ingesta se hace desde ahí
+        # Nota: en Databricks un SystemExit (incluso 0) marca la tarea como fallida: se usa return.
+        log.warning("API de cobranzas no configurada en este entorno (%s): se omite; los archivos llegan a landing "
+                    "desde fuera (scripts/upload_landing.py)", exc)
+        return
     out = run(
         a.landing_root,
-        get_secret(a.secret_scope, "api-base-url", "API_URL"),
+        base_url,
         get_secret(a.secret_scope, "cobranzas-client-id", "COBRANZAS_CLIENT_ID"),
         get_secret(a.secret_scope, "cobranzas-client-secret", "COBRANZAS_CLIENT_SECRET"),
     )
     log.info("resultado: %s", out)
+
+
+if __name__ == "__main__":
+    main()
