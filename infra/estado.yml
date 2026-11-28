@@ -2,4 +2,4 @@
 #   up        levantar todo (Neon + Azure + Databricks) y sacar capturas
 #   capturas  solo volver a sacar capturas
 #   down      borrar todo
-accion: down
+accion: up
