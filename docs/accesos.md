@@ -78,6 +78,11 @@ defecto, salvo que tu cuenta tenga políticas de red restrictivas).
 
 ## Estado al 28/11/2026
 
+Primer despliegue (Free Edition + Neon) hecho, evidenciado y **borrado**. La versión en Azure se levanta con
+[plataforma.md](plataforma.md): los únicos accesos que faltan son la identidad OIDC de Azure (un script en Cloud
+Shell) y la API key de Neon como secret de GitHub.
+
+
 | Acceso | Estado |
 |---|---|
 | Databricks Free Edition + token (formulario seguro) | ✅ usado: deploy, jobs, Genie, evaluación |

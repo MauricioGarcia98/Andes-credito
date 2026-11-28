@@ -89,12 +89,13 @@ resuelve solo: ahí sigue haciendo falta una persona.
 
 ## Estado
 
-**Hecho:** core en Neon, bundle desplegado en Databricks Free Edition (`andes_credito_dev`), bootstrap y corrida
-horaria en verde, conciliación exacta con el core, 38/38 controles de calidad en OK, 3 agentes Genie desplegados y
-evaluados, respuestas reales pegadas en los casos, capturas en [`capturas/databricks/`](capturas/databricks/).
+**Hecho y probado:** primer despliegue completo en Databricks Free Edition con el core en Neon (carga completa y
+corrida horaria en verde, conciliación exacta, 38/38 controles OK, Genie 10/10). La evidencia quedó en el repo
+([capturas](capturas/databricks/), [respuestas de Genie](casos/genie_respuestas/)) y después **se borró todo**
+(catálogo, jobs, pipeline, Genie, secretos y el proyecto de Neon), como se haría al cerrar un entorno.
 
-**Queda (opcional):** la versión con Azure (Event Hubs + App Service + Key Vault, ~USD 1-3/día), el CI/CD con
-service principal y aprobación a prod, y capturas de la interfaz web de Databricks (pide login: las sacás vos).
+**Versión final en Azure:** se levanta y se borra con un botón (`plataforma.yml`, ver [plataforma.md](plataforma.md)).
+Requiere una configuración de 10 minutos que solo puede hacer el dueño de la suscripción de Azure.
 
 ## Cómo leer el repo según quién sos
 
