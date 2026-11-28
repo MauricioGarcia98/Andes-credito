@@ -1,0 +1,188 @@
+# Paso a paso
+
+Comandos exactos, en orden. Cada bloque dice **dónde** se corre.
+Tiempo total estimado: 2-3 horas la primera vez (sin contar la grabación).
+
+> Antes de activar el trial de Azure Databricks, hacé los pasos 1 a 3 (todo local y gratis).
+> Los nombres de features de Databricks cambian seguido: si algo no aparece, buscalo en la doc de tu workspace.
+
+---
+
+## 0. Cuentas que necesitás
+
+| Cuenta | Para qué | Costo |
+|---|---|---|
+| GitHub (con Codespaces) | repo, CI/CD, entorno de trabajo | gratis |
+| Neon | Postgres del core | gratis (plan free) |
+| Azure (pay-as-you-go con alerta de presupuesto) | Event Hubs, App Service, Key Vault, Databricks | ~USD 1-3/día con todo prendido |
+| Azure Databricks (trial Premium 14 días) | lakehouse, Unity Catalog, Genie | DBUs gratis durante el trial |
+
+---
+
+## 1. Entorno de trabajo (Codespaces)
+
+```bash
+# En GitHub: Code → Codespaces → Create codespace on main (usa .devcontainer/)
+make install                         # si no lo corrió el devcontainer
+cp .env.example .env
+set -a && . ./.env && set +a         # repetilo en cada terminal nueva
+```
+
+## 2. Probar todo en local
+
+```bash
+docker compose up -d postgres
+make seed                            # ~35.000 préstamos activos, 16 meses (SIM_SCALE=0.1 para ir rápido)
+make api &                           # http://localhost:8000/docs
+make live                            # Ctrl+C para cortar
+make extract                         # extractores → ./data/landing
+make test                            # todo en verde antes de seguir
+```
+
+Chequeos rápidos:
+```bash
+curl -s localhost:8000/health
+curl -s localhost:8000/buro/v1/informes/30123456 -H "X-API-Key: dev-bureau-key"
+psql "$PG_DSN" -c "SELECT status, count(*) FROM core.loans GROUP BY 1"
+```
+
+## 3. Core en Neon
+
+1. En console.neon.tech: **New project** → nombre `andes-credito`, región más cercana (AWS São Paulo).
+2. Copiá la connection string (con `?sslmode=require`) y ponela en `.env` como `PG_DSN`.
+3. Cargá la historia en Neon:
+   ```bash
+   set -a && . ./.env && set +a
+   python -m generators.run_all seed --reset
+   ```
+
+## 4. Azure (Event Hubs, App Service, Key Vault, Databricks, presupuesto)
+
+```bash
+az login
+export PG_DSN="postgresql://...neon.tech/neondb?sslmode=require"
+export BUDGET_EMAIL="tu-mail"
+bash infra/azure/deploy.sh           # imprime API_URL, secretos y DATABRICKS_HOST: guardalos en .env
+export APP=app-andescredito-xxxxx    # el nombre que imprimió
+bash infra/azure/deploy_api.sh
+curl https://$APP.azurewebsites.net/health
+```
+
+Actualizá `.env`: `API_URL`, `WEBHOOK_SECRET`, `ADMIN_TOKEN`, `COBRANZAS_CLIENT_SECRET`, `BUREAU_API_KEY`,
+`DATABRICKS_HOST`, `EVENTHUB_NAME=pagos`, `PAYMENTS_SINK=webhook`.
+
+## 5. Databricks: catálogos, grupos y secretos
+
+1. **CLI**:
+   ```bash
+   databricks auth login --host "$DATABRICKS_HOST"
+   databricks current-user me
+   ```
+2. **SQL warehouse**: en el workspace, SQL Warehouses → el serverless "Starter" → copiá el ID a `.env`
+   (`DATABRICKS_WAREHOUSE_ID`).
+3. **Catálogos** (SQL editor):
+   ```sql
+   CREATE CATALOG IF NOT EXISTS andes_credito_dev;
+   CREATE CATALOG IF NOT EXISTS andes_credito_prod;
+   ```
+   Si pide managed location, usá la del metastore por defecto o creá una external location sobre ADLS.
+4. **Grupos** (Settings → Identity and access → Groups): `data_engineers`, `riesgo_analistas`,
+   `cobranzas_gestores`, `directorio`, `pii_readers`. Agregate a `data_engineers` y a `pii_readers`
+   (el job del buró corre con tu identidad en dev y necesita leer los DNI sin máscara; en prod, el service principal).
+5. **Secret scope respaldado por Key Vault**: abrí `https://<workspace>#secrets/createScope`
+   - Scope name: `andes-credito` · DNS name y Resource ID: los que imprimió `deploy.sh`.
+   - Verificá: `databricks secrets list-secrets andes-credito` → `pg-core-dsn`, `api-base-url`,
+     `cobranzas-client-id`, `cobranzas-client-secret`, `bureau-api-key`, `eventhub-connection-string`.
+
+## 6. Deploy del bundle a dev
+
+```bash
+export BUNDLE_VAR_warehouse_id=$DATABRICKS_WAREHOUSE_ID
+databricks bundle validate -t dev
+databricks bundle deploy -t dev
+databricks bundle run andes_credito_bootstrap -t dev     # DDL → carga completa → pipeline → backfill → vistas → permisos
+```
+
+Para leer pagos en vivo desde Event Hubs en dev:
+```bash
+databricks bundle deploy -t dev --var payments_eventhubs_enabled=true --var eventhubs_namespace=<EVENTHUBS_NAMESPACE>
+```
+
+La empresa en vivo, contra Azure:
+```bash
+python -m generators.run_all live --interval 300      # webhooks → API → Event Hubs
+databricks bundle run andes_credito_hourly -t dev       # o despausá el schedule
+```
+
+Comprobaciones (SQL editor):
+```sql
+SELECT * FROM andes_credito_dev.ops.conciliacion_core;
+SELECT MEASURE(`Mora`) FROM andes_credito_dev.gold.mv_cartera
+WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM andes_credito_dev.gold.portfolio_snapshot);
+SELECT * FROM andes_credito_dev.ops.data_quality_results ORDER BY run_ts DESC LIMIT 30;
+```
+
+## 7. Genie Agents
+
+```bash
+python scripts/deploy_genie.py --catalog andes_credito_dev --warehouse-id $DATABRICKS_WAREHOUSE_ID
+python scripts/genie_eval.py  --catalog andes_credito_dev --warehouse-id $DATABRICKS_WAREHOUSE_ID
+```
+En la UI del agente DataOps, agregá las funciones `andes_credito_dev.ops.*` como *trusted assets* si tu
+workspace lo permite (así Genie las llama como herramientas).
+
+## 8. Dashboard
+
+El bundle ya lo desplegó ("AndesCrédito · Cartera y mora"). Abrilo, revisá y **Publish**. Opcional: vincular
+el Genie Agent de Riesgo ("Ask Genie").
+
+## 9. Incidentes (uno por vez, grabando)
+
+Ciclo para cada uno: script → corrida horaria → ticket en `ops.tickets` → investigar con Genie DataOps →
+reproducir en dev → (el fix ya está en el repo: mostralo y mostrá el test) → reproceso → postmortem.
+
+```bash
+python -m generators.chaos.inc01_webhooks_duplicados --rate 0.4     # después: --revert
+python -m generators.chaos.inc02_reverso_tardio --n 60
+python -m generators.chaos.inc03_montos_double
+python -m generators.chaos.inc04_buro_timeouts --rate 0.6           # después: --revert
+python -m generators.chaos.inc05_hard_delete --n 15                 # --no-outbox = core viejo
+python -m generators.chaos.inc06_genie_mora --catalog andes_credito_dev --warehouse-id $DATABRICKS_WAREHOUSE_ID
+python -m generators.chaos.bonus_api_paginacion                     # después: --revert
+python -m generators.chaos.bonus_rate_limit_token                   # después: --revert
+```
+
+Después de cada uno:
+```bash
+databricks bundle run andes_credito_hourly -t dev
+databricks bundle run andes_credito_reprocess_snapshot -t dev --params start_date=2026-11-01,end_date=2026-11-28
+python scripts/ticket.py close TCK-XXXX --resolution "Ver docs/postmortems/0N-....md"
+```
+
+## 10. CI/CD y prod
+
+1. Service principal en Databricks (Settings → Identity → Service principals) con secreto OAuth;
+   dale `USE CATALOG`/`ALL PRIVILEGES` en `andes_credito_prod` y agregalo a `data_engineers`.
+2. En GitHub → Settings:
+   - Variables: `DATABRICKS_HOST`, `DATABRICKS_WAREHOUSE_ID`, `EVENTHUBS_NAMESPACE`.
+   - Secrets: `DATABRICKS_CLIENT_ID`, `DATABRICKS_CLIENT_SECRET`.
+   - Environments: `dev` y `prod` (en `prod`, *required reviewers* = vos).
+3. PR → `ci.yml` (lint, tests, validate). Merge a main → `deploy.yml` despliega dev.
+4. Actions → deploy → Run workflow → `prod` → aprobar → deploy + Genie + **evaluación de Genie** (bloquea si falla).
+5. Primera vez en prod: `databricks bundle run andes_credito_bootstrap -t prod`.
+
+## 11. Variante Databricks Free Edition (ensayo sin costo)
+
+- Sin Event Hubs ni App Service: `PAYMENTS_SINK=files`, `LANDING_TARGET=dbfs:/Volumes/andes_credito_dev/raw/landing`.
+- El core y la API pueden quedar en Codespaces: los extractores corren **en Codespaces** contra la API local y
+  escriben al Volume con el SDK; en Databricks corrés solo `pipeline`, `snapshot` y `quality_checks`.
+- `SIM_SCALE=0.1` para que todo entre en la cuota diaria.
+
+## 12. Apagar todo
+
+```bash
+# Ctrl+C en generators.live
+databricks bundle destroy -t dev
+bash infra/azure/destroy.sh          # borra el resource group completo
+```
+El repo queda como evidencia (código, tests, postmortems, capturas en `docs/`).

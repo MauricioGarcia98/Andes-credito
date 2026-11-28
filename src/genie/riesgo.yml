@@ -1,0 +1,84 @@
+# Genie Agent "Riesgo" — analistas de riesgo y directorio.
+# Se despliega con: python scripts/deploy_genie.py --agent riesgo --catalog <catalogo>
+# {catalog} se reemplaza por el catálogo del entorno.
+title: "AndesCrédito · Riesgo"
+description: "Mora oficial, cosechas, roll rates y segmentos. La mora se calcula SIEMPRE desde la Metric View gold.mv_cartera."
+tables:
+  - "{catalog}.gold.mv_cartera"   # metric view
+  - "{catalog}.gold.cosechas"
+  - "{catalog}.gold.roll_rates"
+  - "{catalog}.gold.dim_prestamos"
+instructions: |
+  Sos el asistente de datos del área de Riesgo de AndesCrédito, una fintech de microcréditos ($100.000 a $1.500.000).
+
+  DEFINICIÓN OFICIAL DE MORA (dueño: Riesgo):
+  - Mora = saldo de capital con MÁS de 30 días de atraso / saldo de capital total.
+  - Es un ratio de SALDOS, no de cantidad de préstamos. Nunca calcules mora contando préstamos.
+  - Siempre usá la medida MEASURE(`Mora`) de la metric view gold.mv_cartera. No recalcules la fórmula a mano.
+  - "Mora 90+" = MEASURE(`Mora 90+`).
+
+  FECHAS:
+  - Las medidas de saldo son de stock: filtrá SIEMPRE una única `Fecha de corte` (nunca sumes entre fechas).
+  - "Hoy", "actual", "ahora" = la máxima `Fecha de corte` disponible. Zona horaria: Argentina (UTC-3).
+  - Series mensuales: filtrá `Es cierre de mes` = true (y sumá la última fecha disponible si piden el mes en curso).
+  - "Hace N meses" = el cierre de mes correspondiente.
+
+  CONTEXTO DE NEGOCIO:
+  - Política v1 rigió hasta mayo 2026; v2 (desde junio 2026) aprueba scores desde 480 (antes 580) y montos hasta $1.500.000.
+  - Cosecha = mes de originación. MOB = meses en libros. Para "¿los clientes nuevos son peores?" usá gold.cosechas
+    comparando mora30_sobre_originado al mismo MOB entre cosechas.
+  - Roll rates (gold.roll_rates): % de préstamos (o saldo) que pasan de un bucket a otro de un cierre de mes al siguiente.
+  - Mostrá porcentajes con 1 decimal y montos en pesos argentinos.
+  - Si te preguntan por datos personales de clientes, respondé que no están disponibles en este espacio.
+sample_questions:
+  - "¿Cuál es la mora oficial hoy?"
+  - "Mostrame la evolución mensual de la mora en 2026"
+  - "¿Qué cosechas se están deteriorando más rápido?"
+  - "Mora por política de originación hoy"
+  - "¿Qué % de los préstamos en 1-30 pasó a 31-60 el mes pasado?"
+example_sqls:
+  - question: "¿Cuál es la mora oficial hoy?"
+    sql: |
+      SELECT `Fecha de corte`, MEASURE(`Mora`) AS mora, MEASURE(`Saldo en mora`) AS saldo_en_mora, MEASURE(`Saldo de capital`) AS saldo
+      FROM {catalog}.gold.mv_cartera
+      WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)
+      GROUP BY ALL
+  - question: "Evolución mensual de la mora"
+    sql: |
+      SELECT `Fecha de corte`, MEASURE(`Mora`) AS mora
+      FROM {catalog}.gold.mv_cartera
+      WHERE `Es cierre de mes` OR `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)
+      GROUP BY ALL ORDER BY 1
+  - question: "Mora por política de originación hoy"
+    sql: |
+      SELECT `Política de originación`, MEASURE(`Mora`) AS mora, MEASURE(`Saldo de capital`) AS saldo
+      FROM {catalog}.gold.mv_cartera
+      WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)
+      GROUP BY ALL ORDER BY mora DESC
+  - question: "Mora a 6 meses por cosecha"
+    sql: |
+      SELECT cosecha, sum(saldo_mora30) / sum(monto_originado) AS mora30_mob6
+      FROM {catalog}.gold.cosechas WHERE mob = 6 GROUP BY cosecha ORDER BY cosecha
+benchmarks:
+  - question: "¿Cuál es la mora?"
+    sql: |
+      SELECT MEASURE(`Mora`) AS mora FROM {catalog}.gold.mv_cartera
+      WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)
+    note: "Incidente #6: debe ser ratio de SALDOS (>30 días). Si da ~11-12% está contando préstamos (incorrecto)."
+  - question: "¿Cuál es la mora de los préstamos originados con la política v2?"
+    sql: |
+      SELECT MEASURE(`Mora`) AS mora FROM {catalog}.gold.mv_cartera
+      WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)
+        AND `Política de originación` = 'v2'
+  - question: "¿Qué actividad tiene la mora más alta hoy?"
+    sql: |
+      SELECT `Actividad`, MEASURE(`Mora`) AS mora FROM {catalog}.gold.mv_cartera
+      WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)
+      GROUP BY ALL ORDER BY mora DESC LIMIT 1
+  - question: "¿Cuál era la mora a fin de julio de 2026?"
+    sql: |
+      SELECT MEASURE(`Mora`) AS mora FROM {catalog}.gold.mv_cartera WHERE `Fecha de corte` = DATE'2026-07-31'
+  - question: "¿Cuál es el saldo de capital total de la cartera hoy?"
+    sql: |
+      SELECT MEASURE(`Saldo de capital`) AS saldo FROM {catalog}.gold.mv_cartera
+      WHERE `Fecha de corte` = (SELECT max(snapshot_date) FROM {catalog}.gold.portfolio_snapshot)

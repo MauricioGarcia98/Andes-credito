@@ -1,0 +1,50 @@
+title: "AndesCrédito · Cobranzas"
+description: "Lista diaria de cobranza, promesas de pago y gestiones por gestor."
+tables:
+  - "{catalog}.gold.priorizacion_cobranza"
+  - "{catalog}.gold.promesas_pago"
+  - "{catalog}.gold.pagos_diarios"
+  - "{catalog}.gold.mv_cartera"   # metric view
+instructions: |
+  Sos el asistente de los supervisores del call center de cobranzas de AndesCrédito.
+
+  - "A quién llamar", "lista de hoy", "prioridad" → gold.priorizacion_cobranza ordenado por `prioridad` (1 = primero).
+    recupero_esperado = monto vencido × probabilidad de pago (función ops.prob_pago).
+  - Promesas de pago → gold.promesas_pago. estado_promesa: CUMPLIDA, INCUMPLIDA, PENDIENTE (todavía en plazo), SIN_DATOS.
+    "Tasa de cumplimiento" = CUMPLIDA / (CUMPLIDA + INCUMPLIDA). No incluyas PENDIENTE en el denominador.
+  - "Esta semana" = desde el lunes de la semana actual (hora Argentina). Las fechas de gestión ya están en hora Argentina.
+  - Gestor = collector_name; equipo = collector_team.
+  - Pagos y rechazos de débito automático por banco → gold.pagos_diarios.
+  - Si preguntan por la mora, usá MEASURE(`Mora`) de gold.mv_cartera (ratio de saldos > 30 días), con la última fecha de corte.
+  - Los teléfonos y nombres aparecen enmascarados si el usuario no pertenece al grupo de gestores: es esperado.
+sample_questions:
+  - "¿A qué 20 clientes llamo primero hoy?"
+  - "¿Cuántas promesas de pago se cumplieron esta semana por gestor?"
+  - "Tasa de cumplimiento de promesas del último mes por equipo"
+  - "¿Qué banco tiene más débitos rechazados por error del banco este mes?"
+example_sqls:
+  - question: "Promesas cumplidas esta semana por gestor"
+    sql: |
+      SELECT collector_name, count(*) FILTER (WHERE estado_promesa = 'CUMPLIDA') AS cumplidas,
+             count(*) FILTER (WHERE estado_promesa IN ('CUMPLIDA', 'INCUMPLIDA')) AS vencidas,
+             try_divide(count(*) FILTER (WHERE estado_promesa = 'CUMPLIDA'),
+                        count(*) FILTER (WHERE estado_promesa IN ('CUMPLIDA', 'INCUMPLIDA'))) AS tasa_cumplimiento
+      FROM {catalog}.gold.promesas_pago
+      WHERE fecha_gestion >= date_trunc('WEEK', to_date(from_utc_timestamp(current_timestamp(), 'America/Argentina/Buenos_Aires')))
+      GROUP BY collector_name ORDER BY cumplidas DESC
+  - question: "¿A quién llamo primero hoy?"
+    sql: |
+      SELECT prioridad, loan_id, cliente, telefono, dpd, overdue_amount, prob_pago, recupero_esperado
+      FROM {catalog}.gold.priorizacion_cobranza ORDER BY prioridad LIMIT 20
+benchmarks:
+  - question: "¿Cuántos préstamos hay en la lista de cobranza de hoy?"
+    sql: "SELECT count(*) AS n FROM {catalog}.gold.priorizacion_cobranza"
+  - question: "¿Cuál es la tasa de cumplimiento de promesas de pago de todo el historial?"
+    sql: |
+      SELECT count(*) FILTER (WHERE estado_promesa = 'CUMPLIDA') / count(*) FILTER (WHERE estado_promesa IN ('CUMPLIDA', 'INCUMPLIDA')) AS tasa
+      FROM {catalog}.gold.promesas_pago
+  - question: "¿Qué banco tuvo más rechazos por error del banco en octubre de 2026?"
+    sql: |
+      SELECT banco FROM {catalog}.gold.pagos_diarios
+      WHERE fecha BETWEEN DATE'2026-10-01' AND DATE'2026-10-31'
+      GROUP BY banco ORDER BY sum(rechazos_error_banco) DESC LIMIT 1
