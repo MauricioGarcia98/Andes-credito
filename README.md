@@ -5,6 +5,11 @@
 > Proyecto de portfolio de **Mauricio Nahuel García** ([MauricioGarcia98](https://github.com/MauricioGarcia98)).
 > La empresa es inventada. Los problemas, las fuentes y las fallas son los que pasan en producción.
 
+![Arquitectura general](docs/arquitectura/img/01-general.png)
+
+📐 [10 diagramas de arquitectura y diseño](docs/arquitectura/) · 📸 [Capturas](docs/capturas/) ·
+🧭 [Paso a paso](Paso%20a%20paso.md) · 🧯 [Postmortems](docs/postmortems/) · 🎤 [Guía de entrevista](docs/entrevista.md)
+
 ---
 
 ## El problema de negocio
@@ -30,6 +35,15 @@ Preguntas que responde:
 
 > Los datos simulados traen tres causas mezcladas (política v2 desde jun-2026, falla del débito automático de
 > "Banco del Plata" desde sep-2026 y deterioro de gastronomía desde jul-2026). El análisis tiene que separarlas.
+
+### Lo que muestran los datos
+
+Corriendo el SQL real del pipeline con Spark local sobre los datos simulados (`scripts/local_lakehouse.py`):
+la mora oficial pasa de **5,3 % (jul) a 9,6 % (hoy)**; las cosechas de la política v2 son peores **al mismo mes
+en libros**; desde septiembre aparecen los débitos rechazados por error del banco; y gastronomía tiene la mora
+más alta. La línea punteada es la "mora" que daba Genie contando préstamos (incidente #6).
+
+![Análisis local](docs/capturas/11-analisis-local.png)
 
 ---
 
@@ -68,7 +82,14 @@ flowchart LR
   QA --> GD[Genie DataOps<br/>system tables + UC functions]
 ```
 
-Diagramas Excalidraw (general y detallado): [`docs/arquitectura/`](docs/arquitectura/).
+Diez diagramas Excalidraw editables (general, ingesta, medallion, snapshot y métricas, Genie e IA, CI/CD,
+gobierno, incidentes, modelo de datos y orquestación): [`docs/arquitectura/`](docs/arquitectura/).
+
+| Ingesta | Medallion |
+|---|---|
+| ![](docs/arquitectura/img/02-ingesta.png) | ![](docs/arquitectura/img/03-medallion.png) |
+| **Genie e IA** | **Incidentes** |
+| ![](docs/arquitectura/img/05-genie-e-ia.png) | ![](docs/arquitectura/img/08-incidentes.png) |
 
 ### Capas
 
@@ -141,7 +162,7 @@ respuesta correcta. `scripts/deploy_genie.py` los despliega y `scripts/genie_eva
 ├── source_apis/                 # API de la empresa (FastAPI): cobranzas, buró, webhooks, caos
 ├── generators/                  # simulador de la empresa (seed + live) y chaos/ (incidentes)
 ├── infra/                       # Postgres DDL, scripts de Azure (deploy / destroy)
-├── scripts/                     # Genie deploy/eval, tickets, dashboard, diagramas
+├── scripts/                     # Genie deploy/eval, tickets, dashboard, diagramas (kit de íconos), capturas, análisis local
 ├── tests/                       # unitarios, SQL con Spark local, integración con Postgres, bundle
 ├── docs/                        # arquitectura, contratos, runbooks, postmortems, guía de entrevista
 └── .github/workflows/           # ci.yml (lint + tests + validate) · deploy.yml (dev auto, prod con aprobación)
@@ -163,6 +184,7 @@ make seed                                # 16 meses de historia
 make api &                               # API de la empresa en :8000
 make live                                # la empresa "viva"
 make test                                # unitarios + SQL con Spark local + integración
+python scripts/local_lakehouse.py        # el SQL del pipeline con Spark local → gráfico de hallazgos
 ```
 
 En la nube: Neon (core) → Azure (`infra/azure/deploy.sh`: Event Hubs, App Service, Key Vault, Databricks,

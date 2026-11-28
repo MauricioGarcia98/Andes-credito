@@ -43,3 +43,9 @@ genie:
 
 genie-eval:
 	$(PY) scripts/genie_eval.py --catalog andes_credito_dev --warehouse-id $(DATABRICKS_WAREHOUSE_ID)
+
+diagrams:           ## diagramas Excalidraw → docs/arquitectura (SVG + PNG)
+	$(PY) scripts/diagrams/build.py && npm install --no-save && node scripts/render/render_excalidraw.js
+
+analysis:           ## SQL del pipeline con Spark local → docs/capturas/11-analisis-local.png
+	$(PY) scripts/local_lakehouse.py

@@ -102,3 +102,18 @@ def test_buro_cache_presupuesto_y_timeouts():
     assert attempts["n"] == 2 + 3  # el DNI lento se intentó 2 veces, no 5
     assert c.stats.cost == Decimal("1050.00")
     assert json.dumps(out)  # serializable
+
+
+def test_token_corto_no_se_pide_en_cada_request():
+    """Bug encontrado con el caos de token de 60 s: el margen fijo de renovación (60 s) renovaba siempre."""
+    from andes_credito.clients.collections import TokenManager
+
+    calls = {"n": 0}
+
+    def handler(req):
+        calls["n"] += 1
+        return httpx.Response(200, json={"access_token": f"t{calls['n']}", "expires_in": 60})
+
+    tm = TokenManager(httpx.Client(transport=httpx.MockTransport(handler), base_url="http://x"), "/oauth/token", "a", "b")
+    tokens = {tm.token() for _ in range(50)}
+    assert calls["n"] == 1 and tokens == {"t1"}

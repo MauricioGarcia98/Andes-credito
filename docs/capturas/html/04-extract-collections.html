@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset='utf-8'><style>
+body{margin:0;background:#e9ecef;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:28px}
+.win{max-width:1180px;margin:auto;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.25);background:#1e1e2e}
+.bar{background:#2b2b3c;padding:10px 14px;display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%}.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+.title{color:#cdd6f4;font-size:13px;margin-left:12px;opacity:.85}
+pre{margin:0;padding:18px 20px;color:#cdd6f4;font:13.5px/1.5 'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.p{color:#a6e3a1}.c{color:#f9e2af}.ok{color:#a6e3a1}.err{color:#f38ba8}.warn{color:#fab387}.dim{color:#7f849c}.hi{color:#89b4fa}
+</style></head><body><div class='win'><div class='bar'><span class='dot r'></span><span class='dot y'></span><span class='dot g'></span><span class='title'>API de cobranzas: OAuth2 + cursor + validación del total</span></div><pre><span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">python src/jobs/extract_collections.py --landing-root data/landing</span>
+<span class="ok">2026-11-28 09:22:08,420 INFO httpx HTTP Request: POST http://localhost:8000/oauth/token &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,443 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500 &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,459 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEwLTE1VDEyOjQ5OjAwKzAwOjAwIiwgMTY4ODld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,475 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEwLTMxVDE1OjM4OjAwKzAwOjAwIiwgODI1Ml0 &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,490 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTExLTE0VDE0OjU0OjAwKzAwOjAwIiwgMTI1ODFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,504 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTExLTI0VDIwOjUwOjAwKzAwOjAwIiwgMTcxNjVd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,519 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEyLTA0VDEzOjAxOjAwKzAwOjAwIiwgMjU2OTFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,533 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEyLTExVDE4OjU1OjAwKzAwOjAwIiwgMjgxNjJd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,547 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEyLTE4VDEzOjQ1OjAwKzAwOjAwIiwgMjUyNjVd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,561 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEyLTI0VDE2OjE3OjAwKzAwOjAwIiwgMjE4NjJd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,575 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI1LTEyLTMwVDE1OjIyOjAwKzAwOjAwIiwgMTE3NDFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,590 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAxLTA1VDE1OjU5OjAwKzAwOjAwIiwgNDI2Nl0 &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,605 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAxLTEwVDE1OjMzOjAwKzAwOjAwIiwgMjUyNjhd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,619 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAxLTE1VDEzOjQ1OjAwKzAwOjAwIiwgNDEyODZd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,632 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAxLTE5VDE4OjI4OjAwKzAwOjAwIiwgMzE1ODhd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,647 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAxLTI0VDEyOjQzOjAwKzAwOjAwIiwgMjExMTVd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,661 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAxLTI4VDEzOjU3OjAwKzAwOjAwIiwgNTYxOTld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,677 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAyLTAxVDEzOjUzOjAwKzAwOjAwIiwgNTAwNDFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,695 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAyLTA1VDEzOjM3OjAwKzAwOjAwIiwgNTg2Njld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:08,714 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTAyLTA5VDEyOjUyOjAwKzAwOjAwIiwgOTIxXQ &quot;HTTP/1.1 200 OK&quot;</span>
+… (183 líneas más) …
+<span class="ok">2026-11-28 09:22:11,432 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTAxVDEzOjM3OjAwKzAwOjAwIiwgNjgzNzdd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,445 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTAxVDE5OjQxOjAwKzAwOjAwIiwgMTA0NzU4XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,459 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTAyVDE2OjQ5OjAwKzAwOjAwIiwgNDcxMzFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,473 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTAzVDEzOjU4OjAwKzAwOjAwIiwgMTE1NTQzXQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,490 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTAzVDIwOjQ3OjAwKzAwOjAwIiwgMTA1NTMzXQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,504 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA0VDE3OjU4OjAwKzAwOjAwIiwgMTE5MzY2XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,518 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA1VDE1OjIxOjAwKzAwOjAwIiwgODM4ODFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,532 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA2VDEyOjEyOjAwKzAwOjAwIiwgOTA3MTVd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,546 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA2VDE4OjEyOjAwKzAwOjAwIiwgNzg3Mjld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,560 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA3VDE1OjE3OjAwKzAwOjAwIiwgNjE5MThd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,574 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA4VDEyOjQ0OjAwKzAwOjAwIiwgNjUxNjld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,588 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA4VDE4OjI4OjAwKzAwOjAwIiwgNjYzNzhd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,601 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTA5VDE1OjA5OjAwKzAwOjAwIiwgNzU2NTRd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,615 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTEwVDEyOjI5OjAwKzAwOjAwIiwgODY1ODld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,628 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTEwVDE4OjI1OjAwKzAwOjAwIiwgNDczMTZd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,642 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTExVDE1OjQzOjAwKzAwOjAwIiwgODI4MjJd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,656 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTEyVDEzOjI3OjAwKzAwOjAwIiwgMTA0ODE3XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,669 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTEyVDE5OjExOjAwKzAwOjAwIiwgODY1MTld &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,683 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTEzVDE1OjU4OjAwKzAwOjAwIiwgMTkxNDRd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,696 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE0VDEyOjM1OjAwKzAwOjAwIiwgMTEwMzUwXQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,710 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE0VDE4OjI4OjAwKzAwOjAwIiwgNzAyNzFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,724 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE1VDE1OjA2OjAwKzAwOjAwIiwgMTE4MjE1XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,738 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE1VDIwOjQ5OjAwKzAwOjAwIiwgMTAzMzk5XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,752 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE2VDE3OjQxOjAwKzAwOjAwIiwgMjA4NjVd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,766 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE3VDE0OjI4OjAwKzAwOjAwIiwgNzY4ODJd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,780 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE3VDIwOjI0OjAwKzAwOjAwIiwgNDYwNDhd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,794 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE4VDE3OjAwOjAwKzAwOjAwIiwgMTA4Nzc3XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,808 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE5VDE0OjA4OjAwKzAwOjAwIiwgNzg1NTRd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,822 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTE5VDE5OjQxOjAwKzAwOjAwIiwgMTE4MTQ2XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,836 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTIwVDE2OjE2OjAwKzAwOjAwIiwgMTA4MjU1XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,850 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTIxVDEyOjQ3OjAwKzAwOjAwIiwgMTAwMjEzXQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,864 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTIxVDE4OjAyOjAwKzAwOjAwIiwgMTA1ODk1XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,878 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTIyVDE0OjQ1OjAwKzAwOjAwIiwgOTEzMzFd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,892 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTIyVDIwOjE3OjAwKzAwOjAwIiwgOTI3MTZd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,906 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTIzVDE2OjUzOjAwKzAwOjAwIiwgNzU3Njdd &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,920 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTI0VDEzOjQ5OjAwKzAwOjAwIiwgMTE4NjA1XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,934 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTI0VDE5OjM2OjAwKzAwOjAwIiwgMTA1NTg1XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,948 INFO httpx HTTP Request: GET http://localhost:8000/cobranzas/v1/gestiones?limit=500&amp;cursor=WyIyMDI2LTExLTI1VDE2OjI3OjAwKzAwOjAwIiwgMTA1NTM2XQ &quot;HTTP/1.1 200 OK&quot;</span>
+<span class="ok">2026-11-28 09:22:11,949 INFO andes_credito.clients.collections gestiones leídas: 119958 (esperadas 119958)</span>
+<span class="ok">2026-11-28 09:22:12,674 INFO extract_collections resultado: {&#x27;rows&#x27;: 119958, &#x27;files&#x27;: 3, &#x27;updated_since&#x27;: &#x27;2026-11-25T20:59:00Z&#x27;}</span>
+
+<span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">ls -la data/landing/collections/actions/</span>
+total 46164
+drwxr-xr-x 2 root root     4096 Nov 28 09:22 .
+drwxr-xr-x 3 root root     4096 Nov 28 09:22 ..
+-rw-r--r-- 1 root root 19716752 Nov 28 09:22 actions-20261128T092211950162-0000-9facaf.jsonl
+-rw-r--r-- 1 root root 19689382 Nov 28 09:22 actions-20261128T092211950162-0001-8845c6.jsonl
+-rw-r--r-- 1 root root  7852780 Nov 28 09:22 actions-20261128T092211950162-0002-32c46f.jsonl
+</pre></div></body></html>

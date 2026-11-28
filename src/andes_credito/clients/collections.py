@@ -34,17 +34,22 @@ class TokenManager:
     refresh_margin_s: int = 60
     _token: str | None = None
     _expires_at: float = 0.0
+    _margin: float = 0.0
 
     def token(self) -> str:
-        if self._token is None or time.time() >= self._expires_at - self.refresh_margin_s:
+        if self._token is None or time.time() >= self._expires_at - self._margin:
             resp = self.client.post(
                 self.token_url,
                 data={"grant_type": "client_credentials", "client_id": self.client_id, "client_secret": self.client_secret},
             )
             resp.raise_for_status()
             body = resp.json()
+            ttl = int(body.get("expires_in", 3600))
             self._token = body["access_token"]
-            self._expires_at = time.time() + int(body.get("expires_in", 3600))
+            self._expires_at = time.time() + ttl
+            # Renovar un poco antes de que venza, pero nunca con un margen mayor al 20 % del TTL:
+            # con tokens cortos (60 s) un margen fijo de 60 s pedía un token nuevo en CADA request.
+            self._margin = min(self.refresh_margin_s, ttl * 0.2)
         return self._token
 
     def invalidate(self) -> None:

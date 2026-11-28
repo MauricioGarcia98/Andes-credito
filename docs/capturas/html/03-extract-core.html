@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset='utf-8'><style>
+body{margin:0;background:#e9ecef;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:28px}
+.win{max-width:1180px;margin:auto;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.25);background:#1e1e2e}
+.bar{background:#2b2b3c;padding:10px 14px;display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%}.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+.title{color:#cdd6f4;font-size:13px;margin-left:12px;opacity:.85}
+pre{margin:0;padding:18px 20px;color:#cdd6f4;font:13.5px/1.5 'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.p{color:#a6e3a1}.c{color:#f9e2af}.ok{color:#a6e3a1}.err{color:#f38ba8}.warn{color:#fab387}.dim{color:#7f849c}.hi{color:#89b4fa}
+</style></head><body><div class='win'><div class='bar'><span class='dot r'></span><span class='dot y'></span><span class='dot g'></span><span class='title'>Extracción incremental del core (Postgres → landing)</span></div><pre><span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">python src/jobs/extract_core.py --landing-root data/landing | head -25</span>
+{
+  &quot;run_started&quot;: &quot;2026-11-28T09:21:59.722601+00:00&quot;,
+  &quot;tables&quot;: {
+    &quot;clients&quot;: {
+      &quot;rows&quot;: 47047,
+      &quot;files&quot;: 1
+    },
+    &quot;applications&quot;: {
+      &quot;rows&quot;: 55301,
+      &quot;files&quot;: 2
+    },
+    &quot;loans&quot;: {
+      &quot;rows&quot;: 44185,
+      &quot;files&quot;: 1
+    },
+    &quot;installments&quot;: {
+      &quot;rows&quot;: 490266,
+      &quot;files&quot;: 10
+    }
+  },
+  &quot;deletes&quot;: {},
+  &quot;state&quot;: {
+    &quot;clients&quot;: {
+      &quot;watermark&quot;: &quot;2026-11-28T09:21:55.339998+00:00&quot;
+    },
+2026-11-28 09:22:00,297 INFO andes_credito.extract.core core.clients: 47047 filas en 1 archivos
+2026-11-28 09:22:00,915 INFO andes_credito.extract.core core.applications: 55301 filas en 2 archivos
+2026-11-28 09:22:01,579 INFO andes_credito.extract.core core.loans: 44185 filas en 1 archivos
+2026-11-28 09:22:07,866 INFO andes_credito.extract.core core.installments: 490266 filas en 10 archivos
+
+<span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">python src/jobs/extract_core.py --landing-root data/landing | python -c &#x27;import json,sys; d=json.load(sys.stdin); print(&quot;segunda corrida (incremental):&quot;, {t: v[&quot;rows&quot;] for t, v in d[&quot;tables&quot;].items()})&#x27;</span>
+segunda corrida (incremental): {&#x27;clients&#x27;: 1, &#x27;applications&#x27;: 3, &#x27;loans&#x27;: 107, &#x27;installments&#x27;: 1917}
+2026-11-28 09:22:08,096 INFO andes_credito.extract.core core.clients: 1 filas en 1 archivos
+2026-11-28 09:22:08,097 INFO andes_credito.extract.core core.applications: 3 filas en 1 archivos
+2026-11-28 09:22:08,100 INFO andes_credito.extract.core core.loans: 107 filas en 1 archivos
+2026-11-28 09:22:08,137 INFO andes_credito.extract.core core.installments: 1917 filas en 1 archivos
+
+<span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">ls data/landing/core/*/ | head -20</span>
+data/landing/core/_control/:
+control-20261128T092159.json
+control-20261128T092208.json
+
+data/landing/core/applications/:
+applications-20261128T092200297637-0000-56faa9.jsonl
+applications-20261128T092200297637-0001-30341e.jsonl
+applications-20261128T092208096854-0000-803e32.jsonl
+
+data/landing/core/clients/:
+clients-20261128T092159732825-0000-65576c.jsonl
+clients-20261128T092208095020-0000-e23801.jsonl
+
+data/landing/core/installments/:
+installments-20261128T092201579500-0000-dcb77f.jsonl
+installments-20261128T092201579500-0001-cad971.jsonl
+installments-20261128T092201579500-0002-29d854.jsonl
+installments-20261128T092201579500-0003-e0e095.jsonl
+installments-20261128T092201579500-0004-bba146.jsonl
+installments-20261128T092201579500-0005-8a91f8.jsonl
+</pre></div></body></html>

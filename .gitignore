@@ -12,3 +12,5 @@ data/
 spark-warehouse/
 metastore_db/
 derby.log
+scripts/diagrams/build/
+node_modules/
