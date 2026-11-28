@@ -778,6 +778,235 @@ def casos():
     return d
 
 
+# =============================================================================== 12 plataforma Azure
+@diagram
+def plataforma_azure():
+    d = Diagram("12-plataforma-azure", "Dónde corre cada cosa: GitHub → Azure → Databricks → Neon",
+                "Vista de despliegue. Todo se crea y se borra desde GitHub Actions, sin contraseñas (OIDC).")
+    x = 42
+    for s_, th in [("1 resource group: se borra entero", "gray"), ("0 claves en el repo", "green"),
+                   ("eastus2: Azure y Neon en la misma región", "blue"), ("Databricks trial: Premium gratis 14 días", "red"),
+                   ("~USD 1-3/día prendido", "yellow")]:
+        x += d.chip(x, 112, s_, th, size=16, h=34) + 14
+
+    # GitHub
+    d.zone(40, 180, 400, 1060, "GitHub", "gray", "git", "el repo es la única fuente de verdad")
+    repo = d.card(60, 260, 360, 120, "Repositorio", "código · SQL · bundle · Genie\ninfra · docs · capturas", "gray", "git")
+    ci = d.card(60, 420, 360, 110, "ci.yml", "en cada PR: lint, 60 tests,\nbundle validate, sin secretos", "green", "check")
+    d.card(60, 570, 360, 110, "deploy.yml", "merge a main → dev\nprod con aprobación + eval Genie", "blue", "gear")
+    plat = d.card(60, 720, 360, 130, "plataforma.yml", "up · capturas · down\n(botón o infra/estado.yml)", "orange", "bolt")
+    d.card(60, 890, 360, 110, "Environment 'azure'", "solo este environment puede\npedir el token OIDC", "violet", "lock")
+    d.note(60, 1040, 360, 170, "Secretos en GitHub: solo NEON_API_KEY.\nVariables (no secretas): AZURE_CLIENT_ID,\nTENANT_ID, SUBSCRIPTION_ID, DOMAIN.\n\n"
+           "Azure no tiene contraseña: GitHub firma\nun token y Entra ID lo cambia por uno\nde Azure por 1 hora.", "yellow", 14)
+    d.arrow(start=repo, end=ci, stroke=C["gray"])
+
+    # Azure
+    d.zone(480, 180, 1180, 1060, "Azure · suscripción", "blue", "cloud", "todo lo crea infra/azure/deploy.sh (idempotente)")
+    entra = d.card(500, 260, 360, 130, "Entra ID", "app gh-andes-credito (OIDC)\n+ usuario temporal de capturas\n(se borra con down)", "violet", "person")
+    d.rect(880, 250, 760, 970, C["blue"], "#ffffff", sw=2, dashed=True, rough=0)
+    d.text(900, 262, "rg-andescredito", 22, C["blue"], HAND)
+    app = d.card(900, 310, 350, 130, "App Service (B1)", "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth", "cyan", "api")
+    eh = d.card(1270, 310, 350, 130, "Event Hubs (Basic)", "hub 'pagos', 2 particiones\nprotocolo Kafka", "blue", "stream")
+    kv = d.card(900, 470, 350, 130, "Key Vault", "DSN de Neon, claves de la API,\nconexión de Event Hubs\n(única fuente de secretos)", "yellow", "key")
+    st = d.card(1270, 470, 350, 130, "Storage ADLS Gen2", "contenedor 'lakehouse'\ntablas Delta del catálogo", "teal", "db")
+    ac = d.card(1270, 630, 350, 110, "Access Connector", "identidad administrada de\nDatabricks sobre el storage", "teal", "shield")
+    dbw = d.card(900, 630, 350, 270, "Azure Databricks", "workspace (trial / Premium)\n\nplano de control: Azure\ncómputo: serverless\n(jobs, pipeline, SQL)\n\nresource group administrado:\ndatabricks-rg-… (lo maneja Azure)",
+                 "red", "databricks")
+    d.card(1270, 770, 350, 110, "Presupuesto", "alerta al 80 % de USD 30/mes", "red", "coin")
+    d.note(900, 930, 720, 270, "Por qué así:\n• Un solo resource group → 'down' es un comando y no quedan restos.\n"
+           "• Storage propio + Access Connector: los datos quedan en NUESTRA cuenta y Databricks entra con\n  identidad administrada, sin claves.\n"
+           "• Key Vault es la fuente de secretos; el job los copia a un secret scope (Databricks no deja\n  crear scopes de Key Vault con un service principal).\n"
+           "• Event Hubs habla Kafka: el pipeline lo lee con el conector Kafka, sin librerías extra.\n"
+           "• App Service B1: la API más barata que tiene HTTPS y dominio propio.", "blue", 14)
+
+    # Databricks / Unity Catalog
+    d.zone(1700, 180, 360, 1060, "Unity Catalog", "red", "layers", "nivel cuenta (metastore)")
+    cat = d.card(1720, 260, 320, 130, "andes_credito_dev", "bronze · silver · gold · ops\nraw (volume landing)", "red", "table")
+    d.card(1720, 420, 320, 110, "SQL warehouse", "serverless 2X-Small\nauto-stop 10 min", "gray", "server")
+    jb = d.card(1720, 560, 320, 110, "Jobs + Pipeline", "serverless\nextractores · Lakeflow", "gray", "gear")
+    d.card(1720, 700, 320, 110, "Genie · Dashboard", "3 agentes · 1 dashboard\nalertas SQL", "violet", "robot")
+    d.note(1720, 850, 320, 170, "Ojo: el metastore vive en la\ncuenta, no en el workspace.\n'down' borra catálogo, external\nlocation y credencial ANTES de\nborrar el resource group.", "red", 14)
+
+    # Neon
+    d.zone(2100, 180, 300, 560, "Neon", "green", "db", "Postgres serverless")
+    neon = d.card(2120, 260, 260, 170, "Core de préstamos", "proyecto andes-credito\nregión azure-eastus2\nclientes · préstamos ·\ncuotas · outbox", "green", "db")
+    d.note(2120, 470, 260, 240, "Por qué Neon y no Azure\nDatabase for PostgreSQL:\n• gratis y se crea por API\n  en 5 segundos\n• se apaga solo sin uso\n• branching para probar\n  migraciones", "green", 14)
+
+    # Flechas
+    d.arrow([(428, 785), (460, 785), (460, 325), (492, 325)], start=plat, end=entra, stroke=C["violet"],
+            label="token OIDC")
+    d.arrow(start=entra, end=app, stroke=C["violet"], dashed=True)
+    d.arrow(start=app, end=eh, stroke=C["blue"])
+    d.arrow([(1628, 375), (1685, 375), (1685, 600), (1712, 600)], start=eh, end=jb, stroke=C["blue"], label="Kafka")
+    d.arrow([(1628, 700), (1665, 700), (1665, 340), (1712, 340)], start=ac, end=cat, stroke=C["teal"])
+    d.arrow([(1075, 302), (1075, 160), (2250, 160), (2250, 252)], start=app, end=neon, stroke=C["green"], dashed=True,
+            label="la API lee y escribe el core")
+    d.arrow([(2048, 615), (2080, 615), (2080, 360), (2112, 360)], start=jb, end=neon, stroke=C["green"],
+            label="SQL 5432")
+    d.arrow(start=kv, end=dbw, stroke=C["yellow"], dashed=True, label="secret scope")
+    d.arrow(start=st, end=ac, stroke=C["teal"], label="identidad")
+    d.footer(40, 1270)
+    return d
+
+
+# =============================================================================== 13 medallón explicado
+@diagram
+def medallon_explicado():
+    d = Diagram("13-medallon-explicado", "Arquitectura medallón: qué es cada capa y por qué",
+                "Cada capa tiene UN trabajo y un contrato. Abajo: el mismo pago recorriendo las capas.")
+    capas = [
+        ("Landing", "yellow", "folder", "archivos tal cual llegan",
+         "Qué: JSONL en el Volume raw.landing\n(export del core, API de cobranzas,\nbackfill de pagos, datos INDEC/BCRA).\n\n"
+         "Regla: nunca se modifica ni se borra.\n\nPara qué: poder reprocesar todo desde\ncero si algo sale mal."),
+        ("Bronze", "bronze", "layers", "streaming tables",
+         "Qué: una fila por cada registro recibido,\ncon esquema explícito + _ingested_at,\n_source_file, _rescued_data.\n\n"
+         "Regla: no se limpia ni se deduplica.\nSí se validan claves (expectations).\n\nPara qué: auditoría (\"¿qué nos mandaron?\")."),
+        ("Silver", "silver", "layers", "AUTO CDC · máscaras",
+         "Qué: la verdad de cada entidad:\nun préstamo, una cuota, un pago.\n\n"
+         "Reglas: idempotente (llega 5 veces,\ncuenta 1), montos en DECIMAL, borrados\napplicados, PII enmascarada.\n\nPara qué: base confiable para todo lo demás."),
+        ("Gold", "gold", "chart", "MVs · snapshot · Metric View",
+         "Qué: tablas del negocio: dim_prestamos,\nportfolio_snapshot (cada préstamo a\ncada fecha), pagos_diarios, cosechas.\n\n"
+         "Regla: una sola definición por métrica\n(mora = Metric View, dueño Riesgo).\n\nPara qué: dashboard, Genie, alertas."),
+    ]
+    xs = [40, 640, 1240, 1840]
+    for (t, th, ic, sub, body), x in zip(capas, xs, strict=True):
+        d.zone(x, 160, 560, 470, t, th, ic, sub)
+        st, bg, _ = THEMES[th]
+        d.rect(x + 20, 240, 520, 370, st, "#ffffff", sw=1, round_=True, rough=0, label=body, label_size=20,
+               label_color=C["ink"], align="left", valign="top")
+    for i in range(3):
+        d.arrow([(xs[i] + 565, 400), (xs[i + 1] - 5, 400)], stroke=C["gray"], sw=3)
+
+    y = 670
+    d.text(40, y, "Un pago de punta a punta (el procesador lo mandó dos veces)", 26, C["ink"], HAND)
+    d.note(40, y + 50, 560, 300, '{"event_id":"ev-981","payment_id":"pg-77",\n "loan_id":4410,"amount":"45300.10",\n "status":"approved","sent_at":"…14:02"}\n'
+           '{"event_id":"ev-981","payment_id":"pg-77",\n "loan_id":4410,"amount":"45300.10",\n "status":"approved","sent_at":"…14:02"}\n\n'
+           "2 líneas idénticas en payments/…jsonl\n(entrega 'al menos una vez')", "yellow", 18)
+    d.note(640, y + 50, 560, 300, "bronze.payment_events → 2 filas\n\nevent_id  payment_id  amount     _ingested_at\nev-981    pg-77       45300.10   14:05:11\n"
+           "ev-981    pg-77       45300.10   14:05:11\n\nexpectations: tiene_event_id ✓ monto_positivo ✓\n_rescued_data = NULL ✓ (sin schema drift)", "orange", 18)
+    d.note(1240, y + 50, 560, 300, "silver.payments → 1 fila\n\npayment_id  loan_id  amount (DECIMAL)  status\npg-77       4410     45300.10          APROBADO\n\n"
+           "agrupado por payment_id: el duplicado no\nsuma dos veces (incidente #1).\nSi después llega un reverso, el status cambia\ny el monto deja de contar.", "gray", 18)
+    d.note(1840, y + 50, 560, 300, "gold\n• pagos_diarios: +45.300,10 el 28/11\n• portfolio_snapshot: la cuota 3 del\n  préstamo 4410 pasa a PAGADA → dpd = 0\n"
+           "• mv_cartera: el préstamo sale de mora →\n  la mora oficial baja\n\nops.conciliacion_core: lo cobrado según el\ncore = lo cobrado según los eventos ✓", "yellow", 18)
+    for i in range(3):
+        d.arrow([(xs[i] + 565, y + 200), (xs[i + 1] - 5, y + 200)], stroke=C["gray"], sw=2)
+
+    y = 1060
+    d.text(40, y, "Por qué medallón y no 'una tabla limpia y listo'", 26, C["ink"], HAND)
+    razones = [("Reprocesar sin pedirle nada a nadie", "Si una regla estaba mal (ej. ai_extract), se corrige y se\nrecalcula silver/gold desde bronze. Pasó de verdad: full\nrefresh de payment_promises.", "yellow"),
+               ("Saber de quién es el error", "¿El dato vino mal (bronze) o lo transformamos mal\n(silver)? Con capas separadas se responde mirando\ndos tablas.", "orange"),
+               ("Contratos por capa", "Bronze: esquema del proveedor. Silver: entidades.\nGold: métricas con dueño. Cada cambio rompe en\nUN lugar y lo atrapa un test.", "gray"),
+               ("Seguridad y costo", "La PII se enmascara en silver: gold y Genie nunca la\nven. Gold son vistas materializadas chicas: el\ndashboard no escanea millones de filas.", "green")]
+    for i, (t, b, th) in enumerate(razones):
+        d.card(40 + i * 600, y + 50, 560, 170, t, b, th, title_size=22, body_size=17)
+    d.footer(40, y + 250)
+    return d
+
+
+# =============================================================================== 14 up / down
+@diagram
+def up_down():
+    d = Diagram("14-reproducible-up-down", "Reproducible: toda la plataforma con un botón (y borrarla con otro)",
+                ".github/workflows/plataforma.yml · los mismos datos cada vez (escenario revelado + misma fecha de corte)")
+    pasos = [("1", "Neon", "crea el proyecto del core\n(API de Neon)", "green", "db"),
+             ("2", "Core", "16 meses de historia\nmisma semilla → mismos datos", "green", "terminal"),
+             ("3", "Azure", "RG, Event Hubs, App Service,\nKey Vault, storage, Databricks", "blue", "cloud"),
+             ("4", "API", "zip deploy al App Service\n+ health check", "cyan", "api"),
+             ("5", "Databricks", "warehouse, storage credential,\ncatálogo, secretos, grupos", "red", "databricks"),
+             ("6", "Bundle", "pipeline, jobs, dashboard,\nalertas + backfill al Volume", "red", "layers"),
+             ("7", "Bootstrap", "carga completa → pipeline →\nsnapshot → vistas", "red", "gear"),
+             ("8", "En vivo", "webhooks → API → Event Hubs\n→ corrida horaria", "blue", "stream"),
+             ("9", "Genie", "deploy + evaluación +\npreguntas ambiguas", "violet", "robot"),
+             ("10", "Capturas", "UI con Playwright + API\n→ commit al repo", "orange", "eye")]
+    d.zone(40, 160, 2360, 560, "up", "green", "bolt", "≈ 60-90 minutos, sin intervención")
+    ids = []
+    for i, (n, t, b, th, ic) in enumerate(pasos):
+        col, row = i % 5, i // 5
+        x, y = 70 + col * 466, 250 + row * 230
+        ids.append(d.card(x, y, 420, 180, t, b, th, ic, title_size=24, body_size=18))
+        d.badge(x - 18, y - 18, n, th, r=44)
+    for i, (a, b) in enumerate(zip(ids, ids[1:], strict=False)):
+        if i == 4:  # del 5 (arriba a la derecha) al 6 (abajo a la izquierda), por el pasillo entre filas
+            d.arrow([(2144, 438), (2144, 455), (280, 455), (280, 472)], start=a, end=b, stroke=C["gray"])
+        else:
+            d.arrow(start=a, end=b, stroke=C["gray"])
+
+    d.zone(40, 760, 1160, 380, "down", "red", "warning", "≈ 15 minutos · el orden importa")
+    downs = [("Unity Catalog", "DROP CATALOG, external location y\ncredencial (viven en la cuenta)", "red", "layers"),
+             ("Usuario de capturas", "se borra de Entra ID", "violet", "person"),
+             ("Resource group", "borra todo Azure + purga Key Vault\npara poder recrear con el mismo nombre", "blue", "cloud"),
+             ("Neon", "borra el proyecto y los datos", "green", "db")]
+    prev = None
+    for i, (t, b, th, ic) in enumerate(downs):
+        x, y = 70 + (i % 2) * 560, 850 + (i // 2) * 140
+        cid = d.card(x, y, 520, 110, t, b, th, ic, title_size=21, body_size=16, icon_size=40)
+        if prev:
+            d.arrow(start=prev, end=cid, stroke=C["gray"])
+        prev = cid
+
+    d.zone(1240, 760, 1160, 380, "Qué queda después de 'down'", "gray", "git", "la evidencia vive en el repo")
+    d.note(1270, 850, 520, 260, "En el repo:\n• código, SQL, bundle, agentes Genie\n• tests y CI\n• capturas de la UI y de la API\n  (docs/capturas/azure)\n"
+           "• respuestas reales de Genie\n• postmortems y casos", "gray", 19)
+    d.note(1820, 850, 550, 260, "Para volver a levantarlo:\n1. Actions → plataforma → Run → up\n   (o accion: up en infra/estado.yml)\n2. esperar ~1 hora\n\n"
+           "Requisito único (una vez):\nbootstrap_github_oidc.sh en Cloud Shell\n+ NEON_API_KEY en GitHub", "green", 19)
+    d.footer(40, 1170)
+    return d
+
+
+# =============================================================================== 15 por qué cada tecnología
+@diagram
+def por_que():
+    d = Diagram("15-por-que-cada-tecnologia", "Por qué cada tecnología (y qué haría distinto con 10× datos)",
+                "Decisiones de arquitectura en una tabla. Cada fila: el problema que resuelve, la alternativa y el límite.")
+    cols = [("Tecnología", 340), ("Para qué", 360), ("Por qué esta", 680), ("Alternativa que descarté", 600),
+            ("Con 10× datos", 480)]
+    rows = [
+        ("Neon (Postgres)", "green", "el core transaccional de la empresa", "Postgres real, gratis, se crea por API y se\napaga solo. Branching para probar migraciones.",
+         "Azure Database for PostgreSQL: cuesta\naunque no se use y tarda ~10 min en crearse.", "Azure PostgreSQL Flexible + réplica de\nlectura para la extracción."),
+        ("App Service + FastAPI", "cyan", "la API de la empresa (webhooks,\nburó, cobranzas)", "HTTPS y dominio en 1 comando; FastAPI da\nOpenAPI, validación y async.",
+         "Functions: arranque en frío y límites\nde tiempo para los webhooks.", "Container Apps con autoescalado."),
+        ("Event Hubs", "blue", "pagos en tiempo real", "Habla Kafka: Databricks lo lee nativo.\nBasic = centavos por día.",
+         "Kafka propio (Confluent): más caro\ny más operación para 1 tópico.", "Standard con más particiones y\ncaptura a ADLS."),
+        ("Key Vault", "yellow", "secretos", "Una sola fuente de secretos; nadie los\nve, los jobs los leen.", "Variables de entorno: quedan en logs\ny en la configuración.",
+         "Igual, con rotación automática."),
+        ("ADLS Gen2 + Access Connector", "teal", "almacenamiento del lakehouse", "Los datos en NUESTRA cuenta; Databricks\nentra con identidad administrada, sin claves.",
+         "Storage administrado de Databricks:\nmenos control sobre retención y acceso.", "Igual + lifecycle a capa fría."),
+        ("Azure Databricks + Unity Catalog", "red", "lakehouse, gobierno, IA", "Un solo lugar para ingesta, SQL, IA y\npermisos; linaje y máscaras de PII nativas.",
+         "Synapse/Fabric: menos maduro en\nstreaming + CDC declarativo.", "Igual; separar dev/prod en\nworkspaces distintos."),
+        ("Lakeflow Declarative Pipelines", "orange", "bronze → silver → gold", "AUTO CDC, expectations y orden de\ndependencias declarativos: menos código.",
+         "Notebooks con MERGE a mano: más bugs\nde idempotencia (incidente #1).", "Modo continuo para pagos;\nliquid clustering."),
+        ("Jobs serverless", "gray", "orquestación horaria", "Sin clusters que administrar; se paga por\nsegundo de uso.", "Airflow: otro sistema más para operar.",
+         "Igual, con colas y reintentos\npor tarea."),
+        ("Metric View", "green", "UNA definición de mora", "Dashboard y Genie leen la misma medida:\nterminó el incidente #6.", "Vistas SQL sueltas: cada equipo\ncalcula a su manera.",
+         "Igual, con certificación de métricas."),
+        ("Genie", "violet", "preguntas en lenguaje natural", "Instrucciones, ejemplos y benchmarks\nversionados en el repo y evaluados en CI.",
+         "Un chatbot con LLM + SQL a mano: sin\ngobierno ni permisos de UC.", "Más benchmarks y monitoreo\nde respuestas."),
+        ("Declarative Automation Bundles", "red", "Databricks como código", "Jobs, pipeline, dashboard y alertas en\nYAML; dev y prod con el mismo código.",
+         "Terraform: más verboso para objetos\nde Databricks.", "Terraform para Azure + bundles\npara Databricks."),
+        ("GitHub Actions + OIDC", "gray", "CI/CD y up/down", "Sin contraseñas: GitHub firma un token\nque Azure acepta solo para este repo.",
+         "Service principal con secreto: hay que\nrotarlo y se puede filtrar.", "Igual; environments con\naprobación por equipo."),
+        ("Playwright + Excalidraw", "pink", "capturas y diagramas", "Capturas reproducibles desde código;\ndiagramas editables y versionados.",
+         "Capturas a mano: se desactualizan.", "—"),
+    ]
+    x0, y0, rh = 40, 160, 100
+    x = x0
+    for name, w in cols:
+        d.rect(x, y0, w, 50, C["dark"], C["dark"], sw=1, round_=False, rough=0, label=name, label_size=20,
+               label_color="#ffffff")
+        x += w
+    for i, (tech, th, para, por, alt, diez) in enumerate(rows):
+        y = y0 + 50 + i * rh
+        st, bg, soft = THEMES[th]
+        x = x0
+        for j, (txt, (_, w)) in enumerate(zip([tech, para, por, alt, diez], cols, strict=True)):
+            d.rect(x, y, w, rh, st if j == 0 else C["line"], bg if j == 0 else (soft if i % 2 else "#ffffff"), sw=1,
+                   round_=False, rough=0, label=txt, label_size=20 if j == 0 else 17,
+                   label_color=C["ink"], align="left" if j else "center")
+            x += w
+    d.footer(40, y0 + 50 + len(rows) * rh + 30)
+    return d
+
+
 if __name__ == "__main__":
     BUILD.mkdir(parents=True, exist_ok=True)
     only = sys.argv[1:]

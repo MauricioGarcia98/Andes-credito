@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
@@ -16,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from deploy_genie import find_space, load_agent  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[1] / "docs" / "casos" / "genie_respuestas"
+OUT = Path(os.getenv("GENIE_OUT", OUT))
 
 
 def ask(w, space_id: str, question: str) -> dict:

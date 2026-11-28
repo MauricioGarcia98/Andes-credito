@@ -199,7 +199,8 @@ class Diagram:
 
     def badge(self, x, y, n, theme="red", r=34):
         stroke, _, _ = THEMES[theme]
-        self.ellipse(x, y, r, r, stroke, stroke, sw=2, label=str(n), label_size=int(r * 0.5), label_color="#ffffff",
+        self.ellipse(x, y, r, r, stroke, stroke, sw=2, label=str(n),
+                     label_size=int(r * (0.5 if len(str(n)) == 1 else 0.32)), label_color="#ffffff",
                      rough=0)
 
     def note(self, x, y, w, h, s, theme="yellow", size=15):

@@ -137,6 +137,21 @@ def sellar(esc: Escenario) -> str:
     return esc.sello()
 
 
+REVEALED_PATH = ROOT / "docs" / "casos" / "escenario_revelado.json"
+
+
+def usar_revelado() -> Escenario:
+    """El escenario ciego ya revelado: verifica el sello y lo deja como escenario activo (para recrear todo)."""
+    raw = json.loads(REVEALED_PATH.read_text(encoding="utf-8"))
+    esc = Escenario(raw["modo"], raw["semilla"], [Evento(**e) for e in raw["eventos"]], raw["sal"], raw["creado"])
+    seal = json.loads(SEAL_PATH.read_text(encoding="utf-8"))
+    if esc.sello() != seal["sha256"]:
+        raise SystemExit("El escenario revelado no coincide con el sello publicado")
+    SECRET_PATH.parent.mkdir(parents=True, exist_ok=True)
+    SECRET_PATH.write_text(json.dumps(raw, indent=2, ensure_ascii=False), encoding="utf-8")
+    return esc
+
+
 def cargar(modo: str | None = None) -> Escenario:
     modo = modo or os.getenv("SIM_ESCENARIO", "historia")
     if modo == "historia":

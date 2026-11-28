@@ -1,6 +1,6 @@
 # Arquitectura y diseño
 
-Once diagramas Excalidraw **editables** (abrí cualquier `.excalidraw` en [excalidraw.com](https://excalidraw.com)
+Quince diagramas Excalidraw **editables** (abrí cualquier `.excalidraw` en [excalidraw.com](https://excalidraw.com)
 o con la extensión de VS Code). Los íconos están dibujados con primitivas de Excalidraw, así que todo se puede
 mover y editar.
 
@@ -20,6 +20,10 @@ Se generan con código: `python scripts/diagrams/build.py && node scripts/render
 | 09 | [Modelo de datos](img/09-modelo-de-datos.png) | Entidades del core, eventos, snapshot y Metric View |
 | 10 | [Orquestación](img/10-orquestacion.png) | Los 3 jobs y sus dependencias |
 | 11 | [Casos, escenario ciego y datos reales](img/11-casos-y-escenario-ciego.png) | Cómo se garantiza que el análisis no esté "arreglado" y el método de cada caso |
+| 12 | [Plataforma en Azure](img/12-plataforma-azure.png) | Dónde corre cada cosa: GitHub, Entra ID, el resource group, Unity Catalog y Neon, con las conexiones |
+| 13 | [Medallón explicado](img/13-medallon-explicado.png) | Qué es cada capa, su regla y por qué, con un pago real recorriéndolas |
+| 14 | [Reproducible: up / down](img/14-reproducible-up-down.png) | Los 10 pasos que levantan todo y los 4 que lo borran, con un botón |
+| 15 | [Por qué cada tecnología](img/15-por-que-cada-tecnologia.png) | Para qué, por qué esa, qué alternativa se descartó y qué cambiaría con 10× datos |
 
 ## 01 · General
 ![](img/01-general.png)
@@ -43,3 +47,11 @@ Se generan con código: `python scripts/diagrams/build.py && node scripts/render
 ![](img/10-orquestacion.png)
 ## 11 · Casos, escenario ciego y datos reales
 ![](img/11-casos-y-escenario-ciego.png)
+## 12 · Plataforma en Azure
+![](img/12-plataforma-azure.png)
+## 13 · Medallón explicado
+![](img/13-medallon-explicado.png)
+## 14 · Reproducible: up / down
+![](img/14-reproducible-up-down.png)
+## 15 · Por qué cada tecnología
+![](img/15-por-que-cada-tecnologia.png)

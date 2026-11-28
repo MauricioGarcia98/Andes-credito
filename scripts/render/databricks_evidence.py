@@ -20,10 +20,12 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "data"
-OUT = ROOT / "docs" / "capturas" / "databricks" / "html"
-GENIE = ROOT / "docs" / "casos" / "genie_respuestas"
-CATALOG = "andes_credito_dev"
+# EVIDENCE_OUT y EVIDENCE_LABEL permiten usar el mismo script en Free Edition y en Azure Databricks.
+DATA = Path(os.getenv("EVIDENCE_DATA", ROOT / "data"))
+OUT = Path(os.getenv("EVIDENCE_OUT", ROOT / "docs" / "capturas" / "databricks")) / "html"
+LABEL = os.getenv("EVIDENCE_LABEL", "workspace Free Edition")
+GENIE = Path(os.getenv("EVIDENCE_GENIE", ROOT / "docs" / "casos" / "genie_respuestas"))
+CATALOG = os.getenv("CATALOG", "andes_credito_dev")
 
 CSS = """
 body{margin:0;background:#eef1f5;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:28px;color:#1b1f24}
@@ -60,7 +62,7 @@ def page(name: str, title: str, sub: str, body: str) -> None:
         f"</head><body><div class='win'><div class='top'><div class='logo'>◆</div><h1>{html.escape(title)}</h1>"
         f"<span class='sub'>{html.escape(sub)}</span></div><div class='body'>"
         "<div class='note'>Generado con datos reales leídos de la API de Databricks (SDK + SQL warehouse) del "
-        f"workspace Free Edition, catálogo <code>{CATALOG}</code>. No es una captura de la interfaz web.</div>"
+        f"{LABEL}, catálogo <code>{CATALOG}</code>. No es una captura de la interfaz web.</div>"
         f"{body}</div></div></body></html>"
     )
     (OUT / f"{name}.html").write_text(doc, encoding="utf-8")
@@ -91,43 +93,73 @@ def refresh() -> None:
     from databricks.sdk import WorkspaceClient
 
     w = WorkspaceClient()
+    DATA.mkdir(parents=True, exist_ok=True)
     jobs = {}
-    for k in ["run_id", "hourly_run_id"]:
-        rid = int((DATA / k).read_text().strip())
+    for k, job_name in [("run_id", "andes_credito_bootstrap"), ("hourly_run_id", "andes_credito_hourly")]:
+        f = DATA / k
+        if f.exists():
+            rid = int(f.read_text().strip())
+        else:  # la última corrida exitosa del job
+            job = next(j for j in w.jobs.list(name=job_name))
+            rid = next(r.run_id for r in w.jobs.list_runs(job_id=job.job_id, completed_only=True)
+                       if r.state and r.state.result_state and r.state.result_state.value == "SUCCESS")
         r = w.jobs.get_run(rid)
         tasks: dict = {}
         for t in r.tasks or []:
             prev = tasks.get(t.task_key)
             if prev is None or (t.attempt_number or 0) >= prev["attempt"]:
                 st = t.state.result_state.value if t.state and t.state.result_state else ""
-                tasks[t.task_key] = dict(
-                    attempt=t.attempt_number or 0,
-                    start=t.start_time,
-                    end=t.end_time,
-                    state=st,
-                    deps=[d.task_key for d in (t.depends_on or [])],
-                )
-        jobs[k] = dict(
-            name=r.run_name,
-            run_id=rid,
-            start=r.start_time,
-            end=r.end_time,
-            state=r.state.result_state.value if r.state and r.state.result_state else "",
-            tasks=tasks,
-        )
+                tasks[t.task_key] = dict(attempt=t.attempt_number or 0, start=t.start_time, end=t.end_time, state=st,
+                                         deps=[d.task_key for d in (t.depends_on or [])])
+        jobs[k] = dict(name=r.run_name, run_id=rid, start=r.start_time, end=r.end_time,
+                       state=r.state.result_state.value if r.state and r.state.result_state else "", tasks=tasks)
     (DATA / "evidence_jobs.json").write_text(json.dumps(jobs, indent=1))
 
     wh = os.environ.get("DATABRICKS_WAREHOUSE_ID") or os.environ["BUNDLE_VAR_warehouse_id"]
-    sql = f"""SELECT agent AS agente, question AS pregunta, expected AS esperado, observed AS obtenido,
-              CASE WHEN passed THEN 'OK' ELSE 'FAIL' END AS resultado
-              FROM (SELECT *, row_number() OVER (PARTITION BY agent, question ORDER BY run_ts DESC) AS rn
-                    FROM {CATALOG}.ops.genie_eval_results)
-              WHERE rn = 1 ORDER BY agente, pregunta"""
-    r = w.statement_execution.execute_statement(warehouse_id=wh, statement=sql, wait_timeout="50s")
-    if r.status.error:
-        raise RuntimeError(r.status.error.message)
-    cols = [c.name for c in r.manifest.schema.columns] if r.manifest else []
-    (DATA / "evidence_eval.json").write_text(json.dumps({"columns": cols, "rows": r.result.data_array or []}))
+
+    def query(stmt: str) -> dict:
+        r = w.statement_execution.execute_statement(warehouse_id=wh, statement=stmt, wait_timeout="50s")
+        if r.status.error:
+            raise RuntimeError(r.status.error.message)
+        cols = [c.name for c in r.manifest.schema.columns] if r.manifest else []
+        return {"columns": cols, "rows": (r.result.data_array if r.result else None) or []}
+
+    (DATA / "evidence_eval.json").write_text(json.dumps(query(f"""
+        SELECT agent AS agente, question AS pregunta, expected AS esperado, observed AS obtenido,
+               CASE WHEN passed THEN 'OK' ELSE 'FAIL' END AS resultado
+        FROM (SELECT *, row_number() OVER (PARTITION BY agent, question ORDER BY run_ts DESC) AS rn
+              FROM {CATALOG}.ops.genie_eval_results)
+        WHERE rn = 1 ORDER BY agente, pregunta""")))
+
+    pid = next(p.pipeline_id for p in w.pipelines.list_pipelines() if "andes_credito" in (p.name or ""))
+    expectations = query(f"""
+        WITH exp AS (
+          SELECT timestamp, origin.update_id AS u, explode(from_json(details:flow_progress:data_quality:expectations,
+            'array<struct<name:string,dataset:string,passed_records:bigint,failed_records:bigint>>')) AS e
+          FROM event_log('{pid}') WHERE event_type = 'flow_progress'
+            AND details:flow_progress:data_quality:expectations IS NOT NULL
+        ), ult AS (SELECT e.dataset AS d, max_by(u, timestamp) AS u FROM exp GROUP BY 1),
+        inc AS (SELECT e.dataset AS dataset, e.name AS regla, sum(e.passed_records) AS p, sum(e.failed_records) AS f
+                FROM exp JOIN ult ON e.dataset = ult.d AND exp.u = ult.u GROUP BY 1, 2),
+        tot AS (SELECT e.dataset AS dataset, e.name AS regla, sum(e.passed_records) AS p, sum(e.failed_records) AS f
+                FROM exp GROUP BY 1, 2)
+        SELECT tot.dataset, tot.regla, tot.p, tot.f, inc.p, inc.f FROM tot LEFT JOIN inc USING (dataset, regla)
+        ORDER BY 1, 2""")
+    quality = query(f"""
+        SELECT check_name, target, status, observed, expected FROM {CATALOG}.ops.data_quality_results
+        WHERE run_ts = (SELECT max(run_ts) FROM {CATALOG}.ops.data_quality_results) ORDER BY check_name, target""")
+    (DATA / "evidence_sql.json").write_text(json.dumps([{}, expectations, quality]))
+
+    parts = []
+    for sch in ["bronze", "silver", "gold", "ops"]:
+        for t in w.tables.list(CATALOG, sch):
+            tt = t.table_type.value if t.table_type else ""
+            if tt in ("VIEW", "METRIC_VIEW") or t.name.startswith("caso_") or "event_log" in t.name:
+                continue
+            parts.append(f"SELECT '{sch}' AS esquema, '{t.name}' AS tabla, '{tt}' AS tipo, count(*) AS filas "
+                         f"FROM {CATALOG}.{sch}.{t.name}")
+    counts = query(" UNION ALL ".join(parts) + " ORDER BY esquema, tabla")["rows"]
+    (DATA / "evidence_counts.json").write_text(json.dumps(counts))
 
 
 # ---------------------------------------------------------------- páginas
@@ -230,7 +262,12 @@ def page_calidad() -> None:
 
 
 def genie(nombre: str) -> dict:
-    d = json.loads((GENIE / f"{nombre}.json").read_text())
+    f = GENIE / f"{nombre}.json"
+    if not f.exists():  # en Azure se guarda una sola versión por agente (las instrucciones ya corregidas)
+        f = GENIE / f"{nombre.split('-')[0]}.json"
+    if not f.exists():
+        return {}
+    d = json.loads(f.read_text())
     return {r["pregunta"]: r for r in d["respuestas"]}
 
 
@@ -243,6 +280,8 @@ def respuesta_html(r: dict, max_sql: int = 700) -> str:
 
 
 def page_incidente6() -> None:
+    if not (GENIE / "riesgo-roto.json").exists():
+        return
     roto = genie("riesgo-roto")["¿Cuál es la mora?"]
     ok = genie("riesgo-arreglado")["¿Cuál es la mora?"]
     body = (
@@ -323,7 +362,9 @@ def page_ambiguas() -> None:
         texto = max(textos[1:] or textos, key=len).replace("**", "")
         if len(texto) > 420:
             texto = texto[:420] + "…"
-        etiqueta = {"ok": "bien", "mid": "parcial", "bad": "mal"}[cls]
+        if os.getenv("EVIDENCE_SIN_NOTAS"):  # respuestas nuevas: se califican a mano después de leerlas
+            cls, nota = "gray", "respuesta de esta corrida (ver la calificación en docs/casos/)"
+        etiqueta = {"ok": "bien", "mid": "parcial", "bad": "mal", "gray": "Genie"}[cls]
         body += (
             f"<div class='qa'><div class='h'><span class='pill {cls}'>{etiqueta}</span><b>{esc(preg)}</b>"
             f"<span class='pill gray'>{esc(f.split('-')[0])}</span></div><div class='t'>{esc(texto)}</div>"

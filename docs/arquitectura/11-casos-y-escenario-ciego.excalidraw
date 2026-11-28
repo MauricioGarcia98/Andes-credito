@@ -4,7 +4,7 @@
  "source": "null",
  "elements": [
   {
-   "id": "11-casos-y-escenario-ciego-te1",
+   "id": "11-casos-y-escenario-ciego-te1645",
    "type": "text",
    "x": 40,
    "y": 20,
@@ -21,12 +21,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1649047855,
+   "seed": 2119952619,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793334,
+   "updated": 1795905090782,
    "link": null,
    "locked": false,
    "text": "Casos de negocio, escenario ciego y datos reales",
@@ -40,7 +40,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "11-casos-y-escenario-ciego-te2",
+   "id": "11-casos-y-escenario-ciego-te1646",
    "type": "text",
    "x": 42,
    "y": 76,
@@ -57,12 +57,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 412628289,
+   "seed": 342077253,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793338,
+   "updated": 1795905090782,
    "link": null,
    "locked": false,
    "text": "Cómo se garantiza que las respuestas no estén 'arregladas' por quien inventó los datos",
@@ -76,7 +76,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-re3",
+   "id": "11-casos-y-escenario-ciego-re1647",
    "type": "rectangle",
    "x": 40,
    "y": 140,
@@ -95,17 +95,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 69303119,
+   "seed": 409310091,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793338,
+   "updated": 1795905090782,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li4",
+   "id": "11-casos-y-escenario-ciego-li1648",
    "type": "line",
    "x": 67.2,
    "y": 171.2,
@@ -124,12 +124,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1698817313,
+   "seed": 957841061,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793338,
+   "updated": 1795905090782,
    "link": null,
    "locked": false,
    "points": [
@@ -161,7 +161,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-re5",
+   "id": "11-casos-y-escenario-ciego-re1649",
    "type": "rectangle",
    "x": 61.6,
    "y": 169.6,
@@ -180,17 +180,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1947416943,
+   "seed": 622914091,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793339,
+   "updated": 1795905090782,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el6",
+   "id": "11-casos-y-escenario-ciego-el1650",
    "type": "ellipse",
    "x": 73.6,
    "y": 175.2,
@@ -207,17 +207,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1961531649,
+   "seed": 1767531013,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793339,
+   "updated": 1795905090782,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li7",
+   "id": "11-casos-y-escenario-ciego-li1651",
    "type": "line",
    "x": 76,
    "y": 179.2,
@@ -234,12 +234,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 392704911,
+   "seed": 964193483,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793339,
+   "updated": 1795905090782,
    "link": null,
    "locked": false,
    "points": [
@@ -259,7 +259,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te8",
+   "id": "11-casos-y-escenario-ciego-te1652",
    "type": "text",
    "x": 106,
    "y": 156,
@@ -276,12 +276,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 420597985,
+   "seed": 170514789,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793339,
+   "updated": 1795905090782,
    "link": null,
    "locked": false,
    "text": "1 · Escenario ciego",
@@ -295,7 +295,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "11-casos-y-escenario-ciego-te9",
+   "id": "11-casos-y-escenario-ciego-te1653",
    "type": "text",
    "x": 106,
    "y": 190,
@@ -312,12 +312,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 374925743,
+   "seed": 1762040683,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793340,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "nadie sabe la respuesta hasta el final",
@@ -331,7 +331,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card10",
+   "id": "11-casos-y-escenario-ciego-card1654",
    "type": "rectangle",
    "x": 70,
    "y": 230,
@@ -350,22 +350,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1195838657,
+   "seed": 80962757,
    "version": 2,
-   "versionNonce": 1164502479,
+   "versionNonce": 1338976267,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar46",
+     "id": "11-casos-y-escenario-ciego-ar1690",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793357,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li12",
+   "id": "11-casos-y-escenario-ciego-li1656",
    "type": "line",
    "x": 92.64,
    "y": 245.44,
@@ -382,12 +382,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2114837455,
+   "seed": 1880487435,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793340,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -423,7 +423,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li13",
+   "id": "11-casos-y-escenario-ciego-li1657",
    "type": "line",
    "x": 113.75999999999999,
    "y": 245.44,
@@ -440,12 +440,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 388615329,
+   "seed": 1022657573,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793340,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -469,7 +469,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li14",
+   "id": "11-casos-y-escenario-ciego-li1658",
    "type": "line",
    "x": 98.4,
    "y": 263.2,
@@ -486,12 +486,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 580880879,
+   "seed": 497089707,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793340,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -511,7 +511,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li15",
+   "id": "11-casos-y-escenario-ciego-li1659",
    "type": "line",
    "x": 98.4,
    "y": 269.44,
@@ -528,12 +528,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 6918273,
+   "seed": 1182447493,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793341,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -553,7 +553,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li16",
+   "id": "11-casos-y-escenario-ciego-li1660",
    "type": "line",
    "x": 98.4,
    "y": 275.68,
@@ -570,12 +570,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1091990543,
+   "seed": 2102538059,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793341,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -595,7 +595,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li17",
+   "id": "11-casos-y-escenario-ciego-li1661",
    "type": "line",
    "x": 98.4,
    "y": 281.92,
@@ -612,12 +612,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1489360993,
+   "seed": 1537441509,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793341,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -637,7 +637,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te18",
+   "id": "11-casos-y-escenario-ciego-te1662",
    "type": "text",
    "x": 144,
    "y": 244,
@@ -654,12 +654,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1634409007,
+   "seed": 1099173355,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793342,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "Catálogo de causas",
@@ -673,7 +673,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te19",
+   "id": "11-casos-y-escenario-ciego-te1663",
    "type": "text",
    "x": 144,
    "y": 275,
@@ -690,12 +690,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 302916673,
+   "seed": 318528069,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "política más laxa\nfalla de débito de un banco\nsuba de tasa\nrecorte de cobranzas\nfraude por un partner\nmás préstamos a 18 meses",
@@ -709,7 +709,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card20",
+   "id": "11-casos-y-escenario-ciego-card1664",
    "type": "rectangle",
    "x": 450,
    "y": 230,
@@ -728,30 +728,30 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2022046799,
+   "seed": 1832982667,
    "version": 4,
-   "versionNonce": 2097940047,
+   "versionNonce": 1976650379,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar46",
+     "id": "11-casos-y-escenario-ciego-ar1690",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar47",
+     "id": "11-casos-y-escenario-ciego-ar1691",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar48",
+     "id": "11-casos-y-escenario-ciego-ar1692",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793358,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li22",
+   "id": "11-casos-y-escenario-ciego-li1666",
    "type": "line",
    "x": 484.16,
    "y": 250.72,
@@ -768,12 +768,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 941749281,
+   "seed": 1432537509,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -821,7 +821,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li23",
+   "id": "11-casos-y-escenario-ciego-li1667",
    "type": "line",
    "x": 503.36,
    "y": 245.44,
@@ -838,12 +838,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1245682287,
+   "seed": 1044631339,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -891,7 +891,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te24",
+   "id": "11-casos-y-escenario-ciego-te1668",
    "type": "text",
    "x": 524,
    "y": 244,
@@ -908,12 +908,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 787531777,
+   "seed": 335826181,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "Sorteo secreto",
@@ -927,7 +927,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te25",
+   "id": "11-casos-y-escenario-ciego-te1669",
    "type": "text",
    "x": 524,
    "y": 275,
@@ -944,12 +944,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 190870671,
+   "seed": 1459007947,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "2 a 4 causas, fechas\ny fuerzas al azar",
@@ -963,7 +963,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card26",
+   "id": "11-casos-y-escenario-ciego-card1670",
    "type": "rectangle",
    "x": 450,
    "y": 400,
@@ -982,26 +982,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 813309921,
+   "seed": 1046373477,
    "version": 3,
-   "versionNonce": 2037120655,
+   "versionNonce": 446849995,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar48",
+     "id": "11-casos-y-escenario-ciego-ar1692",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar49",
+     "id": "11-casos-y-escenario-ciego-ar1693",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793358,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li28",
+   "id": "11-casos-y-escenario-ciego-li1672",
    "type": "line",
    "x": 477.44,
    "y": 437.04,
@@ -1020,12 +1020,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1134627503,
+   "seed": 678707307,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -1057,7 +1057,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-re29",
+   "id": "11-casos-y-escenario-ciego-re1673",
    "type": "rectangle",
    "x": 470.72,
    "y": 435.12,
@@ -1076,17 +1076,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 181238721,
+   "seed": 2017365957,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el30",
+   "id": "11-casos-y-escenario-ciego-el1674",
    "type": "ellipse",
    "x": 485.12,
    "y": 441.84,
@@ -1103,17 +1103,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1873403087,
+   "seed": 478608139,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li31",
+   "id": "11-casos-y-escenario-ciego-li1675",
    "type": "line",
    "x": 488,
    "y": 446.64,
@@ -1130,12 +1130,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 503995297,
+   "seed": 264392485,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793343,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -1155,7 +1155,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te32",
+   "id": "11-casos-y-escenario-ciego-te1676",
    "type": "text",
    "x": 524,
    "y": 414,
@@ -1172,12 +1172,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1662216943,
+   "seed": 2141807019,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "Sello SHA-256",
@@ -1191,7 +1191,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te33",
+   "id": "11-casos-y-escenario-ciego-te1677",
    "type": "text",
    "x": 524,
    "y": 445,
@@ -1208,12 +1208,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 442515329,
+   "seed": 861348485,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "text": "se publica solo el hash\n(el detalle queda fuera del repo)",
@@ -1227,7 +1227,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card34",
+   "id": "11-casos-y-escenario-ciego-card1678",
    "type": "rectangle",
    "x": 800,
    "y": 230,
@@ -1246,22 +1246,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1785083151,
+   "seed": 721810507,
    "version": 2,
-   "versionNonce": 812278831,
+   "versionNonce": 347242475,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar47",
+     "id": "11-casos-y-escenario-ciego-ar1691",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793357,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li36",
+   "id": "11-casos-y-escenario-ciego-li1680",
    "type": "line",
    "x": 858.1394365808628,
    "y": 264.74990858506936,
@@ -1278,12 +1278,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2114889569,
+   "seed": 1740278245,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090783,
    "link": null,
    "locked": false,
    "points": [
@@ -1427,7 +1427,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-el37",
+   "id": "11-casos-y-escenario-ciego-el1681",
    "type": "ellipse",
    "x": 831.1456,
    "y": 261.1456,
@@ -1444,17 +1444,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 756726575,
+   "seed": 1853305579,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090783,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-te38",
+   "id": "11-casos-y-escenario-ciego-te1682",
    "type": "text",
    "x": 874,
    "y": 244,
@@ -1471,12 +1471,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1399132993,
+   "seed": 1039795525,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "Simulador de la empresa",
@@ -1490,7 +1490,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te39",
+   "id": "11-casos-y-escenario-ciego-te1683",
    "type": "text",
    "x": 874,
    "y": 275,
@@ -1507,12 +1507,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1335459151,
+   "seed": 981966219,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "16 meses de préstamos, pagos,\ngestiones y rechazos",
@@ -1526,7 +1526,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card40",
+   "id": "11-casos-y-escenario-ciego-card1684",
    "type": "rectangle",
    "x": 800,
    "y": 400,
@@ -1545,22 +1545,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 784532257,
+   "seed": 1232278693,
    "version": 2,
-   "versionNonce": 1001084079,
+   "versionNonce": 534360683,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar49",
+     "id": "11-casos-y-escenario-ciego-ar1693",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793358,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el42",
+   "id": "11-casos-y-escenario-ciego-el1686",
    "type": "ellipse",
    "x": 815.92,
    "y": 415.92,
@@ -1577,17 +1577,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1429928815,
+   "seed": 175223851,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li43",
+   "id": "11-casos-y-escenario-ciego-li1687",
    "type": "line",
    "x": 827.44,
    "y": 438.96,
@@ -1604,12 +1604,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1821898497,
+   "seed": 1439905797,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "points": [
@@ -1633,7 +1633,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te44",
+   "id": "11-casos-y-escenario-ciego-te1688",
    "type": "text",
    "x": 874,
    "y": 414,
@@ -1650,12 +1650,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1111995791,
+   "seed": 236975819,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793344,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "Revelar al final",
@@ -1669,7 +1669,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te45",
+   "id": "11-casos-y-escenario-ciego-te1689",
    "type": "text",
    "x": 874,
    "y": 445,
@@ -1686,12 +1686,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 795045601,
+   "seed": 1561849701,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "python -m generators.escenario revelar\n(el hash tiene que coincidir)",
@@ -1705,7 +1705,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar46",
+   "id": "11-casos-y-escenario-ciego-ar1690",
    "type": "arrow",
    "x": 408,
    "y": 339.71232876712327,
@@ -1722,12 +1722,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2113416111,
+   "seed": 338486635,
    "version": 3,
-   "versionNonce": 1314677409,
+   "versionNonce": 908030501,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793357,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -1742,12 +1742,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card10",
+    "elementId": "11-casos-y-escenario-ciego-card1654",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card20",
+    "elementId": "11-casos-y-escenario-ciego-card1664",
     "focus": 2.6768178538654097e-16,
     "gap": 8
    },
@@ -1755,7 +1755,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar47",
+   "id": "11-casos-y-escenario-ciego-ar1691",
    "type": "arrow",
    "x": 758,
    "y": 295,
@@ -1772,12 +1772,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 498395841,
+   "seed": 1032764101,
    "version": 3,
-   "versionNonce": 1221258849,
+   "versionNonce": 2104159461,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793357,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -1792,12 +1792,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card20",
+    "elementId": "11-casos-y-escenario-ciego-card1664",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card34",
+    "elementId": "11-casos-y-escenario-ciego-card1678",
     "focus": 0,
     "gap": 8
    },
@@ -1805,7 +1805,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar48",
+   "id": "11-casos-y-escenario-ciego-ar1692",
    "type": "arrow",
    "x": 600,
    "y": 368,
@@ -1822,12 +1822,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1953816015,
+   "seed": 870514699,
    "version": 3,
-   "versionNonce": 777620001,
+   "versionNonce": 44480421,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793358,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -1842,12 +1842,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card20",
+    "elementId": "11-casos-y-escenario-ciego-card1664",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card26",
+    "elementId": "11-casos-y-escenario-ciego-card1670",
     "focus": 0,
     "gap": 8
    },
@@ -1855,7 +1855,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar49",
+   "id": "11-casos-y-escenario-ciego-ar1693",
    "type": "arrow",
    "x": 758,
    "y": 465,
@@ -1872,12 +1872,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1613490849,
+   "seed": 802495013,
    "version": 3,
-   "versionNonce": 574895585,
+   "versionNonce": 570348133,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793358,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -1892,12 +1892,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card26",
+    "elementId": "11-casos-y-escenario-ciego-card1670",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card40",
+    "elementId": "11-casos-y-escenario-ciego-card1684",
     "focus": 0,
     "gap": 8
    },
@@ -1905,7 +1905,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-re50",
+   "id": "11-casos-y-escenario-ciego-re1694",
    "type": "rectangle",
    "x": 70,
    "y": 570,
@@ -1922,22 +1922,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2027310063,
+   "seed": 926729899,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "YQfzLXI-fEcSvJRsp8vzI"
+     "id": "2Ydle7bRuHGJV2zcWBn3s"
     }
    ],
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re51",
+   "id": "11-casos-y-escenario-ciego-re1695",
    "type": "rectangle",
    "x": 1220,
    "y": 140,
@@ -1956,17 +1956,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1601695361,
+   "seed": 2094566789,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li52",
+   "id": "11-casos-y-escenario-ciego-li1696",
    "type": "line",
    "x": 1238,
    "y": 165.6,
@@ -1983,12 +1983,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1730475535,
+   "seed": 1155840331,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "points": [
@@ -2016,7 +2016,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-re53",
+   "id": "11-casos-y-escenario-ciego-re1697",
    "type": "rectangle",
    "x": 1242.8,
    "y": 168,
@@ -2033,17 +2033,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1113093729,
+   "seed": 1943442661,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re54",
+   "id": "11-casos-y-escenario-ciego-re1698",
    "type": "rectangle",
    "x": 1251.6,
    "y": 168,
@@ -2060,17 +2060,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 106519599,
+   "seed": 1245009899,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re55",
+   "id": "11-casos-y-escenario-ciego-re1699",
    "type": "rectangle",
    "x": 1260.4,
    "y": 168,
@@ -2087,17 +2087,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 731710017,
+   "seed": 542945349,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re56",
+   "id": "11-casos-y-escenario-ciego-re1700",
    "type": "rectangle",
    "x": 1269.2,
    "y": 168,
@@ -2114,17 +2114,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 710671951,
+   "seed": 624501387,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re57",
+   "id": "11-casos-y-escenario-ciego-re1701",
    "type": "rectangle",
    "x": 1238,
    "y": 185.6,
@@ -2141,17 +2141,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 941953569,
+   "seed": 1078484901,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-te58",
+   "id": "11-casos-y-escenario-ciego-te1702",
    "type": "text",
    "x": 1286,
    "y": 156,
@@ -2168,12 +2168,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 369450095,
+   "seed": 246061355,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793345,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "2 · Datos reales de Argentina",
@@ -2187,7 +2187,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "11-casos-y-escenario-ciego-te59",
+   "id": "11-casos-y-escenario-ciego-te1703",
    "type": "text",
    "x": 1286,
    "y": 190,
@@ -2204,12 +2204,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1021322753,
+   "seed": 2043093765,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "la única fuente no simulada",
@@ -2223,7 +2223,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card60",
+   "id": "11-casos-y-escenario-ciego-card1704",
    "type": "rectangle",
    "x": 1250,
    "y": 230,
@@ -2242,26 +2242,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 488502927,
+   "seed": 1140079563,
    "version": 3,
-   "versionNonce": 1890583855,
+   "versionNonce": 915645675,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar101",
+     "id": "11-casos-y-escenario-ciego-ar1745",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar102",
+     "id": "11-casos-y-escenario-ciego-ar1746",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re62",
+   "id": "11-casos-y-escenario-ciego-re1706",
    "type": "rectangle",
    "x": 1264.96,
    "y": 245.92,
@@ -2280,17 +2280,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1154334177,
+   "seed": 1364621925,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re63",
+   "id": "11-casos-y-escenario-ciego-re1707",
    "type": "rectangle",
    "x": 1270.72,
    "y": 270.88,
@@ -2307,17 +2307,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 106843311,
+   "seed": 1899006571,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re64",
+   "id": "11-casos-y-escenario-ciego-re1708",
    "type": "rectangle",
    "x": 1280.32,
    "y": 261.28,
@@ -2334,17 +2334,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1325226433,
+   "seed": 1606673861,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re65",
+   "id": "11-casos-y-escenario-ciego-re1709",
    "type": "rectangle",
    "x": 1289.92,
    "y": 265.12,
@@ -2361,17 +2361,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 762240719,
+   "seed": 1529480459,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re66",
+   "id": "11-casos-y-escenario-ciego-re1710",
    "type": "rectangle",
    "x": 1299.52,
    "y": 252.64,
@@ -2388,17 +2388,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1284405665,
+   "seed": 1210901797,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li67",
+   "id": "11-casos-y-escenario-ciego-li1711",
    "type": "line",
    "x": 1269.76,
    "y": 268,
@@ -2415,12 +2415,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1692937455,
+   "seed": 1230711723,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "points": [
@@ -2448,7 +2448,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te68",
+   "id": "11-casos-y-escenario-ciego-te1712",
    "type": "text",
    "x": 1324,
    "y": 244,
@@ -2465,12 +2465,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1588632961,
+   "seed": 1845426309,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "INDEC (datos.gob.ar)",
@@ -2484,7 +2484,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te69",
+   "id": "11-casos-y-escenario-ciego-te1713",
    "type": "text",
    "x": 1324,
    "y": 275,
@@ -2501,12 +2501,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 408073999,
+   "seed": 804159051,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "text": "IPC · índice de salarios\nEMAE por sector",
@@ -2520,7 +2520,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card70",
+   "id": "11-casos-y-escenario-ciego-card1714",
    "type": "rectangle",
    "x": 1250,
    "y": 420,
@@ -2539,22 +2539,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1419986273,
+   "seed": 1794613221,
    "version": 2,
-   "versionNonce": 2005255535,
+   "versionNonce": 1201251883,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar103",
+     "id": "11-casos-y-escenario-ciego-ar1747",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li72",
+   "id": "11-casos-y-escenario-ciego-li1716",
    "type": "line",
    "x": 1266.4,
    "y": 450.32,
@@ -2571,12 +2571,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 774307119,
+   "seed": 431914219,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false,
    "points": [
@@ -2604,7 +2604,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-re73",
+   "id": "11-casos-y-escenario-ciego-re1717",
    "type": "rectangle",
    "x": 1272.16,
    "y": 453.2,
@@ -2621,17 +2621,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1773531457,
+   "seed": 1160010565,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re74",
+   "id": "11-casos-y-escenario-ciego-re1718",
    "type": "rectangle",
    "x": 1282.72,
    "y": 453.2,
@@ -2648,17 +2648,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 701333327,
+   "seed": 1381345163,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re75",
+   "id": "11-casos-y-escenario-ciego-re1719",
    "type": "rectangle",
    "x": 1293.28,
    "y": 453.2,
@@ -2675,17 +2675,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1128800545,
+   "seed": 1692576421,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re76",
+   "id": "11-casos-y-escenario-ciego-re1720",
    "type": "rectangle",
    "x": 1303.84,
    "y": 453.2,
@@ -2702,17 +2702,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 228506991,
+   "seed": 1341029931,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re77",
+   "id": "11-casos-y-escenario-ciego-re1721",
    "type": "rectangle",
    "x": 1266.4,
    "y": 474.32,
@@ -2729,17 +2729,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 784946433,
+   "seed": 1256197637,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090784,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-te78",
+   "id": "11-casos-y-escenario-ciego-te1722",
    "type": "text",
    "x": 1324,
    "y": 434,
@@ -2756,12 +2756,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2095265679,
+   "seed": 1567850699,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "BCRA (API pública)",
@@ -2775,7 +2775,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te79",
+   "id": "11-casos-y-escenario-ciego-te1723",
    "type": "text",
    "x": 1324,
    "y": 465,
@@ -2792,12 +2792,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 532221153,
+   "seed": 102368613,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "BADLAR · préstamos personales\ninflación · tipo de cambio",
@@ -2811,7 +2811,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card80",
+   "id": "11-casos-y-escenario-ciego-card1724",
    "type": "rectangle",
    "x": 1640,
    "y": 230,
@@ -2830,26 +2830,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 500395439,
+   "seed": 75444075,
    "version": 3,
-   "versionNonce": 1872262575,
+   "versionNonce": 427841387,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar101",
+     "id": "11-casos-y-escenario-ciego-ar1745",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar104",
+     "id": "11-casos-y-escenario-ciego-ar1748",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li82",
+   "id": "11-casos-y-escenario-ciego-li1726",
    "type": "line",
    "x": 1681.84,
    "y": 244.96,
@@ -2866,12 +2866,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1839646913,
+   "seed": 1776160965,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "points": [
@@ -2915,7 +2915,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te83",
+   "id": "11-casos-y-escenario-ciego-te1727",
    "type": "text",
    "x": 1714,
    "y": 244,
@@ -2932,12 +2932,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 999808975,
+   "seed": 928778763,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793346,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "Riesgo por rubro",
@@ -2951,7 +2951,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te84",
+   "id": "11-casos-y-escenario-ciego-te1728",
    "type": "text",
    "x": 1714,
    "y": 275,
@@ -2968,12 +2968,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1379010721,
+   "seed": 63549477,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "actividad del sector y salario\nreal mueven la mora simulada",
@@ -2987,7 +2987,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card85",
+   "id": "11-casos-y-escenario-ciego-card1729",
    "type": "rectangle",
    "x": 1640,
    "y": 420,
@@ -3006,26 +3006,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 675876335,
+   "seed": 990154923,
    "version": 3,
-   "versionNonce": 615071631,
+   "versionNonce": 91859147,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar102",
+     "id": "11-casos-y-escenario-ciego-ar1746",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar103",
+     "id": "11-casos-y-escenario-ciego-ar1747",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re87",
+   "id": "11-casos-y-escenario-ciego-re1731",
    "type": "rectangle",
    "x": 1655.92,
    "y": 438.8,
@@ -3044,17 +3044,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 654986369,
+   "seed": 1372218245,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re88",
+   "id": "11-casos-y-escenario-ciego-re1732",
    "type": "rectangle",
    "x": 1655.92,
    "y": 438.8,
@@ -3071,17 +3071,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1592752143,
+   "seed": 1361265483,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li89",
+   "id": "11-casos-y-escenario-ciego-li1733",
    "type": "line",
    "x": 1655.92,
    "y": 458,
@@ -3098,12 +3098,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1676612705,
+   "seed": 941468389,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "points": [
@@ -3123,7 +3123,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li90",
+   "id": "11-casos-y-escenario-ciego-li1734",
    "type": "line",
    "x": 1655.92,
    "y": 467.6,
@@ -3140,12 +3140,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1703124527,
+   "seed": 571646443,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "points": [
@@ -3165,7 +3165,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li91",
+   "id": "11-casos-y-escenario-ciego-li1735",
    "type": "line",
    "x": 1670.8,
    "y": 438.8,
@@ -3182,12 +3182,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1555030081,
+   "seed": 928056901,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "points": [
@@ -3207,7 +3207,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li92",
+   "id": "11-casos-y-escenario-ciego-li1736",
    "type": "line",
    "x": 1685.2,
    "y": 438.8,
@@ -3224,12 +3224,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1861091407,
+   "seed": 1725770891,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "points": [
@@ -3249,7 +3249,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te93",
+   "id": "11-casos-y-escenario-ciego-te1737",
    "type": "text",
    "x": 1714,
    "y": 434,
@@ -3266,12 +3266,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1059860513,
+   "seed": 1648489893,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "silver.macro_mensual",
@@ -3285,7 +3285,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te94",
+   "id": "11-casos-y-escenario-ciego-te1738",
    "type": "text",
    "x": 1714,
    "y": 465,
@@ -3302,12 +3302,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1023876719,
+   "seed": 1396532011,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "en el lakehouse, para cruzar\ncon la mora y para Genie",
@@ -3321,7 +3321,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card95",
+   "id": "11-casos-y-escenario-ciego-card1739",
    "type": "rectangle",
    "x": 2020,
    "y": 230,
@@ -3340,22 +3340,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1364427777,
+   "seed": 337508613,
    "version": 2,
-   "versionNonce": 528213967,
+   "versionNonce": 1643655691,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar104",
+     "id": "11-casos-y-escenario-ciego-ar1748",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el97",
+   "id": "11-casos-y-escenario-ciego-el1741",
    "type": "ellipse",
    "x": 2036.88,
    "y": 246.88,
@@ -3372,17 +3372,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1117223055,
+   "seed": 1067304395,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li98",
+   "id": "11-casos-y-escenario-ciego-li1742",
    "type": "line",
    "x": 2061.84,
    "y": 271.84,
@@ -3399,12 +3399,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1864719329,
+   "seed": 1717735525,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "points": [
@@ -3424,7 +3424,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te99",
+   "id": "11-casos-y-escenario-ciego-te1743",
    "type": "text",
    "x": 2094,
    "y": 244,
@@ -3441,12 +3441,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 89624239,
+   "seed": 320394347,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793347,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "Lo que dicen",
@@ -3460,7 +3460,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te100",
+   "id": "11-casos-y-escenario-ciego-te1744",
    "type": "text",
    "x": 2094,
    "y": 275,
@@ -3477,12 +3477,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1219573697,
+   "seed": 1725774789,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090785,
    "link": null,
    "locked": false,
    "text": "• salario real: de +14 %\n  (2025) a −3 % (2026)\n• comercio e industria\n  caen; gastronomía crece\n• BADLAR 22,4 % =\n  costo de fondeo (caso 3)",
@@ -3496,7 +3496,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar101",
+   "id": "11-casos-y-escenario-ciego-ar1745",
    "type": "arrow",
    "x": 1588,
    "y": 300,
@@ -3513,12 +3513,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1072685263,
+   "seed": 1836650251,
    "version": 3,
-   "versionNonce": 219813249,
+   "versionNonce": 845566085,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -3533,12 +3533,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card60",
+    "elementId": "11-casos-y-escenario-ciego-card1704",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card80",
+    "elementId": "11-casos-y-escenario-ciego-card1724",
     "focus": 0,
     "gap": 8
    },
@@ -3546,7 +3546,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar102",
+   "id": "11-casos-y-escenario-ciego-ar1746",
    "type": "arrow",
    "x": 1575.1052631578948,
    "y": 378,
@@ -3563,12 +3563,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1612093345,
+   "seed": 229341989,
    "version": 3,
-   "versionNonce": 908159297,
+   "versionNonce": 1771418437,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -3583,12 +3583,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card60",
+    "elementId": "11-casos-y-escenario-ciego-card1704",
     "focus": -1.0398916403602017e-15,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card85",
+    "elementId": "11-casos-y-escenario-ciego-card1729",
     "focus": -1.0398916403602017e-15,
     "gap": 8
    },
@@ -3596,7 +3596,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar103",
+   "id": "11-casos-y-escenario-ciego-ar1747",
    "type": "arrow",
    "x": 1588,
    "y": 490,
@@ -3613,12 +3613,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1140387567,
+   "seed": 288945579,
    "version": 3,
-   "versionNonce": 11980033,
+   "versionNonce": 1423664645,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -3633,12 +3633,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card70",
+    "elementId": "11-casos-y-escenario-ciego-card1714",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card85",
+    "elementId": "11-casos-y-escenario-ciego-card1729",
     "focus": 0,
     "gap": 8
    },
@@ -3646,7 +3646,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar104",
+   "id": "11-casos-y-escenario-ciego-ar1748",
    "type": "arrow",
    "x": 1978,
    "y": 344.4189189189189,
@@ -3663,12 +3663,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1199897473,
+   "seed": 1933233797,
    "version": 3,
-   "versionNonce": 1284915393,
+   "versionNonce": 2128832709,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793361,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "points": [
@@ -3683,12 +3683,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card80",
+    "elementId": "11-casos-y-escenario-ciego-card1724",
     "focus": -4.761247068104889e-16,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card95",
+    "elementId": "11-casos-y-escenario-ciego-card1739",
     "focus": -2.612323943998163e-16,
     "gap": 8
    },
@@ -3696,7 +3696,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-re105",
+   "id": "11-casos-y-escenario-ciego-re1749",
    "type": "rectangle",
    "x": 1250,
    "y": 600,
@@ -3713,22 +3713,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 469448975,
+   "seed": 226691147,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "8WzwWPFdatvUWSqwoMSrl"
+     "id": "Mswhbbnllr9IeThx-fnbO"
     }
    ],
-   "updated": 1795891793348,
+   "updated": 1795905090785,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re106",
+   "id": "11-casos-y-escenario-ciego-re1750",
    "type": "rectangle",
    "x": 40,
    "y": 740,
@@ -3747,17 +3747,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 524018529,
+   "seed": 1179170277,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090785,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el107",
+   "id": "11-casos-y-escenario-ciego-el1751",
    "type": "ellipse",
    "x": 57.6,
    "y": 753.6,
@@ -3774,17 +3774,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1836007215,
+   "seed": 674350827,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090785,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li108",
+   "id": "11-casos-y-escenario-ciego-li1752",
    "type": "line",
    "x": 67.2,
    "y": 772.8,
@@ -3801,12 +3801,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1401605953,
+   "seed": 31633733,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "points": [
@@ -3830,7 +3830,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te109",
+   "id": "11-casos-y-escenario-ciego-te1753",
    "type": "text",
    "x": 106,
    "y": 756,
@@ -3847,12 +3847,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 448627023,
+   "seed": 131051915,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "text": "3 · Método de cada caso (como en una empresa)",
@@ -3866,7 +3866,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "11-casos-y-escenario-ciego-card110",
+   "id": "11-casos-y-escenario-ciego-card1754",
    "type": "rectangle",
    "x": 70,
    "y": 840,
@@ -3885,22 +3885,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 449920801,
+   "seed": 1667645605,
    "version": 2,
-   "versionNonce": 259096591,
+   "versionNonce": 1356163915,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar122",
+     "id": "11-casos-y-escenario-ciego-ar1766",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el112",
+   "id": "11-casos-y-escenario-ciego-el1756",
    "type": "ellipse",
    "x": 98.08,
    "y": 855.76,
@@ -3917,17 +3917,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 624852847,
+   "seed": 496453675,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090786,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li113",
+   "id": "11-casos-y-escenario-ciego-li1757",
    "type": "line",
    "x": 88.4,
    "y": 896.24,
@@ -3946,12 +3946,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 863941377,
+   "seed": 545317893,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793348,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "points": [
@@ -3987,7 +3987,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te114",
+   "id": "11-casos-y-escenario-ciego-te1758",
    "type": "text",
    "x": 140,
    "y": 854,
@@ -4004,12 +4004,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1329248655,
+   "seed": 1332939467,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793349,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "text": "Pregunta",
@@ -4023,7 +4023,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te115",
+   "id": "11-casos-y-escenario-ciego-te1759",
    "type": "text",
    "x": 140,
    "y": 885,
@@ -4040,12 +4040,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1645390561,
+   "seed": 1563433829,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793350,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "text": "como llega:\nvaga y urgente",
@@ -4059,7 +4059,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-card116",
+   "id": "11-casos-y-escenario-ciego-card1760",
    "type": "rectangle",
    "x": 395,
    "y": 840,
@@ -4078,26 +4078,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2112532399,
+   "seed": 1644001643,
    "version": 3,
-   "versionNonce": 1552812111,
+   "versionNonce": 1847940235,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar122",
+     "id": "11-casos-y-escenario-ciego-ar1766",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar131",
+     "id": "11-casos-y-escenario-ciego-ar1775",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li118",
+   "id": "11-casos-y-escenario-ciego-li1762",
    "type": "line",
    "x": 431,
    "y": 856.2,
@@ -4114,12 +4114,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 790406849,
+   "seed": 1640064709,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793350,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "points": [
@@ -4147,7 +4147,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te119",
+   "id": "11-casos-y-escenario-ciego-te1763",
    "type": "text",
    "x": 427.92,
    "y": 867.2,
@@ -4164,12 +4164,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1534517711,
+   "seed": 578884619,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793350,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "text": "!",
@@ -4183,7 +4183,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te120",
+   "id": "11-casos-y-escenario-ciego-te1764",
    "type": "text",
    "x": 465,
    "y": 854,
@@ -4200,12 +4200,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1698440865,
+   "seed": 282215973,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "text": "Ambigüedad",
@@ -4219,7 +4219,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te121",
+   "id": "11-casos-y-escenario-ciego-te1765",
    "type": "text",
    "x": 465,
    "y": 885,
@@ -4236,12 +4236,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 955764719,
+   "seed": 1358453419,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "text": "¿qué período, qué\ndefinición, qué grupo?",
@@ -4255,7 +4255,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar122",
+   "id": "11-casos-y-escenario-ciego-ar1766",
    "type": "arrow",
    "x": 373,
    "y": 905,
@@ -4272,12 +4272,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1327540865,
+   "seed": 491796869,
    "version": 3,
-   "versionNonce": 2054261857,
+   "versionNonce": 1644298981,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "points": [
@@ -4292,12 +4292,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card110",
+    "elementId": "11-casos-y-escenario-ciego-card1754",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card116",
+    "elementId": "11-casos-y-escenario-ciego-card1760",
     "focus": 0,
     "gap": 8
    },
@@ -4305,7 +4305,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-card123",
+   "id": "11-casos-y-escenario-ciego-card1767",
    "type": "rectangle",
    "x": 720,
    "y": 840,
@@ -4324,26 +4324,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 813038095,
+   "seed": 1242418507,
    "version": 3,
-   "versionNonce": 1037402255,
+   "versionNonce": 1627123147,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar131",
+     "id": "11-casos-y-escenario-ciego-ar1775",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar142",
+     "id": "11-casos-y-escenario-ciego-ar1786",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el125",
+   "id": "11-casos-y-escenario-ciego-el1769",
    "type": "ellipse",
    "x": 749.3471999999999,
    "y": 859.8783999999999,
@@ -4360,17 +4360,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 898216545,
+   "seed": 7913701,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090786,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li126",
+   "id": "11-casos-y-escenario-ciego-li1770",
    "type": "line",
    "x": 741.216,
    "y": 893.8815999999999,
@@ -4389,12 +4389,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 115990575,
+   "seed": 1897655275,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "points": [
@@ -4430,7 +4430,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li127",
+   "id": "11-casos-y-escenario-ciego-li1771",
    "type": "line",
    "x": 746.32,
    "y": 867.2,
@@ -4449,12 +4449,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 491175489,
+   "seed": 802774085,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "points": [
@@ -4486,7 +4486,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li128",
+   "id": "11-casos-y-escenario-ciego-li1772",
    "type": "line",
    "x": 765.68,
    "y": 867.2,
@@ -4505,12 +4505,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1312555599,
+   "seed": 1512912523,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090786,
    "link": null,
    "locked": false,
    "points": [
@@ -4534,7 +4534,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te129",
+   "id": "11-casos-y-escenario-ciego-te1773",
    "type": "text",
    "x": 790,
    "y": 854,
@@ -4551,12 +4551,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1161252385,
+   "seed": 323980197,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "Aclarar",
@@ -4570,7 +4570,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te130",
+   "id": "11-casos-y-escenario-ciego-te1774",
    "type": "text",
    "x": 790,
    "y": 885,
@@ -4587,12 +4587,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1195696239,
+   "seed": 872164651,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "preguntas al área\ny supuestos",
@@ -4606,7 +4606,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar131",
+   "id": "11-casos-y-escenario-ciego-ar1775",
    "type": "arrow",
    "x": 698,
    "y": 905,
@@ -4623,12 +4623,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1682629121,
+   "seed": 990433029,
    "version": 3,
-   "versionNonce": 24160289,
+   "versionNonce": 1894796709,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "points": [
@@ -4643,12 +4643,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card116",
+    "elementId": "11-casos-y-escenario-ciego-card1760",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card123",
+    "elementId": "11-casos-y-escenario-ciego-card1767",
     "focus": 0,
     "gap": 8
    },
@@ -4656,7 +4656,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-card132",
+   "id": "11-casos-y-escenario-ciego-card1776",
    "type": "rectangle",
    "x": 1045,
    "y": 840,
@@ -4675,26 +4675,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 63765135,
+   "seed": 1911771083,
    "version": 3,
-   "versionNonce": 2035017935,
+   "versionNonce": 460142347,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar142",
+     "id": "11-casos-y-escenario-ciego-ar1786",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar153",
+     "id": "11-casos-y-escenario-ciego-ar1797",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li134",
+   "id": "11-casos-y-escenario-ciego-li1778",
    "type": "line",
    "x": 1066.92,
    "y": 855.32,
@@ -4711,12 +4711,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 662764001,
+   "seed": 1434625637,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -4752,7 +4752,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li135",
+   "id": "11-casos-y-escenario-ciego-li1779",
    "type": "line",
    "x": 1086.28,
    "y": 855.32,
@@ -4769,12 +4769,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1217188015,
+   "seed": 908926571,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -4798,7 +4798,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li136",
+   "id": "11-casos-y-escenario-ciego-li1780",
    "type": "line",
    "x": 1072.2,
    "y": 871.6,
@@ -4815,12 +4815,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1877546433,
+   "seed": 1703580101,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -4840,7 +4840,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li137",
+   "id": "11-casos-y-escenario-ciego-li1781",
    "type": "line",
    "x": 1072.2,
    "y": 877.32,
@@ -4857,12 +4857,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 791470799,
+   "seed": 2071206155,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -4882,7 +4882,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li138",
+   "id": "11-casos-y-escenario-ciego-li1782",
    "type": "line",
    "x": 1072.2,
    "y": 883.04,
@@ -4899,12 +4899,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1352840609,
+   "seed": 943591717,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -4924,7 +4924,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li139",
+   "id": "11-casos-y-escenario-ciego-li1783",
    "type": "line",
    "x": 1072.2,
    "y": 888.76,
@@ -4941,12 +4941,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 138785007,
+   "seed": 2135080875,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -4966,7 +4966,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te140",
+   "id": "11-casos-y-escenario-ciego-te1784",
    "type": "text",
    "x": 1115,
    "y": 854,
@@ -4983,12 +4983,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1289574785,
+   "seed": 453682309,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "Definir",
@@ -5002,7 +5002,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te141",
+   "id": "11-casos-y-escenario-ciego-te1785",
    "type": "text",
    "x": 1115,
    "y": 885,
@@ -5019,12 +5019,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2103425807,
+   "seed": 1807979083,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "una definición\nescrita y con dueño",
@@ -5038,7 +5038,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar142",
+   "id": "11-casos-y-escenario-ciego-ar1786",
    "type": "arrow",
    "x": 1023,
    "y": 905,
@@ -5055,12 +5055,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1440252257,
+   "seed": 1370344421,
    "version": 3,
-   "versionNonce": 1420547041,
+   "versionNonce": 794486885,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "points": [
@@ -5075,12 +5075,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card123",
+    "elementId": "11-casos-y-escenario-ciego-card1767",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card132",
+    "elementId": "11-casos-y-escenario-ciego-card1776",
     "focus": 0,
     "gap": 8
    },
@@ -5088,7 +5088,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-card143",
+   "id": "11-casos-y-escenario-ciego-card1787",
    "type": "rectangle",
    "x": 1370,
    "y": 840,
@@ -5107,26 +5107,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1928560943,
+   "seed": 1104220395,
    "version": 3,
-   "versionNonce": 603275535,
+   "versionNonce": 445460555,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar153",
+     "id": "11-casos-y-escenario-ciego-ar1797",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar160",
+     "id": "11-casos-y-escenario-ciego-ar1804",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re145",
+   "id": "11-casos-y-escenario-ciego-re1789",
    "type": "rectangle",
    "x": 1385.76,
    "y": 858.4,
@@ -5145,17 +5145,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 149138753,
+   "seed": 1278543685,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re146",
+   "id": "11-casos-y-escenario-ciego-re1790",
    "type": "rectangle",
    "x": 1385.76,
    "y": 858.4,
@@ -5172,17 +5172,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 711557967,
+   "seed": 49658763,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li147",
+   "id": "11-casos-y-escenario-ciego-li1791",
    "type": "line",
    "x": 1385.76,
    "y": 876,
@@ -5199,12 +5199,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 761158945,
+   "seed": 486397605,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -5224,7 +5224,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li148",
+   "id": "11-casos-y-escenario-ciego-li1792",
    "type": "line",
    "x": 1385.76,
    "y": 884.8,
@@ -5241,12 +5241,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 605700463,
+   "seed": 460067371,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -5266,7 +5266,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li149",
+   "id": "11-casos-y-escenario-ciego-li1793",
    "type": "line",
    "x": 1399.4,
    "y": 858.4,
@@ -5283,12 +5283,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1924665601,
+   "seed": 783661573,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793351,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -5308,7 +5308,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-li150",
+   "id": "11-casos-y-escenario-ciego-li1794",
    "type": "line",
    "x": 1412.6,
    "y": 858.4,
@@ -5325,12 +5325,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1095646095,
+   "seed": 203330763,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793352,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "points": [
@@ -5350,7 +5350,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te151",
+   "id": "11-casos-y-escenario-ciego-te1795",
    "type": "text",
    "x": 1440,
    "y": 854,
@@ -5367,12 +5367,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1852852449,
+   "seed": 978989413,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793352,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "Analizar",
@@ -5386,7 +5386,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te152",
+   "id": "11-casos-y-escenario-ciego-te1796",
    "type": "text",
    "x": 1440,
    "y": 885,
@@ -5403,12 +5403,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 641593775,
+   "seed": 1420280683,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793352,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "vistas gold.caso_*\n+ controles de mezcla",
@@ -5422,7 +5422,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar153",
+   "id": "11-casos-y-escenario-ciego-ar1797",
    "type": "arrow",
    "x": 1348,
    "y": 905,
@@ -5439,12 +5439,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1511425217,
+   "seed": 2100870341,
    "version": 3,
-   "versionNonce": 6229921,
+   "versionNonce": 107860773,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "points": [
@@ -5459,12 +5459,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card132",
+    "elementId": "11-casos-y-escenario-ciego-card1776",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card143",
+    "elementId": "11-casos-y-escenario-ciego-card1787",
     "focus": 0,
     "gap": 8
    },
@@ -5472,7 +5472,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-card154",
+   "id": "11-casos-y-escenario-ciego-card1798",
    "type": "rectangle",
    "x": 1695,
    "y": 840,
@@ -5491,26 +5491,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1544676303,
+   "seed": 491920907,
    "version": 3,
-   "versionNonce": 1641384271,
+   "versionNonce": 644864395,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar160",
+     "id": "11-casos-y-escenario-ciego-ar1804",
      "type": "arrow"
     },
     {
-     "id": "11-casos-y-escenario-ciego-ar174",
+     "id": "11-casos-y-escenario-ciego-ar1818",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el156",
+   "id": "11-casos-y-escenario-ciego-el1800",
    "type": "ellipse",
    "x": 1711.64,
    "y": 856.64,
@@ -5527,17 +5527,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 290079905,
+   "seed": 787405861,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793352,
+   "updated": 1795905090787,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-te157",
+   "id": "11-casos-y-escenario-ciego-te1801",
    "type": "text",
    "x": 1723.96,
    "y": 861.92,
@@ -5554,12 +5554,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 853709295,
+   "seed": 555230379,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "$",
@@ -5573,7 +5573,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te158",
+   "id": "11-casos-y-escenario-ciego-te1802",
    "type": "text",
    "x": 1765,
    "y": 854,
@@ -5590,12 +5590,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1337657473,
+   "seed": 929697669,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "Decidir",
@@ -5609,7 +5609,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te159",
+   "id": "11-casos-y-escenario-ciego-te1803",
    "type": "text",
    "x": 1765,
    "y": 885,
@@ -5626,12 +5626,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1673034767,
+   "seed": 1470388043,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090787,
    "link": null,
    "locked": false,
    "text": "qué hace la empresa\ny cuánta plata",
@@ -5645,7 +5645,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar160",
+   "id": "11-casos-y-escenario-ciego-ar1804",
    "type": "arrow",
    "x": 1673,
    "y": 905,
@@ -5662,12 +5662,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 791171169,
+   "seed": 619173605,
    "version": 3,
-   "versionNonce": 835083105,
+   "versionNonce": 72682981,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "points": [
@@ -5682,12 +5682,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card143",
+    "elementId": "11-casos-y-escenario-ciego-card1787",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card154",
+    "elementId": "11-casos-y-escenario-ciego-card1798",
     "focus": 0,
     "gap": 8
    },
@@ -5695,7 +5695,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-card161",
+   "id": "11-casos-y-escenario-ciego-card1805",
    "type": "rectangle",
    "x": 2020,
    "y": 840,
@@ -5714,22 +5714,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1921786415,
+   "seed": 1599157739,
    "version": 2,
-   "versionNonce": 1544914799,
+   "versionNonce": 1173516331,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "11-casos-y-escenario-ciego-ar174",
+     "id": "11-casos-y-escenario-ciego-ar1818",
      "type": "arrow"
     }
    ],
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li163",
+   "id": "11-casos-y-escenario-ciego-li1807",
    "type": "line",
    "x": 2056,
    "y": 862.8,
@@ -5746,12 +5746,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1700895809,
+   "seed": 1643491909,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "points": [
@@ -5771,7 +5771,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-el164",
+   "id": "11-casos-y-escenario-ciego-el1808",
    "type": "ellipse",
    "x": 2053.36,
    "y": 854,
@@ -5788,17 +5788,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1346765903,
+   "seed": 657014923,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re165",
+   "id": "11-casos-y-escenario-ciego-re1809",
    "type": "rectangle",
    "x": 2034.88,
    "y": 869.84,
@@ -5817,17 +5817,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1111911457,
+   "seed": 728834469,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re166",
+   "id": "11-casos-y-escenario-ciego-re1810",
    "type": "rectangle",
    "x": 2072.72,
    "y": 869.84,
@@ -5846,17 +5846,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1019126383,
+   "seed": 1491531563,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re167",
+   "id": "11-casos-y-escenario-ciego-re1811",
    "type": "rectangle",
    "x": 2039.28,
    "y": 862.8,
@@ -5875,17 +5875,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1841709057,
+   "seed": 1183294725,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el168",
+   "id": "11-casos-y-escenario-ciego-el1812",
    "type": "ellipse",
    "x": 2045.88,
    "y": 869.84,
@@ -5902,17 +5902,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1757314191,
+   "seed": 49600971,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el169",
+   "id": "11-casos-y-escenario-ciego-el1813",
    "type": "ellipse",
    "x": 2059.96,
    "y": 869.84,
@@ -5929,17 +5929,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1709217761,
+   "seed": 1991687269,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li170",
+   "id": "11-casos-y-escenario-ciego-li1814",
    "type": "line",
    "x": 2048.08,
    "y": 883.04,
@@ -5958,12 +5958,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1476268719,
+   "seed": 40724587,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "points": [
@@ -5987,7 +5987,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-re171",
+   "id": "11-casos-y-escenario-ciego-re1815",
    "type": "rectangle",
    "x": 2047.2,
    "y": 890.96,
@@ -6006,17 +6006,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1017443265,
+   "seed": 869001157,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-te172",
+   "id": "11-casos-y-escenario-ciego-te1816",
    "type": "text",
    "x": 2090,
    "y": 854,
@@ -6033,12 +6033,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 52815055,
+   "seed": 756753163,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793353,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "text": "Genie",
@@ -6052,7 +6052,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-te173",
+   "id": "11-casos-y-escenario-ciego-te1817",
    "type": "text",
    "x": 2090,
    "y": 885,
@@ -6069,12 +6069,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 372429729,
+   "seed": 535078693,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793354,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "text": "qué debe responder\n+ benchmark en CI",
@@ -6088,7 +6088,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-ar174",
+   "id": "11-casos-y-escenario-ciego-ar1818",
    "type": "arrow",
    "x": 1998,
    "y": 905,
@@ -6105,12 +6105,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 969831151,
+   "seed": 997755307,
    "version": 3,
-   "versionNonce": 1998436129,
+   "versionNonce": 473733285,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "points": [
@@ -6125,12 +6125,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card154",
+    "elementId": "11-casos-y-escenario-ciego-card1798",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "11-casos-y-escenario-ciego-card161",
+    "elementId": "11-casos-y-escenario-ciego-card1805",
     "focus": 0,
     "gap": 8
    },
@@ -6138,7 +6138,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "11-casos-y-escenario-ciego-te175",
+   "id": "11-casos-y-escenario-ciego-te1819",
    "type": "text",
    "x": 70,
    "y": 1000,
@@ -6155,12 +6155,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1723447169,
+   "seed": 1030650501,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "text": "8 casos: ¿por qué subió la mora? · ¿cuál es la mora? · ¿conviene prestar a scores bajos? · ¿banco o clientes? · ¿sirven las promesas? · ¿cuánto vamos a perder? · ¿sirve la lista? · ¿es la economía?",
@@ -6174,7 +6174,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "11-casos-y-escenario-ciego-re176",
+   "id": "11-casos-y-escenario-ciego-re1820",
    "type": "rectangle",
    "x": 40,
    "y": 1110,
@@ -6193,17 +6193,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1149254927,
+   "seed": 1924144203,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-el177",
+   "id": "11-casos-y-escenario-ciego-el1821",
    "type": "ellipse",
    "x": 58.4,
    "y": 1124.4,
@@ -6220,17 +6220,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1886986081,
+   "seed": 1697047013,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-li178",
+   "id": "11-casos-y-escenario-ciego-li1822",
    "type": "line",
    "x": 79.2,
    "y": 1145.2,
@@ -6247,12 +6247,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1186186031,
+   "seed": 245127915,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "points": [
@@ -6272,7 +6272,7 @@
    "endArrowhead": null
   },
   {
-   "id": "11-casos-y-escenario-ciego-te179",
+   "id": "11-casos-y-escenario-ciego-te1823",
    "type": "text",
    "x": 106,
    "y": 1126,
@@ -6289,12 +6289,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 29395777,
+   "seed": 2082168133,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false,
    "text": "4 · Verdad de laboratorio: aporte real de cada causa (contrafactuales con la misma semilla)",
@@ -6308,7 +6308,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "11-casos-y-escenario-ciego-re180",
+   "id": "11-casos-y-escenario-ciego-re1824",
    "type": "rectangle",
    "x": 70,
    "y": 1210,
@@ -6327,22 +6327,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1624343887,
+   "seed": 1808254347,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "TtwoO-3ZEcoG8NQZvUs0A"
+     "id": "h63_NyTlPvAZDCKX520dA"
     }
    ],
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re181",
+   "id": "11-casos-y-escenario-ciego-re1825",
    "type": "rectangle",
    "x": 344,
    "y": 1210,
@@ -6361,22 +6361,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1928297249,
+   "seed": 1772711077,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "1MQCReDnmLI7ZSxGRWRlJ"
+     "id": "oX8LAVtOYxB-RNif_B2rF"
     }
    ],
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re182",
+   "id": "11-casos-y-escenario-ciego-re1826",
    "type": "rectangle",
    "x": 751,
    "y": 1210,
@@ -6395,22 +6395,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 305267567,
+   "seed": 1902959659,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "LqkfMSAQAtldnkIsoHdN5"
+     "id": "7eLWdAqhQobvIt0ZSXhef"
     }
    ],
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re183",
+   "id": "11-casos-y-escenario-ciego-re1827",
    "type": "rectangle",
    "x": 1273,
    "y": 1210,
@@ -6429,22 +6429,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1685417729,
+   "seed": 1300140037,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "hFlKQfA-LzjUq9oGOKiTV"
+     "id": "MwL0LPyTHcuvtHhd3UMDP"
     }
    ],
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-re184",
+   "id": "11-casos-y-escenario-ciego-re1828",
    "type": "rectangle",
    "x": 1614,
    "y": 1210,
@@ -6463,22 +6463,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1528675727,
+   "seed": 997596875,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "mGCAlMQNZFGfzP8xD29e_"
+     "id": "zNPorg8RzVl2C8YpXEhsN"
     }
    ],
-   "updated": 1795891793355,
+   "updated": 1795905090788,
    "link": null,
    "locked": false
   },
   {
-   "id": "11-casos-y-escenario-ciego-te185",
+   "id": "11-casos-y-escenario-ciego-te1829",
    "type": "text",
    "x": 70,
    "y": 1290,
@@ -6495,12 +6495,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1020389089,
+   "seed": 1972914021,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793356,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "text": "Lección: '¿cuánto explica cada causa?' depende de si se pregunta por la suba o por el nivel; y una cartera joven sube de mora aunque no pase nada.",
@@ -6514,7 +6514,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "11-casos-y-escenario-ciego-te186",
+   "id": "11-casos-y-escenario-ciego-te1830",
    "type": "text",
    "x": 40,
    "y": 1400,
@@ -6531,12 +6531,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 516764591,
+   "seed": 75369835,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793356,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "text": "AndesCrédito · Mauricio Nahuel García · github.com/MauricioGarcia98/Andes-credito",
@@ -6550,7 +6550,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "YQfzLXI-fEcSvJRsp8vzI",
+   "id": "2Ydle7bRuHGJV2zcWBn3s",
    "type": "text",
    "x": 75,
    "y": 575,
@@ -6567,12 +6567,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 652530113,
+   "seed": 698432965,
    "version": 2,
-   "versionNonce": 1138419407,
+   "versionNonce": 711863563,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793360,
+   "updated": 1795905090789,
    "link": null,
    "locked": false,
    "text": "Las conclusiones del análisis se commitean ANTES de revelar: el historial de git es la prueba.\nResultado: 2 de 2 causas, fechas y parámetros exactos · 4 de 4 descartes · error: no separó la maduración de la cartera.",
@@ -6581,12 +6581,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 31,
-   "containerId": "11-casos-y-escenario-ciego-re50",
+   "containerId": "11-casos-y-escenario-ciego-re1694",
    "originalText": "Las conclusiones del análisis se commitean ANTES de revelar: el historial de git es la prueba.\nResultado: 2 de 2 causas, fechas y parámetros exactos · 4 de 4 descartes · error: no separó la maduración de la cartera.",
    "lineHeight": 1.15
   },
   {
-   "id": "8WzwWPFdatvUWSqwoMSrl",
+   "id": "Mswhbbnllr9IeThx-fnbO",
    "type": "text",
    "x": 1255,
    "y": 605,
@@ -6603,12 +6603,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 343048353,
+   "seed": 2120484901,
    "version": 2,
-   "versionNonce": 40637935,
+   "versionNonce": 266057899,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793362,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "text": "Snapshot versionado en generators/data/macro_real.json (reproducible) + job extract_public_data en vivo.",
@@ -6617,12 +6617,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 13,
-   "containerId": "11-casos-y-escenario-ciego-re105",
+   "containerId": "11-casos-y-escenario-ciego-re1749",
    "originalText": "Snapshot versionado en generators/data/macro_real.json (reproducible) + job extract_public_data en vivo.",
    "lineHeight": 1.15
   },
   {
-   "id": "TtwoO-3ZEcoG8NQZvUs0A",
+   "id": "h63_NyTlPvAZDCKX520dA",
    "type": "text",
    "x": 98.681640625,
    "y": 1224.225,
@@ -6639,12 +6639,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1065102081,
+   "seed": 483146757,
    "version": 2,
-   "versionNonce": 636535183,
+   "versionNonce": 304689867,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793364,
+   "updated": 1795905090790,
    "link": null,
    "locked": false,
    "text": "mora real: 5,4 % → 9,2 %",
@@ -6653,12 +6653,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "11-casos-y-escenario-ciego-re180",
+   "containerId": "11-casos-y-escenario-ciego-re1824",
    "originalText": "mora real: 5,4 % → 9,2 %",
    "lineHeight": 1.15
   },
   {
-   "id": "1MQCReDnmLI7ZSxGRWRlJ",
+   "id": "oX8LAVtOYxB-RNif_B2rF",
    "type": "text",
    "x": 392.153564453125,
    "y": 1224.225,
@@ -6675,12 +6675,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2141266657,
+   "seed": 1716548453,
    "version": 2,
-   "versionNonce": 547338159,
+   "versionNonce": 1001300331,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793364,
+   "updated": 1795905090791,
    "link": null,
    "locked": false,
    "text": "sin recorte de cobranzas: −0,9 pts hoy",
@@ -6689,12 +6689,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "11-casos-y-escenario-ciego-re181",
+   "containerId": "11-casos-y-escenario-ciego-re1825",
    "originalText": "sin recorte de cobranzas: −0,9 pts hoy",
    "lineHeight": 1.15
   },
   {
-   "id": "LqkfMSAQAtldnkIsoHdN5",
+   "id": "7eLWdAqhQobvIt0ZSXhef",
    "type": "text",
    "x": 821.4375,
    "y": 1224.225,
@@ -6711,12 +6711,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 68951745,
+   "seed": 353812165,
    "version": 2,
-   "versionNonce": 1917512143,
+   "versionNonce": 2077047819,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793364,
+   "updated": 1795905090791,
    "link": null,
    "locked": false,
    "text": "sin política laxa: −0,65 pts hoy / −1,2 de la suba",
@@ -6725,12 +6725,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "11-casos-y-escenario-ciego-re182",
+   "containerId": "11-casos-y-escenario-ciego-re1826",
    "originalText": "sin política laxa: −0,65 pts hoy / −1,2 de la suba",
    "lineHeight": 1.15
   },
   {
-   "id": "hFlKQfA-LzjUq9oGOKiTV",
+   "id": "MwL0LPyTHcuvtHhd3UMDP",
    "type": "text",
    "x": 1314.13916015625,
    "y": 1224.225,
@@ -6747,12 +6747,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1535942305,
+   "seed": 1606196773,
    "version": 2,
-   "versionNonce": 1745541103,
+   "versionNonce": 2122285739,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793364,
+   "updated": 1795905090791,
    "link": null,
    "locked": false,
    "text": "sin economía real: −0,4 pts hoy",
@@ -6761,12 +6761,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "11-casos-y-escenario-ciego-re183",
+   "containerId": "11-casos-y-escenario-ciego-re1827",
    "originalText": "sin economía real: −0,4 pts hoy",
    "lineHeight": 1.15
   },
   {
-   "id": "mGCAlMQNZFGfzP8xD29e_",
+   "id": "zNPorg8RzVl2C8YpXEhsN",
    "type": "text",
    "x": 1671.150390625,
    "y": 1224.225,
@@ -6783,12 +6783,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 346169985,
+   "seed": 1294963077,
    "version": 2,
-   "versionNonce": 401080847,
+   "versionNonce": 208663883,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795891793365,
+   "updated": 1795905090791,
    "link": null,
    "locked": false,
    "text": "sin causas internas: igual sube 2,3 (maduración)",
@@ -6797,7 +6797,7 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "11-casos-y-escenario-ciego-re184",
+   "containerId": "11-casos-y-escenario-ciego-re1828",
    "originalText": "sin causas internas: igual sube 2,3 (maduración)",
    "lineHeight": 1.15
   }

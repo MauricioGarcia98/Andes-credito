@@ -1,0 +1,5 @@
+# Estado deseado de la plataforma (GitOps). Cambiar este valor y hacer push dispara .github/workflows/plataforma.yml.
+#   up        levantar todo (Neon + Azure + Databricks) y sacar capturas
+#   capturas  solo volver a sacar capturas
+#   down      borrar todo
+accion: down

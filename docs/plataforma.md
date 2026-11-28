@@ -1,0 +1,92 @@
+# Plataforma: levantar y borrar todo con un botón
+
+Toda la nube de AndesCrédito (Neon + Azure + Databricks) se crea y se destruye desde GitHub Actions con
+[`.github/workflows/plataforma.yml`](../.github/workflows/plataforma.yml). Diagrama:
+[14 · up / down](arquitectura/img/14-reproducible-up-down.png) y [12 · plataforma en Azure](arquitectura/img/12-plataforma-azure.png).
+
+| Acción | Qué hace | Tiempo |
+|---|---|---|
+| `up` | Neon → core con 16 meses de historia → Azure (Event Hubs, App Service, Key Vault, storage, Databricks) → API → catálogo y secretos → bundle → carga completa → empresa en vivo → corrida horaria → Genie (deploy, evaluación, preguntas ambiguas) → capturas commiteadas al repo | 60-90 min |
+| `capturas` | Vuelve a sacar las capturas (con la plataforma levantada) | 10 min |
+| `down` | Borra catálogo y credenciales de Unity Catalog, el usuario de capturas, el resource group entero y el proyecto de Neon | 15 min |
+
+**Los datos son siempre los mismos**: el core se genera con el escenario ya revelado
+(`--escenario revelado`, sello verificado) y la misma fecha de corte. El generador es determinístico: dos `up`
+dan exactamente los mismos números (verificado: 45.432 préstamos y 504.291 cuotas las dos veces).
+
+> Nota honesta: los números de los casos salieron de la corrida original, hecha antes de un último ajuste del
+> generador; aquella tenía 45.546 préstamos (0,25 % más). Las conclusiones no cambian; las cifras exactas de cada
+> `up` quedan en las capturas de `docs/capturas/azure/`.
+
+## Configuración (una sola vez, ~10 minutos)
+
+### 1. Azure: identidad para GitHub (sin contraseñas)
+
+1. Entrá a [portal.azure.com](https://portal.azure.com) con una suscripción activa (pay-as-you-go o la de prueba).
+2. Abrí **Cloud Shell** (ícono `>_` arriba) → **Bash**.
+3. Corré:
+   ```bash
+   curl -sL https://raw.githubusercontent.com/MauricioGarcia98/Andes-credito/main/infra/azure/bootstrap_github_oidc.sh \
+     | bash -s -- MauricioGarcia98/Andes-credito
+   ```
+   (si todavía no está en `main`, cambiá `main` por `claude/andes-credito-project-mdlnq3`).
+4. Al final imprime 4 valores: `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `AZURE_DOMAIN`.
+   **No son secretos**: sin el token que GitHub emite solo para este repo, no sirven para nada.
+
+Qué crea: una *app registration* con credencial federada para el environment `azure` de este repo, los roles
+*Contributor* y *Role Based Access Control Administrator* en la suscripción, y el permiso de Graph para crear y
+borrar el usuario temporal de las capturas. Para deshacerlo: el mismo script con `--remove`.
+
+### 2. Neon: API key
+
+[console.neon.tech](https://console.neon.tech) → tu avatar → **Account settings → API keys → Create**.
+
+### 3. GitHub
+
+En el repo → **Settings → Environments → New environment** → `azure`. Dentro del environment (o en
+*Secrets and variables → Actions*):
+
+| Tipo | Nombre | Valor |
+|---|---|---|
+| Variable | `AZURE_CLIENT_ID` | lo que imprimió el script |
+| Variable | `AZURE_TENANT_ID` | ídem |
+| Variable | `AZURE_SUBSCRIPTION_ID` | ídem |
+| Variable | `AZURE_DOMAIN` | ídem (ej. `tuusuario.onmicrosoft.com`) |
+| Variable (opcional) | `BUDGET_EMAIL` | mail para la alerta de presupuesto y las fallas de jobs |
+| **Secret** | `NEON_API_KEY` | la API key de Neon |
+
+## Usarlo
+
+- **Botón:** Actions → **plataforma** → *Run workflow* → `up` / `capturas` / `down`.
+- **GitOps:** cambiar `accion:` en [`infra/estado.yml`](../infra/estado.yml) y hacer push.
+
+Las capturas quedan en [`docs/capturas/azure/`](capturas/azure/) y las respuestas de Genie en
+`docs/casos/genie_respuestas/azure/`, commiteadas por el propio workflow.
+
+## Costos
+
+| Recurso | Costo aproximado prendido |
+|---|---|
+| App Service B1 | USD 0,45/día |
+| Event Hubs Basic | USD 0,35/día |
+| Storage, Key Vault | centavos |
+| Azure Databricks (trial) | DBUs gratis 14 días; serverless se cobra aparte del trial según la región |
+| Neon | gratis (plan free) |
+
+Con `BUDGET_EMAIL`, una alerta avisa al 80 % de USD 30/mes. **Después de sacar las capturas, `down`.**
+
+## Cómo se hace con seguridad
+
+- Cero contraseñas de Azure: GitHub firma un token OIDC y Entra ID lo cambia por uno de Azure válido 1 hora,
+  solo para el environment `azure` de este repo.
+- Los secretos que genera la plataforma (claves de la API, conexión de Event Hubs, DSN de Neon) se guardan solo
+  en Key Vault y se enmascaran en los logs. El repo y los logs no tienen ninguno.
+- El usuario de capturas tiene una clave aleatoria que vive solo dentro del job y se borra con `down`.
+- Unity Catalog vive a nivel cuenta: `down` borra catálogo, external location y credencial **antes** del
+  resource group, para que un `up` posterior no encuentre restos rotos.
+
+## Si algo falla
+
+El workflow es idempotente: corregís y volvés a correr `up`, reusa lo que ya existe (incluidos los secretos de
+Key Vault). Los errores típicos de una primera corrida y cómo se resolvieron están en el
+[Paso a paso](../Paso%20a%20paso.md#11-variante-databricks-free-edition-la-que-está-desplegada).

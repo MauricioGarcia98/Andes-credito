@@ -20,7 +20,7 @@ import psycopg
 
 from generators.config import CONFIG
 from generators.db import apply_schema, copy_rows, set_state
-from generators.escenario import historia, sellar, sortear
+from generators.escenario import historia, sellar, sortear, usar_revelado
 from generators.model import (
     AR_OFFSET,
     COLLECTORS,
@@ -60,8 +60,9 @@ def main() -> None:
     ap.add_argument("--scale", type=float, default=CONFIG.scale)
     ap.add_argument("--duplicate-rate", type=float, default=0.01, help="duplicados naturales en el export histórico")
     ap.add_argument("--now", help="fecha/hora de corte ISO (default: ahora)")
-    ap.add_argument("--escenario", choices=["historia", "ciego"], default="historia",
-                    help="historia = causas conocidas; ciego = se sortean en secreto y se sellan (ver generators/escenario.py)")
+    ap.add_argument("--escenario", choices=["historia", "ciego", "revelado"], default="historia",
+                    help="historia = causas conocidas; ciego = se sortean en secreto y se sellan; revelado = el "
+                         "escenario ciego ya publicado (docs/casos/escenario_revelado.json), para recrear los mismos datos")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
@@ -72,6 +73,10 @@ def main() -> None:
     if args.escenario == "ciego":
         esc = sortear()
         log.info("escenario CIEGO sorteado y sellado: sha256=%s (detalle en data/, no mirar hasta el final)", sellar(esc))
+        seed = esc.semilla % (2**31)
+    elif args.escenario == "revelado":
+        esc = usar_revelado()
+        log.info("escenario revelado: sha256=%s (mismos datos que el análisis publicado)", esc.sello())
         seed = esc.semilla % (2**31)
     else:
         esc, seed = historia(), CONFIG.seed

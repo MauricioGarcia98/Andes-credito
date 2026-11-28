@@ -7,8 +7,9 @@
 
 ![Arquitectura general](docs/arquitectura/img/01-general.png)
 
+📖 **[Explicación completa del proyecto](docs/explicacion-completa.md)** · ☁️ **[Levantar / borrar todo con un botón](docs/plataforma.md)** ·
 🎯 [Qué quiero lograr (para cualquier lector)](docs/objetivo.md) · 🧩 [8 casos de negocio ambiguos](docs/casos/) ·
-🕵️ [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) · 📐 [11 diagramas](docs/arquitectura/) ·
+🕵️ [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) · 📐 [15 diagramas](docs/arquitectura/) ·
 📸 [Capturas](docs/capturas/) · 🔑 [Accesos necesarios](docs/accesos.md) · 🧭 [Paso a paso](Paso%20a%20paso.md) ·
 🧯 [Postmortems](docs/postmortems/) · 🎤 [Guía de entrevista](docs/entrevista.md)
 
@@ -178,14 +179,17 @@ reproducido en vivo: el agente sin definiciones dijo **5,82 %**, el arreglado **
 ├── scripts/                     # Genie deploy/eval, tickets, dashboard, diagramas (kit de íconos), capturas, análisis local
 ├── tests/                       # unitarios, SQL con Spark local, integración con Postgres, bundle
 ├── docs/                        # objetivo, casos, accesos, arquitectura, contratos, runbooks, postmortems, entrevista
-└── .github/workflows/           # ci.yml (lint + tests + validate) · deploy.yml (dev auto, prod con aprobación)
+└── .github/workflows/           # ci.yml (lint + tests + validate) · deploy.yml (dev auto, prod con aprobación) · plataforma.yml (up/down)
 ```
 
 ---
 
 ## Correrlo
 
-Guía completa con todos los comandos en orden: **[Paso a paso.md](Paso%20a%20paso.md)**.
+**En la nube, con un botón:** Actions → `plataforma` → `up` (Neon + Azure + Databricks, ~1 hora, siempre los
+mismos datos) y `down` para borrar todo. Configuración de una sola vez en **[docs/plataforma.md](docs/plataforma.md)**.
+
+Guía manual con todos los comandos en orden: **[Paso a paso.md](Paso%20a%20paso.md)**.
 
 En local (5 minutos, sin cuentas de nube):
 
