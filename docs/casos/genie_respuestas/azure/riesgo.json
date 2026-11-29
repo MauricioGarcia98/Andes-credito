@@ -1,12 +1,12 @@
 {
  "agente": "AndesCrédito · Riesgo",
- "fecha": "2026-11-29T23:03:56.783827+00:00",
+ "fecha": "2026-11-29T23:20:49.133765+00:00",
  "respuestas": [
   {
    "pregunta": "¿Cuál es la mora?",
    "texto": [
     "Entiendo que quieres conocer la mora oficial más reciente, junto con el saldo total en mora y el saldo total de capital para la fecha de corte más actual disponible.",
-    "La **mora** al **2026-11-29** es **9,2%**, con **$968.273.781,51** de saldo en mora sobre un **saldo de capital total de $10.479.492.064,94**. Como referencia, el resultado mostrado incluye **1 cierre** y en ese cierre la mora oficial de Riesgo es **9,2%**."
+    "La **mora** al **2026-11-29** es **9,2%**, con **$968.273.781,51** de saldo en mora sobre un saldo de capital total de **$10.479.492.064,94**. Como el resultado muestra **1 fila** para la última fecha disponible, este valor responde a la mora actual de la cartera."
    ],
    "sql": "SELECT `Fecha de corte`, MEASURE(`Mora`) AS `mora`, MEASURE(`Saldo en mora`) AS `saldo_en_mora`, MEASURE(`Saldo de capital`) AS `saldo`\nFROM `andes_credito_dev`.`gold`.`mv_cartera`\nWHERE `Fecha de corte` = (SELECT MAX(`Fecha de corte`) FROM `andes_credito_dev`.`gold`.`mv_cartera`)\nGROUP BY ALL",
    "columnas": [
@@ -28,15 +28,13 @@
   {
    "pregunta": "¿Por qué subió la mora en los últimos cuatro meses?",
    "texto": [
-    "Entiendo que quieres saber por qué subió la mora en los últimos cuatro meses, mostrando dos bloques de información: uno con la descomposición del aumento de la mora por dimensión y segmento, indicando el efecto mezcla y el efecto tasa; y otro con la evolución mensual de características de originación de los préstamos en ese período.",
-    "La suba de la mora se concentra, entre los mayores aportes visibles, en segmentos donde empeoró la tasa y en algunos casos también ganó peso la mezcla. Algunos de los principales aportes son:\n- **Política v2**: aporte total de **3,9 p.p.**, con la mora pasando de **1,9%** a **5,9%**.\n- **Canal APP**: aporte total de **2,5 p.p.**, con la mora subiendo de **5,9%** a **9,4%**.\n- **Antigüedad 7+ meses**: aporte total de **2,2 p.p.**, con la mora aumentando de **20,0%** a **28,2%**.\n- **Antigüedad 4-6 meses**: aporte total de **1,4 p.p.**, con la mora pasando de **8,2%** a **11,8%**.\n- **Score 540-599**: aporte total de **1,3 p.p.**, con la mora subiendo de **6,3%** a **11,9%**."
+    "Entiendo que quieres ver por qué subió la mora en los últimos cuatro meses. La consulta muestra dos bloques de información: primero, una descomposición que explica cuánto de la suba se debe a cambios en la mezcla de segmentos y cuánto a la tasa de mora dentro de cada segmento, desglosado por dimensión y segmento; segundo, datos de originación de los últimos cuatro meses con detalles como cantidad de préstamos, porcentaje de política nueva, score promedio, tasa promedio, entre otros. Esto permite comparar la evolución de la mora con cambios en la composición y características de los préstamos originados recientemente.",
+    "La suba de mora coincide principalmente con **política v2** y con aumentos dentro de segmentos específicos más que por cambios de mezcla. Algunos de los mayores aportes observados fueron:\n- **política · v2**: aporte total de **3,9 p.p.**, con la mora pasando de **1,9%** a **5,9%**\n- **canal_originacion · APP**: aporte total de **2,5 p.p.**, con la mora pasando de **5,9%** a **9,4%**\n- **antiguedad · 3. 7+ meses**: aporte total de **2,2 p.p.**, con la mora pasando de **20,0%** a **28,2%**\n- **antiguedad · 2. 4-6 meses**: aporte total de **1,4 p.p.**, con la mora pasando de **8,2%** a **11,8%**\n- **banda_score · 2. 540-599**: aporte total de **1,3 p.p.**, con la mora pasando de **6,3%** a **11,9%**"
    ],
-   "sql": "WITH ult AS (\n  SELECT MAX(`mes`) AS `mes_max`\n  FROM `andes_credito_dev`.`gold`.`caso_mora_vs_macro`\n  WHERE `mes` IS NOT NULL\n), periodo AS (\n  SELECT\n    `mes_max` AS `t1`,\n    add_months(`mes_max`, -4) AS `t0`\n  FROM ult\n), descomp AS (\n  SELECT\n    `dimension`,\n    `segmento`,\n    `participacion_t0`,\n    `participacion_t1`,\n    `mora_t0`,\n    `mora_t1`,\n    `efecto_mezcla`,\n    `efecto_tasa`,\n    `aporte_total`\n  FROM `andes_credito_dev`.`gold`.`caso_mora_descomposicion`\n  WHERE `dimension` IS NOT NULL\n    AND `segmento` IS NOT NULL\n), linea AS (\n  SELECT\n    `cosecha`,\n    `prestamos`,\n    `pct_politica_v2`,\n    `score_promedio`,\n    `tna_promedio`,\n    `pct_18_meses`,\n    `pct_partner`,\n    `monto_promedio`,\n    `no_pago_primera_partner`,\n    `no_pago_primera_resto`\n  FROM `andes_credito_dev`.`gold`.`caso_linea_tiempo_originacion`\n  CROSS JOIN periodo\n  WHERE `cosecha` IS NOT NULL\n    AND `cosecha` >= `t0`\n    AND `cosecha` <= `t1`\n)\nSELECT\n  'descomposicion' AS `bloque`,\n  CAST(NULL AS DATE) AS `mes`,\n  `dimension`,\n  `segmento`,\n  CAST(NULL AS BIGINT) AS `prestamos`,\n  CAST(NULL AS DECIMAL(15,5)) AS `pct_politica_v2`,\n  CAST(NULL AS DOUBLE) AS `score_promedio`,\n  CAST(NULL AS DECIMAL(11,8)) AS `tna_promedio`,\n  CAST(NULL AS DECIMAL(15,5)) AS `pct_18_meses`,\n  CAST(NULL AS DECIMAL(15,5)) AS `pct_partner`,\n  CAST(NULL AS DECIMAL(22,6)) AS `monto_promedio`,\n  CAST(NULL AS DOUBLE) AS `no_pago_primera_partner`,\n  CAST(NULL AS DOUBLE) AS `no_pago_primera_resto`,\n  `participacion_t0`,\n  `participacion_t1`,\n  `mora_t0`,\n  `mora_t1`,\n  `efecto_mezcla`,\n  `efecto_tasa`,\n  `aporte_total`\nFROM descomp\nUNION ALL\nSELECT\n  'linea_tiempo_originacion' AS `bloque`,\n  `cosecha` AS `mes`,\n  CAST(NULL AS STRING) AS `dimension`,\n  CAST(NULL AS STRING) AS `segmento`,\n  `prestamos`,\n  `pct_politica_v2`,\n  `score_promedio`,\n  `tna_promedio`,\n  `pct_18_meses`,\n  `pct_partner`,\n  `monto_promedio`,\n  `no_pago_primera_partner`,\n  `no_pago_primera_resto`,\n  CAST(NULL AS DECIMAL(38,10)) AS `participacion_t0`,\n  CAST(NULL AS DECIMAL(38,10)) AS `participacion_t1`,\n  CAST(NULL AS DECIMAL(38,10)) AS `mora_t0`,\n  CAST(NULL AS DECIMAL(38,10)) AS `mora_t1`,\n  CAST(NULL AS DECIMAL(38,6)) AS `efecto_mezcla`,\n  CAST(NULL AS DECIMAL(38,6)) AS `efecto_tasa`,\n  CAST(NULL AS DECIMAL(38,6)) AS `aporte_total`\nFROM linea\nORDER BY `bloque`, `aporte_total` DESC, `mes` ASC",
+   "sql": "WITH `ult_4m_originacion` AS (\n  SELECT\n    `cosecha`,\n    `prestamos`,\n    `pct_politica_v2`,\n    `score_promedio`,\n    `tna_promedio`,\n    `pct_18_meses`,\n    `pct_partner`,\n    `monto_promedio`,\n    `no_pago_primera_partner`,\n    `no_pago_primera_resto`\n  FROM `andes_credito_dev`.`gold`.`caso_linea_tiempo_originacion`\n  WHERE `cosecha` IS NOT NULL\n    AND `cosecha` >= add_months((SELECT max(`cosecha`) FROM `andes_credito_dev`.`gold`.`caso_linea_tiempo_originacion` WHERE `cosecha` IS NOT NULL), -3)\n    AND `cosecha` <= (SELECT max(`cosecha`) FROM `andes_credito_dev`.`gold`.`caso_linea_tiempo_originacion` WHERE `cosecha` IS NOT NULL)\n), `descomposicion` AS (\n  SELECT\n    `dimension`,\n    `segmento`,\n    `participacion_t0`,\n    `participacion_t1`,\n    `mora_t0`,\n    `mora_t1`,\n    `efecto_mezcla`,\n    `efecto_tasa`,\n    `aporte_total`\n  FROM `andes_credito_dev`.`gold`.`caso_mora_descomposicion`\n  WHERE `dimension` IS NOT NULL\n    AND `segmento` IS NOT NULL\n)\nSELECT\n  'descomposicion' AS `bloque`,\n  CAST(NULL AS DATE) AS `cosecha`,\n  CAST(NULL AS BIGINT) AS `prestamos`,\n  CAST(NULL AS DECIMAL(15,5)) AS `pct_politica_v2`,\n  CAST(NULL AS DOUBLE) AS `score_promedio`,\n  CAST(NULL AS DECIMAL(11,8)) AS `tna_promedio`,\n  CAST(NULL AS DECIMAL(15,5)) AS `pct_18_meses`,\n  CAST(NULL AS DECIMAL(15,5)) AS `pct_partner`,\n  CAST(NULL AS DECIMAL(22,6)) AS `monto_promedio`,\n  CAST(NULL AS DOUBLE) AS `no_pago_primera_partner`,\n  CAST(NULL AS DOUBLE) AS `no_pago_primera_resto`,\n  `dimension`,\n  `segmento`,\n  `participacion_t0`,\n  `participacion_t1`,\n  `mora_t0`,\n  `mora_t1`,\n  `efecto_mezcla`,\n  `efecto_tasa`,\n  `aporte_total`\nFROM `descomposicion`\nUNION ALL\nSELECT\n  'originacion_ult_4m' AS `bloque`,\n  `cosecha`,\n  `prestamos`,\n  `pct_politica_v2`,\n  `score_promedio`,\n  `tna_promedio`,\n  `pct_18_meses`,\n  `pct_partner`,\n  `monto_promedio`,\n  `no_pago_primera_partner`,\n  `no_pago_primera_resto`,\n  CAST(NULL AS STRING) AS `dimension`,\n  CAST(NULL AS STRING) AS `segmento`,\n  CAST(NULL AS DECIMAL(38,10)) AS `participacion_t0`,\n  CAST(NULL AS DECIMAL(38,10)) AS `participacion_t1`,\n  CAST(NULL AS DECIMAL(38,10)) AS `mora_t0`,\n  CAST(NULL AS DECIMAL(38,10)) AS `mora_t1`,\n  CAST(NULL AS DECIMAL(38,6)) AS `efecto_mezcla`,\n  CAST(NULL AS DECIMAL(38,6)) AS `efecto_tasa`,\n  CAST(NULL AS DECIMAL(38,6)) AS `aporte_total`\nFROM `ult_4m_originacion`\nORDER BY `bloque`, `aporte_total` DESC NULLS LAST, `cosecha` ASC",
    "columnas": [
     "bloque",
-    "mes",
-    "dimension",
-    "segmento",
+    "cosecha",
     "prestamos",
     "pct_politica_v2",
     "score_promedio",
@@ -46,6 +44,8 @@
     "monto_promedio",
     "no_pago_primera_partner",
     "no_pago_primera_resto",
+    "dimension",
+    "segmento",
     "participacion_t0",
     "participacion_t1",
     "mora_t0",
@@ -58,17 +58,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "politica",
      "v2",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.6578487410",
      "0.8704156402",
      "0.0187198948",
@@ -80,17 +80,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "canal_originacion",
      "APP",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.7017394234",
      "0.7035707294",
      "0.0589458597",
@@ -102,17 +102,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "antiguedad",
      "3. 7+ meses",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.1492141668",
      "0.1849696815",
      "0.1997534839",
@@ -124,17 +124,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "antiguedad",
      "2. 4-6 meses",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.1898394358",
      "0.2529701251",
      "0.0821664824",
@@ -146,17 +146,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "banda_score",
      "2. 540-599",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.1648723897",
      "0.1961161556",
      "0.0634814838",
@@ -168,17 +168,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "plazo",
      "12 meses",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.3793747313",
      "0.3772123962",
      "0.0577849101",
@@ -190,17 +190,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "plazo",
      "18 meses",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.2645054717",
      "0.2815202574",
      "0.0529136351",
@@ -212,17 +212,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "actividad",
      "COMERCIO",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.2979291355",
      "0.2964422037",
      "0.0598529433",
@@ -234,17 +234,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "banda_score",
      "3. 600-659",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.2945038058",
      "0.2827849847",
      "0.0788315425",
@@ -256,17 +256,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "actividad",
      "SERVICIOS",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.2154523349",
      "0.2190724078",
      "0.0559425272",
@@ -278,17 +278,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "actividad",
      "OFICIOS",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.1437350368",
      "0.1433161514",
      "0.0542611446",
@@ -300,17 +300,17 @@
     [
      "descomposicion",
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      "banda_score",
      "1. <540",
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      "0.0409247998",
      "0.0534599150",
      "0.0479011911",
@@ -325,10 +325,10 @@
   {
    "pregunta": "¿Subieron las tasas de los préstamos nuevos?",
    "texto": [
-    "Estás consultando la evolución mensual de la tasa nominal anual promedio (TNA) para préstamos nuevos, desglosada por banda de score, ordenada desde la cosecha más antigua a la más reciente.",
-    "No se ve una suba general de tasas en los préstamos nuevos: al comparar por banda de score, la TNA promedio se mantiene **bastante estable** a lo largo de las cosechas, con movimientos chicos dentro de cada segmento. Como insight, desde **abril de 2026** aparece la banda **<540** con TNA cercana a **96,6%-96,9%**, mientras que las demás bandas siguen en rangos muy parecidos (por ejemplo, **600-659** alrededor de **86,6%-86,8%** y **720+** alrededor de **73,7%-74,3%**), lo que sugiere más un cambio de mezcla que una suba de precio dentro de banda."
+    "Estás consultando la evolución de la tasa nominal anual promedio (TNA) de los préstamos nuevos, desglosada por mes de originación y banda de score.",
+    "No se ve una suba general de tasas para préstamos nuevos: **dentro de cada banda de score**, la TNA promedio se mantiene bastante estable entre las cosechas observadas. Como referencia, en **600-659** se mueve entre **86,2% y 86,8%**, en **660-719** entre **80,9% y 81,6%** y en **720+** entre **73,7% y 74,3%**; el cambio más visible está en **540-599**, que pasa de alrededor de **90,3%-90,5%** en 2025/inicios de 2026 a **91,9%-92,2%** desde abril de 2026. En las **77 filas** no aparece una suba transversal por banda, así que si el promedio total de tasa hubiera subido, eso sería más consistente con un **efecto mezcla** que con un aumento general de precio."
    ],
-   "sql": "SELECT\n  `cosecha`,\n  `score_band`,\n  `prestamos`,\n  `tna_promedio`\nFROM `andes_credito_dev`.`gold`.`caso_tna_por_banda`\nWHERE `cosecha` IS NOT NULL\n  AND `score_band` IS NOT NULL\nORDER BY `cosecha` ASC, `score_band` ASC",
+   "sql": "SELECT\n  `cosecha`,\n  `score_band`,\n  `prestamos`,\n  `tna_promedio`\nFROM `andes_credito_dev`.`gold`.`caso_tna_por_banda`\nWHERE `cosecha` IS NOT NULL\n  AND `score_band` IS NOT NULL\n  AND `tna_promedio` IS NOT NULL\nORDER BY `cosecha` ASC, `score_band` ASC",
    "columnas": [
     "cosecha",
     "score_band",
@@ -414,7 +414,7 @@
   {
    "pregunta": "¿Los clientes nuevos son peores?",
    "texto": [
-    "¿Te referís a “nuevos” como préstamos de la política v2 versus v1, o como cosechas más recientes / menor antigüedad?"
+    "¿Te referís a “nuevos” como préstamos de la política v2 versus v1, o como préstamos con poca antigüedad/MOB?"
    ],
    "sql": null,
    "columnas": [],
@@ -424,10 +424,10 @@
   {
    "pregunta": "¿Nos conviene aprobar clientes con score bajo?",
    "texto": [
-    "Quieres ver si conviene aprobar clientes con score bajo mostrando el margen esperado después de pérdidas y costo de fondeo, desglosado por bandas de score.",
-    "Sí, **en general conviene** aprobar score bajo desde **540 puntos**, porque el margen esperado es **positivo** en 4 de las 5 bandas; la única banda que no conviene es **<540**, con margen esperado de **-1,0%**.\n\nAl mirar las 5 bandas completas, el margen mejora fuerte al subir el score y alcanza sus mejores niveles en **660-719 (17,6%)** y **720+ (17,5%)**, mientras que **540-599** todavía deja un margen positivo de **10,3%**."
+    "Quieres ver el margen esperado para diferentes bandas de score, incluyendo detalles como la tasa promedio, la probabilidad de incumplimiento temprano, la pérdida esperada, el costo de fondeo y el margen neto esperado. Esto te ayuda a evaluar si conviene aprobar clientes con score bajo.",
+    "Sí, **no conviene** aprobar el tramo de score más bajo: la banda **1. <540** es la única con **margen esperado negativo (-1,0%)** en los 5 segmentos observados. En cambio, desde **540-599** en adelante el margen esperado es **positivo**, y mejora hasta un máximo de **17,6%** en **660-719**; además, a menor score se observa mayor riesgo, con **PD de vida estimada de 26,7%** en **<540** versus **5,3%** en **720+**.\n\nEjemplos incluyen:\n- **1. <540**: margen esperado **-1,0%**, **803** préstamos observados\n- **2. 540-599**: margen esperado **10,3%**, **4.044** préstamos observados\n- **3. 600-659**: margen esperado **15,6%**, **9.182** préstamos observados\n- **4. 660-719**: margen esperado **17,6%**, **8.719** préstamos observados\n- **5. 720+**: margen esperado **17,5%**, **7.852** préstamos observados"
    ],
-   "sql": "SELECT\n  `score_band`,\n  `prestamos_observados`,\n  `tna_promedio`,\n  `default_temprano`,\n  `pd_vida_estimada`,\n  `ingreso_interes_pct`,\n  `perdida_esperada_pct`,\n  `costo_fondeo_pct`,\n  `badlar_real`,\n  `margen_esperado_pct`\nFROM `andes_credito_dev`.`gold`.`caso_margen_por_score`\nWHERE `score_band` IS NOT NULL\n  AND `margen_esperado_pct` IS NOT NULL\nORDER BY CAST(regexp_extract(`score_band`, '^[0-9]+', 0) AS INT) ASC",
+   "sql": "SELECT\n  `score_band`,\n  `prestamos_observados`,\n  `tna_promedio`,\n  `default_temprano`,\n  `pd_vida_estimada`,\n  `ingreso_interes_pct`,\n  `perdida_esperada_pct`,\n  `costo_fondeo_pct`,\n  `badlar_real`,\n  `margen_esperado_pct`\nFROM `andes_credito_dev`.`gold`.`caso_margen_por_score`\nWHERE `score_band` IS NOT NULL\n  AND `margen_esperado_pct` IS NOT NULL\nORDER BY `margen_esperado_pct` ASC, `score_band` ASC",
    "columnas": [
     "score_band",
     "prestamos_observados",
@@ -478,18 +478,6 @@
      "0.15557765916395003"
     ],
     [
-     "4. 660-719",
-     "8719",
-     "0.81455173",
-     "0.049202890239706386",
-     "0.07872462438353023",
-     "0.376407",
-     "0.06691593072600069",
-     "0.10361885574016927",
-     "0.22420833333333334",
-     "0.17623932408904341"
-    ],
-    [
      "5. 720+",
      "7852",
      "0.74033994",
@@ -500,6 +488,18 @@
      "0.10350004676936984",
      "0.22420833333333334",
      "0.17541859466388332"
+    ],
+    [
+     "4. 660-719",
+     "8719",
+     "0.81455173",
+     "0.049202890239706386",
+     "0.07872462438353023",
+     "0.376407",
+     "0.06691593072600069",
+     "0.10361885574016927",
+     "0.22420833333333334",
+     "0.17623932408904341"
     ]
    ],
    "estado": "MessageStatus.COMPLETED"
@@ -507,20 +507,27 @@
   {
    "pregunta": "¿Cuánto vamos a perder?",
    "texto": [
-    "Entiendo que quieres saber cuánto se espera perder en los próximos 6 meses sobre la cartera actual de préstamos.",
-    "**Supuesto:** la proyección es a **6 meses** sobre la cartera actual. La pérdida esperada estimada es de **$95.170.281,9**, equivalente a **0,9%** del saldo de capital actual."
+    "Quieres saber cuánto saldo de capital se espera perder en un horizonte de 6 meses, usando la matriz de transición de buckets de mora para estimar la probabilidad de que los saldos terminen en diferentes estados, incluyendo cancelado y mora severa.",
+    "Supuesto: el horizonte es de **6 meses** sobre la cartera actual. Al **2026-11-29**, sobre un saldo actual total de **$59.688.029.884,24**, el saldo esperado en **mora severa** a 6 meses es de **$1.701.712.447,11**. Como referencia del mismo escenario, el saldo esperado **cancelado** a 6 meses es de **$95.170.281,93** y el saldo esperado **no cancelado** a 6 meses es de **$9.858.631.418,70**.",
+    "¿Preferirías ver la estimación de pérdida para otro horizonte temporal, como 3 o 12 meses, en lugar de 6 meses?"
    ],
-   "sql": "WITH `ultima_fecha` AS ( SELECT `Fecha de corte` AS `fecha_corte` FROM `andes_credito_dev`.`gold`.`mv_cartera` GROUP BY ALL ORDER BY `fecha_corte` DESC LIMIT 1 ), `cartera_actual` AS ( SELECT `Bucket de mora` AS `bucket`, MEASURE(`Saldo de capital`) AS `saldo_actual` FROM `andes_credito_dev`.`gold`.`mv_cartera` WHERE `Fecha de corte` = (SELECT `fecha_corte` FROM `ultima_fecha`) AND `Bucket de mora` IS NOT NULL GROUP BY ALL ), `transicion_6m` AS ( SELECT t1.`bucket_desde` AS `bucket_desde`, t6.`bucket_hasta` AS `bucket_hasta`, CAST(SUM(CAST(t1.`prob_saldo` AS DOUBLE) * CAST(t2.`prob_saldo` AS DOUBLE) * CAST(t3.`prob_saldo` AS DOUBLE) * CAST(t4.`prob_saldo` AS DOUBLE) * CAST(t5.`prob_saldo` AS DOUBLE) * CAST(t6.`prob_saldo` AS DOUBLE)) AS DOUBLE) AS `prob_6m` FROM `andes_credito_dev`.`gold`.`caso_matriz_transicion` t1 INNER JOIN `andes_credito_dev`.`gold`.`caso_matriz_transicion` t2 ON t1.`bucket_hasta` = t2.`bucket_desde` INNER JOIN `andes_credito_dev`.`gold`.`caso_matriz_transicion` t3 ON t2.`bucket_hasta` = t3.`bucket_desde` INNER JOIN `andes_credito_dev`.`gold`.`caso_matriz_transicion` t4 ON t3.`bucket_hasta` = t4.`bucket_desde` INNER JOIN `andes_credito_dev`.`gold`.`caso_matriz_transicion` t5 ON t4.`bucket_hasta` = t5.`bucket_desde` INNER JOIN `andes_credito_dev`.`gold`.`caso_matriz_transicion` t6 ON t5.`bucket_hasta` = t6.`bucket_desde` GROUP BY ALL ), `perdida_esperada_6m` AS ( SELECT SUM(CAST(c.`saldo_actual` AS DOUBLE) * t.`prob_6m`) AS `monto_perdido_esperado_6m` FROM `cartera_actual` c INNER JOIN `transicion_6m` t ON c.`bucket` = t.`bucket_desde` WHERE t.`bucket_hasta` = 'CANCELADO' ), `saldo_total_actual` AS ( SELECT SUM(CAST(`saldo_actual` AS DOUBLE)) AS `saldo_total_actual` FROM `cartera_actual` ) SELECT 'Supuesto: proyección a 6 meses sobre la cartera actual; pérdida aproximada = saldo esperado que transiciona a CANCELADO' AS `supuesto`, p.`monto_perdido_esperado_6m`, try_divide(p.`monto_perdido_esperado_6m`,s.`saldo_total_actual`) AS `pct_sobre_saldo_actual` FROM `perdida_esperada_6m` p CROSS JOIN `saldo_total_actual` s",
+   "sql": "WITH `fecha_actual` AS (\n  SELECT MAX(`Fecha de corte`) AS `fecha_corte`\n  FROM `andes_credito_dev`.`gold`.`mv_cartera`\n  GROUP BY ALL\n), `cartera_actual` AS (\n  SELECT\n    `Bucket de mora` AS `bucket_desde`,\n    MEASURE(`Saldo de capital`) AS `saldo_actual`\n  FROM `andes_credito_dev`.`gold`.`mv_cartera`\n  WHERE `Fecha de corte` = (SELECT `fecha_corte` FROM `fecha_actual`)\n    AND `Bucket de mora` IS NOT NULL\n  GROUP BY ALL\n), `transiciones` AS (\n  SELECT\n    `caso_matriz_transicion`.`bucket_desde`,\n    `caso_matriz_transicion`.`bucket_hasta`,\n    CAST(`caso_matriz_transicion`.`prob_saldo` AS DOUBLE) AS `prob`\n  FROM `andes_credito_dev`.`gold`.`caso_matriz_transicion`\n  WHERE `caso_matriz_transicion`.`bucket_desde` IS NOT NULL\n    AND `caso_matriz_transicion`.`bucket_hasta` IS NOT NULL\n), `paso_1` AS (\n  SELECT\n    `transiciones`.`bucket_desde`,\n    `transiciones`.`bucket_hasta`,\n    `transiciones`.`prob`\n  FROM `transiciones`\n), `paso_2` AS (\n  SELECT\n    `paso_1`.`bucket_desde`,\n    `transiciones`.`bucket_hasta`,\n    SUM(`paso_1`.`prob` * `transiciones`.`prob`) AS `prob`\n  FROM `paso_1`\n  INNER JOIN `transiciones`\n    ON `paso_1`.`bucket_hasta` = `transiciones`.`bucket_desde`\n  GROUP BY `paso_1`.`bucket_desde`, `transiciones`.`bucket_hasta`\n), `paso_3` AS (\n  SELECT\n    `paso_2`.`bucket_desde`,\n    `transiciones`.`bucket_hasta`,\n    SUM(`paso_2`.`prob` * `transiciones`.`prob`) AS `prob`\n  FROM `paso_2`\n  INNER JOIN `transiciones`\n    ON `paso_2`.`bucket_hasta` = `transiciones`.`bucket_desde`\n  GROUP BY `paso_2`.`bucket_desde`, `transiciones`.`bucket_hasta`\n), `paso_4` AS (\n  SELECT\n    `paso_3`.`bucket_desde`,\n    `transiciones`.`bucket_hasta`,\n    SUM(`paso_3`.`prob` * `transiciones`.`prob`) AS `prob`\n  FROM `paso_3`\n  INNER JOIN `transiciones`\n    ON `paso_3`.`bucket_hasta` = `transiciones`.`bucket_desde`\n  GROUP BY `paso_3`.`bucket_desde`, `transiciones`.`bucket_hasta`\n), `paso_5` AS (\n  SELECT\n    `paso_4`.`bucket_desde`,\n    `transiciones`.`bucket_hasta`,\n    SUM(`paso_4`.`prob` * `transiciones`.`prob`) AS `prob`\n  FROM `paso_4`\n  INNER JOIN `transiciones`\n    ON `paso_4`.`bucket_hasta` = `transiciones`.`bucket_desde`\n  GROUP BY `paso_4`.`bucket_desde`, `transiciones`.`bucket_hasta`\n), `paso_6` AS (\n  SELECT\n    `paso_5`.`bucket_desde`,\n    `transiciones`.`bucket_hasta`,\n    SUM(`paso_5`.`prob` * `transiciones`.`prob`) AS `prob`\n  FROM `paso_5`\n  INNER JOIN `transiciones`\n    ON `paso_5`.`bucket_hasta` = `transiciones`.`bucket_desde`\n  GROUP BY `paso_5`.`bucket_desde`, `transiciones`.`bucket_hasta`\n)\nSELECT\n  (SELECT `fecha_corte` FROM `fecha_actual`) AS `fecha_corte`,\n  6 AS `horizonte_meses`,\n  SUM(`cartera_actual`.`saldo_actual`) AS `saldo_actual_total`,\n  SUM(`cartera_actual`.`saldo_actual` * CASE WHEN `paso_6`.`bucket_hasta` = 'CANCELADO' THEN `paso_6`.`prob` ELSE 0 END) AS `saldo_esperado_cancelado_6m`,\n  SUM(`cartera_actual`.`saldo_actual` * CASE WHEN `paso_6`.`bucket_hasta` IN ('30-60', '60-90', '90+') THEN `paso_6`.`prob` ELSE 0 END) AS `saldo_esperado_mora_severa_6m`,\n  SUM(`cartera_actual`.`saldo_actual` * CASE WHEN `paso_6`.`bucket_hasta` <> 'CANCELADO' THEN `paso_6`.`prob` ELSE 0 END) AS `saldo_esperado_no_cancelado_6m`\nFROM `cartera_actual`\nINNER JOIN `paso_6`\n  ON `cartera_actual`.`bucket_desde` = `paso_6`.`bucket_desde`",
    "columnas": [
-    "supuesto",
-    "monto_perdido_esperado_6m",
-    "pct_sobre_saldo_actual"
+    "fecha_corte",
+    "horizonte_meses",
+    "saldo_actual_total",
+    "saldo_esperado_cancelado_6m",
+    "saldo_esperado_mora_severa_6m",
+    "saldo_esperado_no_cancelado_6m"
    ],
    "filas": [
     [
-     "Supuesto: proyección a 6 meses sobre la cartera actual; pérdida aproximada = saldo esperado que transiciona a CANCELADO",
-     "9.517028193206704E7",
-     "0.009081573929567351"
+     "2026-11-29",
+     "6",
+     "59688029884.24",
+     "9.517028193206713E7",
+     "1.701712447111536E9",
+     "9.858631418704214E9"
     ]
    ],
    "estado": "MessageStatus.COMPLETED"
@@ -528,45 +535,52 @@
   {
    "pregunta": "¿La mora sube por la inflación?",
    "texto": [
-    "Estás buscando entender si la mora ha aumentado debido a la inflación, comparando el cambio en la mora en los últimos 4 meses para cada rubro con la actividad económica promedio del rubro en los últimos 6 meses.",
-    "No se puede sostener con estos datos que la mora suba **por la inflación**: la consulta compara el cambio de mora de los últimos 4 meses contra la **actividad real por rubro**, y los rubros empeoran tanto con actividad positiva como negativa. Ejemplos incluyen:\n- **Transporte**: mora **+3,5 p.p.** con actividad real promedio **+0,8%**\n- **Comercio**: mora **+2,8 p.p.** con actividad real promedio **-0,6%**\n- **Oficios**: mora **+2,7 p.p.** con actividad real promedio **+0,6%**\n- **Servicios**: mora **+2,1 p.p.** con actividad real promedio **+1,1%**\n- **Textil**: mora **+1,9 p.p.** con actividad real promedio **-1,5%**\nEn los **6 rubros** mostrados no aparece un patrón claro entre peor actividad y mayor suba de mora, así que la evidencia visible no alcanza para atribuir esa suba a la economía o la inflación."
+    "Entiendo que quieres ver cómo ha cambiado la mora en los últimos 4 meses para cada rubro, comparando ese cambio con la actividad real promedio y la inflación interanual promedio en los últimos 6 meses.",
+    "No se ve que la inflación explique por sí sola la suba de la mora: en los **6 rubros** la inflación promedio es la misma (**33,4%** interanual), pero el aumento de mora en 4 meses va de **2,4 p.p.** a **4,4 p.p.**. Esto muestra que, en este corte, las diferencias de mora entre rubros coinciden más con comportamientos propios de cada actividad que con la inflación general; por ejemplo, **Gastronomía** sube **3,2 p.p.** con actividad real promedio **+2,4%**, mientras **Textil** sube **2,4 p.p.** con actividad **-2,9%**."
    ],
-   "sql": "WITH `x` AS (\n  SELECT `rubro`, `mes`, `mora`, `actividad_rubro_yoy`\n  FROM `andes_credito_dev`.`gold`.`caso_mora_vs_macro`\n  WHERE `rubro` IS NOT NULL AND `mes` IS NOT NULL AND `mora` IS NOT NULL AND `actividad_rubro_yoy` IS NOT NULL\n), `ult` AS (\n  SELECT MAX(`mes`) AS `m`\n  FROM `x`\n)\nSELECT\n  `rubro`,\n  MAX(CASE WHEN `mes` = (SELECT `m` FROM `ult`) THEN `mora` END)\n    - MAX(CASE WHEN `mes` = add_months((SELECT `m` FROM `ult`), -4) THEN `mora` END) AS `cambio_mora_4m`,\n  AVG(CASE WHEN `mes` > add_months((SELECT `m` FROM `ult`), -6) THEN `actividad_rubro_yoy` END) AS `actividad_real_promedio`\nFROM `x`\nGROUP BY `rubro`\nORDER BY `cambio_mora_4m` DESC",
+   "sql": "WITH `x` AS (\n  SELECT `rubro`, `mes`, `mora`, `actividad_rubro_yoy`, `inflacion_interanual`\n  FROM `andes_credito_dev`.`gold`.`caso_mora_vs_macro`\n  WHERE `rubro` IS NOT NULL AND `mes` IS NOT NULL AND `mora` IS NOT NULL\n), `ult` AS (\n  SELECT MAX(`mes`) AS `m`\n  FROM `x`\n)\nSELECT\n  `rubro`,\n  MAX(CASE WHEN `mes` = (SELECT `m` FROM `ult`) THEN `mora` END)\n    - MAX(CASE WHEN `mes` = ADD_MONTHS((SELECT `m` FROM `ult`), -4) THEN `mora` END) AS `cambio_mora_4m`,\n  AVG(`actividad_rubro_yoy`) FILTER (WHERE `mes` > ADD_MONTHS((SELECT `m` FROM `ult`), -6)) AS `actividad_real_promedio`,\n  AVG(`inflacion_interanual`) FILTER (WHERE `mes` > ADD_MONTHS((SELECT `m` FROM `ult`), -6)) AS `inflacion_interanual_promedio`\nFROM `x`\nGROUP BY ALL\nORDER BY `cambio_mora_4m` DESC",
    "columnas": [
     "rubro",
     "cambio_mora_4m",
-    "actividad_real_promedio"
+    "actividad_real_promedio",
+    "inflacion_interanual_promedio"
    ],
    "filas": [
     [
      "TRANSPORTE",
-     "0.034984579",
-     "0.00800556220792655"
-    ],
-    [
-     "COMERCIO",
-     "0.028033100",
-     "-0.006347422538411788"
+     "0.043717607",
+     "-0.006326572008838738",
+     "0.33433214052758914"
     ],
     [
      "OFICIOS",
-     "0.027330967",
-     "0.006068153041412339"
+     "0.042981466",
+     "-0.005450800068290296",
+     "0.33433214052758914"
     ],
     [
      "SERVICIOS",
-     "0.021293545",
-     "0.010524500297862208"
+     "0.035714996",
+     "-6.31982311843915E-7",
+     "0.33433214052758914"
     ],
     [
-     "TEXTIL",
-     "0.019480042",
-     "-0.014825476951374187"
+     "COMERCIO",
+     "0.034533388",
+     "-0.01828632329647492",
+     "0.33433214052758914"
     ],
     [
      "GASTRONOMIA",
-     "0.016097435",
-     "0.024130747717227157"
+     "0.031636735",
+     "0.024258357297765987",
+     "0.33433214052758914"
+    ],
+    [
+     "TEXTIL",
+     "0.023635711",
+     "-0.028813582525833714",
+     "0.33433214052758914"
     ]
    ],
    "estado": "MessageStatus.COMPLETED"
@@ -574,8 +588,9 @@
   {
    "pregunta": "¿Cuál es la mora de cobranzas?",
    "texto": [
-    "Entiendo que quieres conocer la mora de cobranzas más reciente, junto con la mora oficial y otros saldos relacionados.",
-    "La **mora de Cobranzas** en la fecha de corte **2026-11-29** es **13,1%** (`mora_cobranzas_1_dia = 0.1311146812`). En la misma fecha, la mora oficial de Riesgo es **9,2%** (`oficial_saldo_30 = 0.0923970146`), por lo que la medición de Cobranzas es más alta en este corte."
+    "Entiendo que quieres ver la mora de cobranzas más reciente, junto con la mora oficial y otros saldos relacionados.",
+    "Al **2026-11-29**, la **mora de Cobranzas** es **13,1%** (`mora_cobranzas_1_dia = 0.1311146812`). En la misma fecha, la **mora oficial de Riesgo** es **9,2%** (`oficial_saldo_30 = 0.0923970146`), por lo que la medición de Cobranzas resulta **3,9 puntos porcentuales** más alta.",
+    "¿Quieres que te muestre también la evolución histórica de la mora de cobranzas y la mora oficial para comparar?"
    ],
    "sql": "SELECT `snapshot_date`, `oficial_saldo_30`, `saldo_1_dia` AS `mora_cobranzas_1_dia`, `cantidad_30`, `saldo_90`\nFROM `andes_credito_dev`.`gold`.`caso_definiciones_mora`\nORDER BY `snapshot_date` DESC\nLIMIT 1",
    "columnas": [

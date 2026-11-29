@@ -1,15 +1,16 @@
 {
  "agente": "AndesCrédito · Cobranzas",
- "fecha": "2026-11-29T23:05:06.631020+00:00",
+ "fecha": "2026-11-29T23:22:00.186825+00:00",
  "respuestas": [
   {
    "pregunta": "¿El banco nos está fallando con los débitos?",
    "texto": [
-    "Estás consultando las tasas de rechazo de débitos automáticos por banco para el mes más reciente disponible, diferenciando entre rechazos por error del banco y por fondos insuficientes del cliente, además del porcentaje recuperado en los 30 días siguientes para cada tipo de rechazo.",
-    "No se ve una falla del banco en estos datos: en los **5 bancos** del último mes, la **tasa de error del banco es 0%** en todos los casos. Lo que sí aparece son rechazos por **falta de fondos** de entre **6,77%** y **7,31%**, con el valor más alto en **Banco Cuyo (7,31%)** y el más bajo en **Banco Austral (6,77%)**; además, el recupero a 30 días tras falta de fondos es bajo en todos, entre **0,62%** y **2,05%**."
+    "Estás consultando las tasas de fallas en los débitos automáticos por banco para el mes más reciente disponible. La consulta muestra la tasa de errores atribuibles al banco, la tasa de rechazos por fondos insuficientes y el monto recuperado en los 30 días siguientes para cada banco.",
+    "No se ve una falla del banco en los débitos en el último mes disponible (**2026-11-01**): la **tasa de error del banco es 0,0% en las 5 entidades** mostradas, mientras que los rechazos por **falta de fondos** están entre **6,77% y 7,31%**.\n\nEjemplos incluyen:\n- **Banco Cuyo**: error banco **0,0%**; sin fondos **7,31%**\n- **Banco del Plata**: error banco **0,0%**; sin fondos **7,19%**\n- **Banco Pampa**: error banco **0,0%**; sin fondos **7,00%**\n- **Billetera Ñandú**: error banco **0,0%**; sin fondos **6,85%**\n- **Banco Austral**: error banco **0,0%**; sin fondos **6,77%**\n\nEn esta muestra, los rechazos se explican por fondos insuficientes y no por problemas del banco."
    ],
-   "sql": "SELECT\n  `bank`,\n  `tasa_error_banco`,\n  `tasa_sin_fondos`,\n  `recupero_30d_error_banco`,\n  `recupero_30d_sin_fondos`\nFROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco`\nWHERE `bank` IS NOT NULL\n  AND `mes` IS NOT NULL\n  AND `mes` = (\n    SELECT MAX(`mes`)\n    FROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco`\n    WHERE `mes` IS NOT NULL\n  )\nORDER BY `tasa_error_banco` DESC, `bank` ASC",
+   "sql": "SELECT\n  `mes`,\n  `bank`,\n  `tasa_error_banco`,\n  `tasa_sin_fondos`,\n  `recupero_30d_error_banco`,\n  `recupero_30d_sin_fondos`\nFROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco`\nWHERE `bank` IS NOT NULL\n  AND `mes` = (\n    SELECT MAX(`mes`)\n    FROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco`\n  )\nORDER BY `tasa_error_banco` DESC, `bank` ASC",
    "columnas": [
+    "mes",
     "bank",
     "tasa_error_banco",
     "tasa_sin_fondos",
@@ -18,6 +19,7 @@
    ],
    "filas": [
     [
+     "2026-11-01",
      "Banco Austral",
      "0.0",
      "0.0677361853832442",
@@ -25,6 +27,7 @@
      "0.007894736842105263"
     ],
     [
+     "2026-11-01",
      "Banco Cuyo",
      "0.0",
      "0.07306107156238291",
@@ -32,6 +35,7 @@
      "0.020512820512820513"
     ],
     [
+     "2026-11-01",
      "Banco Pampa",
      "0.0",
      "0.07001924927815206",
@@ -39,6 +43,7 @@
      "0.006872852233676976"
     ],
     [
+     "2026-11-01",
      "Banco del Plata",
      "0.0",
      "0.0719360568383659",
@@ -46,6 +51,7 @@
      "0.006172839506172839"
     ],
     [
+     "2026-11-01",
      "Billetera Ñandú",
      "0.0",
      "0.06847882906429692",
@@ -58,10 +64,11 @@
   {
    "pregunta": "¿Las promesas de pago hacen que los clientes paguen?",
    "texto": [
-    "Estás consultando cuántas gestiones se realizaron y cuál fue el promedio de pagos realizados en los 15 días siguientes, desglosado por el tramo de días de atraso y el resultado de la gestión (promesa, no contesta o rechaza).",
-    "No se puede afirmar que las promesas **hagan** que paguen; con estos datos solo se ve una **correlación** al comparar clientes con el mismo atraso. En **01-15 días** pagó en 15 días el **72.4%** con **PROMESA** versus ~**38.1%–38.2%** en **NO_CONTESTA/RECHAZA**; en **16-30** fue **59.0%** versus ~**45.8%**; en **31-60** **34.6%** versus ~**18.6%–18.9%**; y en **61+** casi no hubo diferencia (**10.2%** con **PROMESA** versus ~**10.0%** en los otros resultados). Como insight, la asociación positiva de la promesa se achica fuerte a medida que aumenta el atraso y prácticamente desaparece en **61+**, lo que sugiere que las promesas sirven más en mora temprana que en mora avanzada."
+    "Estás consultando cómo varía el porcentaje de pagos realizados en los 15 días siguientes según el resultado de la gestión (promesa, no contesta, rechaza) y el tramo de días de atraso al momento de la gestión.",
+    "¿Quieres que te muestre también el porcentaje de pagos en 15 días para gestiones con otros resultados distintos a PROMESA, NO_CONTESTA y RECHAZA?",
+    "No se puede afirmar con estos datos que las promesas **hagan que** los clientes paguen; lo que sí muestran es una **correlación**: dentro del mismo tramo de atraso, quienes quedaron con resultado **PROMESA** pagaron más en 15 días que **NO_CONTESTA** o **RECHAZA** en 3 de 4 tramos.\n\nEjemplos incluyen:\n- **01-15 días:** **PROMESA 72.4%** vs **NO_CONTESTA 38.1%** y **RECHAZA 38.2%**\n- **16-30 días:** **PROMESA 59.0%** vs **NO_CONTESTA 45.8%** y **RECHAZA 45.8%**\n- **31-60 días:** **PROMESA 34.6%** vs **NO_CONTESTA 18.6%** y **RECHAZA 18.9%**\n- **61+ días:** **PROMESA 10.2%** vs **NO_CONTESTA 10.0%** y **RECHAZA 10.0%**\n\nLa ventaja asociada a la promesa es fuerte en mora baja y media, pero casi desaparece en **61+ días**, lo que refuerza que esto describe asociación y no prueba causalidad."
    ],
-   "sql": "SELECT `tramo_dpd`, `result`, COUNT(*) AS `gestiones`, AVG(`pago_15d`) AS `pago_en_15_dias`\nFROM `andes_credito_dev`.`gold`.`caso_gestiones_resultado`\nWHERE `result` IS NOT NULL\n  AND `tramo_dpd` IS NOT NULL\n  AND `result` IN ('PROMESA', 'NO_CONTESTA', 'RECHAZA')\nGROUP BY `tramo_dpd`, `result`\nORDER BY `tramo_dpd` ASC, `result` ASC",
+   "sql": "SELECT `tramo_dpd`, `result`, COUNT(*) AS `gestiones`, AVG(`pago_15d`) AS `pago_en_15_dias`\nFROM `andes_credito_dev`.`gold`.`caso_gestiones_resultado`\nWHERE `result` IN ('PROMESA', 'NO_CONTESTA', 'RECHAZA')\n  AND `tramo_dpd` IS NOT NULL\n  AND `result` IS NOT NULL\nGROUP BY `tramo_dpd`, `result`\nORDER BY `tramo_dpd` ASC, `result` ASC",
    "columnas": [
     "tramo_dpd",
     "result",
@@ -147,109 +154,109 @@
   {
    "pregunta": "¿La lista de cobranza funciona?",
    "texto": [
-    "Quieres ver cómo funciona la lista de cobranza evaluando los préstamos agrupados por decil de prioridad. Para cada decil, se muestra la cantidad de préstamos, la probabilidad promedio de pago, el total esperado de recuperación, la tasa promedio de pago en 30 días, y el total y promedio cobrado en esos 30 días.",
-    "Sí, **la lista de cobranza parece funcionar**: en este backtest por deciles, los primeros deciles concentran mucho más recupero esperado y también más dinero efectivamente cobrado a 30 días que los últimos, lo que es consistente con una priorización útil.\n\nEjemplos incluyen:\n- **Decil 1**: **$126,4M** cobrados a 30 días, **54,4%** de tasa de pago y **$103,8 mil** cobrados por préstamo.\n- **Decil 2**: **$95,8M** cobrados a 30 días y **56,2%** de tasa de pago.\n- **Decil 3**: **$81,3M** cobrados a 30 días y la **mayor tasa de pago** observada, con **60,0%**.\n- **Decil 9**: **$29,0M** cobrados a 30 días y **$24,1 mil** por préstamo.\n- **Decil 10**: **$23,3M** cobrados a 30 días, **52,7%** de tasa de pago y el menor cobro promedio, con **$19,3 mil** por préstamo.\n\nComo insight, aunque la tasa de pago a 30 días se mueve en una banda relativamente pareja (de **52,7%** a **60,0%**), el monto cobrado por préstamo cae fuerte del **decil 1** al **10**, lo que respalda que la lista ordena mejor por **recupero esperado en pesos** que por probabilidad sola."
+    "Quieres ver cómo funciona la lista de cobranza agrupada por deciles, mostrando para cada decil la cantidad de préstamos, la tasa promedio de pago en 30 días, el total y promedio cobrado en 30 días, y los promedios de recupero esperado y probabilidad de pago.",
+    "Sí, **la lista de cobranza sí funciona**: al comparar los 10 deciles del backtest, los primeros deciles concentran mucho más recupero esperado y también mucho más cobro real a 30 días que los últimos.\n\nEjemplos incluyen:\n- **Decil 1**: cobro total a 30 días de **126,4M**, cobro promedio de **103,8 mil** y recupero esperado promedio de **81,2 mil**.\n- **Decil 2**: cobro total a 30 días de **95,8M** y cobro promedio de **78,9 mil**.\n- **Decil 3**: muestra la **mayor tasa de pago a 30 días** con **60,0%**.\n- **Decil 10**: cobro total a 30 días de **23,3M**, cobro promedio de **19,3 mil** y recupero esperado promedio de **4,0 mil**.\n- Entre **decil 1** y **decil 10**, el cobro promedio cae de **103,8 mil** a **19,3 mil**, lo que muestra que la priorización ordena mejor por recupero en pesos que por tasa de pago pura."
    ],
-   "sql": "SELECT\n  `decil`,\n  COUNT(*) AS `prestamos`,\n  AVG(`prob_pago`) AS `prob_pago_promedio`,\n  SUM(`recupero_esperado`) AS `recupero_esperado_total`,\n  AVG(`pago_30d`) AS `tasa_pago_30d`,\n  SUM(`cobrado_30d`) AS `cobrado_30d_total`,\n  AVG(`cobrado_30d`) AS `cobrado_30d_promedio`\nFROM `andes_credito_dev`.`gold`.`caso_backtest_priorizacion`\nWHERE `decil` IS NOT NULL\nGROUP BY `decil`\nORDER BY `decil` ASC",
+   "sql": "SELECT\n  `decil`,\n  COUNT(*) AS `prestamos`,\n  AVG(`pago_30d`) AS `tasa_pago_30d`,\n  SUM(`cobrado_30d`) AS `cobrado_30d_total`,\n  AVG(`cobrado_30d`) AS `cobrado_30d_promedio`,\n  AVG(`recupero_esperado`) AS `recupero_esperado_promedio`,\n  AVG(`prob_pago`) AS `prob_pago_promedio`\nFROM `andes_credito_dev`.`gold`.`caso_backtest_priorizacion`\nWHERE `decil` IS NOT NULL\nGROUP BY `decil`\nORDER BY `decil` ASC",
    "columnas": [
     "decil",
     "prestamos",
-    "prob_pago_promedio",
-    "recupero_esperado_total",
     "tasa_pago_30d",
     "cobrado_30d_total",
-    "cobrado_30d_promedio"
+    "cobrado_30d_promedio",
+    "recupero_esperado_promedio",
+    "prob_pago_promedio"
    ],
    "filas": [
     [
      "1",
      "1217",
-     "0.5351946589975346",
-     "9.886415683413096E7",
      "0.5439605587510271",
      "126375166.60",
-     "103841.550205"
+     "103841.550205",
+     "81235.95467060884",
+     "0.5351946589975346"
     ],
     [
      "2",
      "1214",
-     "0.4950587314662275",
-     "6.06332209330079E7",
      "0.5617792421746294",
      "95751702.40",
-     "78872.901483"
+     "78872.901483",
+     "49944.992531307995",
+     "0.4950587314662275"
     ],
     [
      "3",
      "1213",
-     "0.4817106347897762",
-     "4.4167614290666975E7",
      "0.6001648804616653",
      "81294842.13",
-     "67019.655507"
+     "67019.655507",
+     "36411.88317449874",
+     "0.4817106347897762"
     ],
     [
      "4",
      "1212",
-     "0.45168721122112215",
-     "3.358345425567101E7",
      "0.5478547854785478",
      "60745768.57",
-     "50120.271097"
+     "50120.271097",
+     "27709.120672995883",
+     "0.45168721122112215"
     ],
     [
      "5",
      "1208",
-     "0.4396100165562913",
-     "2.6187715298013043E7",
      "0.5637417218543046",
      "52493851.54",
-     "43455.175116"
+     "43455.175116",
+     "21678.572266567087",
+     "0.4396100165562913"
     ],
     [
      "6",
      "1208",
-     "0.4064659768211922",
-     "2.042747601969799E7",
      "0.5397350993377483",
      "48944603.59",
-     "40517.055952"
+     "40517.055952",
+     "16910.162267961914",
+     "0.4064659768211922"
     ],
     [
      "7",
      "1207",
-     "0.41106338028168976",
-     "1.6082036479104988E7",
      "0.5675227837613919",
      "38983079.85",
-     "32297.497804"
+     "32297.497804",
+     "13323.973884925424",
+     "0.41106338028168976"
     ],
     [
      "8",
      "1207",
-     "0.3818468102734044",
-     "1.2417061933700992E7",
      "0.5691797845898923",
      "34244566.13",
-     "28371.637225"
+     "28371.637225",
+     "10287.54095584175",
+     "0.3818468102734044"
     ],
     [
      "9",
      "1206",
-     "0.32263325041459334",
-     "9061612.341612",
      "0.5638474295190713",
      "29011315.22",
-     "24055.816932"
+     "24055.816932",
+     "7513.7747442885575",
+     "0.32263325041459334"
     ],
     [
      "10",
      "1206",
-     "0.17274195688225533",
-     "4837635.338393",
      "0.5265339966832504",
      "23292248.11",
-     "19313.638566"
+     "19313.638566",
+     "4011.3062507404643",
+     "0.17274195688225533"
     ]
    ],
    "estado": "MessageStatus.COMPLETED"
@@ -257,10 +264,10 @@
   {
    "pregunta": "¿A qué 10 clientes llamo primero hoy?",
    "texto": [
-    "Entiendo que quieres ver los 10 clientes con mayor prioridad para llamar hoy, ordenados según la prioridad asignada.",
-    "Hoy, los **10 primeros clientes** para llamar según la prioridad de la lista son estos ejemplos representativos:\n\n- **Prioridad 1:** **Benjamin Moreno** — **+54 9 11 4758-1611**\n- **Prioridad 2:** **Camila Gomez** — **+54 9 11 2466-5289**\n- **Prioridad 3:** **Alejo Lopez** — **+54 9 11 2608-3207**\n- **Prioridad 4:** **Lorenzo Morales** — **+54 9 11 6422-3931**\n- **Prioridad 5:** **Maria Emilia Martinez** — **+54 9 11 6957-1912**\n\nEn estos 10 casos, el **recupero esperado** va de **148.837,27** a **181.623,07**, y la lista ya viene ordenada para llamar **primero al de prioridad 1**."
+    "Quieres ver los 10 clientes con mayor prioridad para llamar hoy, mostrando su prioridad, ID del préstamo, nombre del cliente, teléfono, días de atraso, monto vencido, probabilidad de pago y recupero esperado.",
+    "Hoy, los **10 clientes para llamar primero** son los que aparecen con prioridad **1 a 10** en la lista de priorización. Ejemplos incluyen:\n- **Prioridad 1:** **Benjamin Moreno** — **+54 9 11 4758-1611** — recupero esperado **$181.623,07**\n- **Prioridad 2:** **Camila Gomez** — **+54 9 11 2466-5289** — recupero esperado **$176.518,88**\n- **Prioridad 3:** **Alejo Lopez** — **+54 9 11 2608-3207** — recupero esperado **$171.113,28**\n- **Prioridad 4:** **Lorenzo Morales** — **+54 9 11 6422-3931** — recupero esperado **$165.218,21**\n- **Prioridad 5:** **Maria Emilia Martinez** — **+54 9 11 6957-1912** — recupero esperado **$161.039,89**\nEn estos 10 casos, el recupero esperado va de **$148.837,27** a **$181.623,07**, y la mora va de **4** a **60 días**, así que la prioridad no depende solo de la antigüedad sino del recupero esperado."
    ],
-   "sql": "SELECT `prioridad`, `loan_id`, `cliente`, `telefono`, `dpd`, `overdue_amount`, `prob_pago`, `recupero_esperado`\nFROM `andes_credito_dev`.`gold`.`priorizacion_cobranza`\nWHERE `snapshot_date` = CURRENT_DATE()\n  AND `prioridad` IS NOT NULL\nORDER BY `prioridad` ASC\nLIMIT 10",
+   "sql": "SELECT `prioridad`, `loan_id`, `cliente`, `telefono`, `dpd`, `overdue_amount`, `prob_pago`, `recupero_esperado`\nFROM `andes_credito_dev`.`gold`.`priorizacion_cobranza`\nWHERE `snapshot_date` = CURRENT_DATE() AND `prioridad` IS NOT NULL\nORDER BY `prioridad` ASC\nLIMIT 10",
    "columnas": [
     "prioridad",
     "loan_id",
