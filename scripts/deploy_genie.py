@@ -77,8 +77,22 @@ def find_space(w, title: str) -> str | None:
             return None
 
 
+def accesibles(w, tables: list[str]) -> list[str]:
+    """Deja solo las tablas que la identidad puede leer. Genie rechaza el espacio entero si falta acceso a una;
+    el caso típico son las tablas de sistema (system.lakeflow) en una cuenta donde no están habilitadas."""
+    ok = []
+    for t in tables:
+        try:
+            w.tables.get(t)
+            ok.append(t)
+        except Exception as exc:  # noqa: BLE001
+            print(f"   omitida {t}: sin acceso ({str(exc).splitlines()[0][:100]})")
+    return ok
+
+
 def deploy(w, name: str, catalog: str, warehouse_id: str, parent_path: str, broken: bool) -> str:
     cfg = load_agent(name, catalog)
+    cfg["tables"] = accesibles(w, cfg["tables"])
     space = build_serialized_space(cfg, broken)
     body = {"title": cfg["title"], "description": cfg["description"], "warehouse_id": warehouse_id,
             "serialized_space": json.dumps(space, ensure_ascii=False)}

@@ -2,7 +2,7 @@ name: plataforma
 # Levanta o borra TODA la plataforma de AndesCrédito con un botón (Actions → plataforma → Run workflow):
 #   up        Neon (core) → Azure con Terraform (Event Hubs, Container Apps, Key Vault, storage, Databricks) → bundle →
 #             carga completa → empresa en vivo → corrida horaria → Genie (deploy + evaluación) → capturas
-#   capturas  solo vuelve a sacar las capturas (con la plataforma ya levantada)
+#   capturas  vuelve a desplegar Genie y saca las capturas (con la plataforma ya levantada y los datos cargados)
 #   down      borra todo: catálogo y credenciales de Unity Catalog, usuario de capturas, terraform destroy, Neon
 # También se dispara al cambiar infra/estado.yml (GitOps: el archivo dice cómo tiene que estar la plataforma).
 # Sin contraseñas: Azure por OIDC (infra/azure/bootstrap_github_oidc.sh) y Databricks con la misma identidad.
@@ -125,7 +125,7 @@ jobs:
           databricks bundle run andes_credito_hourly -t dev --var payments_eventhubs_enabled=true --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
 
       - name: "9. Genie: agentes como código + evaluación + preguntas ambiguas"
-        if: steps.q.outputs.accion == 'up'
+        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas'
         env:
           GENIE_OUT: docs/casos/genie_respuestas/azure
         run: |
