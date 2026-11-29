@@ -118,7 +118,7 @@ Pagos en streaming desde Event Hubs; core, cobranzas y buró en incremental por 
 `generators/` (la empresa), `source_apis/` (la API), `src/` (pipeline, jobs, SQL, Genie), `resources/` (bundle), `infra/`, `tests/`, `docs/`.
 
 **20. ¿Qué cambiarías de la arquitectura si empezaras de nuevo?**
-Pondría la infraestructura de Azure en Terraform desde el día uno en vez de scripts, y separaría dev y prod en workspaces distintos.
+Empezaría con Terraform desde el día uno (lo agregué al final reemplazando scripts bash) y separaría dev y prod en workspaces distintos.
 
 ### C. Ingesta (12)
 
@@ -356,7 +356,7 @@ Para borrar todo con un comando y no dejar restos que cuesten plata.
 La forma de definir jobs, pipelines, dashboards y alertas de Databricks en YAML y desplegarlos por entorno.
 
 **94. ¿Qué corre la CI?**
-Lint, 60 tests (unitarios, SQL con Spark local, integración con Postgres), validación del bundle y búsqueda de secretos.
+Lint, 60 tests (unitarios, SQL con Spark local, integración con Postgres), validación del bundle, `terraform validate` y búsqueda de secretos.
 
 **95. ¿Cómo pasás de dev a prod?**
 Merge a `main` despliega dev. Prod es manual, con aprobación, y corre la evaluación de Genie antes.
@@ -375,6 +375,18 @@ Con Playwright, logueado con un usuario temporal de Entra ID con clave aleatoria
 
 **100. ¿Cuánto cuesta tenerlo prendido?**
 Entre 1 y 3 dólares por día en Azure (más los DBUs de Databricks). Por eso se levanta, se capturan las evidencias y se borra.
+
+**100b. ¿Qué crea Terraform y qué no?**
+Terraform crea todo Azure: resource group, Event Hubs, App Service, Key Vault con sus secretos, storage, Access Connector y el workspace de Databricks. Lo de adentro de Databricks (jobs, pipeline, dashboard) lo despliegan los bundles. Es la división habitual: Terraform para la nube, la herramienta nativa para la plataforma.
+
+**100c. ¿Dónde guarda Terraform el estado y por qué importa?**
+En un blob de un storage de Azure aparte. Cada corrida de GitHub arranca en una máquina nueva: sin un estado compartido, Terraform no sabría qué creó antes y no podría borrarlo. `down` destruye todo y al final borra también ese storage.
+
+**100d. ¿Qué ganaste pasando de scripts bash a Terraform?**
+Antes tenía que programar a mano "si existe, no lo crees" y el borrado. Terraform compara el código con lo que existe, muestra un plan y aplica solo la diferencia; y `destroy` borra exactamente lo que creó.
+
+**100e. ¿Cómo manejás los secretos en Terraform?**
+Los genera `random_password`, van a Key Vault y a la configuración de la API; las variables sensibles se marcan `sensitive` para que no aparezcan en los logs. El estado sí los contiene, por eso vive en un storage privado.
 
 ### K. Análisis y casos de negocio (8)
 
@@ -405,7 +417,7 @@ Lo digo, propongo qué dato o experimento la contestaría y doy un rango con sup
 ### L. Escala, costos y decisiones (8)
 
 **109. ¿Qué cambiarías con 10 veces más datos?**
-Pipeline continuo para pagos, liquid clustering en el snapshot, dev y prod en workspaces separados y Terraform para Azure.
+Pipeline continuo para pagos, liquid clustering en el snapshot, dev y prod en workspaces separados y módulos de Terraform por entorno.
 
 **110. ¿Qué cuello de botella ves primero?**
 El snapshot diario: crece con préstamos × días. Lo particionaría por fecha y solo recalcularía lo afectado.
@@ -426,7 +438,7 @@ Auto-stop del warehouse, serverless, tablas de sistema de billing con alertas po
 Dueños por dominio (riesgo, cobranzas, plataforma), revisión de código obligatoria y un on-call rotativo con los runbooks de los postmortems.
 
 **116. ¿Cuál es la deuda técnica más grande?**
-La infraestructura en scripts bash en vez de Terraform, y dev y prod en el mismo workspace.
+Dev y prod en el mismo workspace, y que Neon se crea con un script y no con su provider de Terraform.
 
 ### M. Sobre vos y el proyecto (6)
 
@@ -457,6 +469,5 @@ Con el workflow programado una vez por semana: `up`, evaluación de Genie, captu
 | **Lakehouse Monitoring** (Databricks) | monitoreo automático de calidad y cambios de distribución en `silver.payments` y el snapshot | bajo | calidad de datos con herramienta nativa, sin código propio |
 | **Tablas de sistema de billing + alerta** | costo por job y por pregunta de Genie | bajo | FinOps, algo que piden todas las empresas |
 | **MLflow + Feature Store** | entrenar `prob_pago` como modelo real, registrarlo en Unity Catalog y comparar contra la regla actual | medio | suma ML de punta a punta sin cambiar la arquitectura |
-| **Terraform** | reemplazar `deploy.sh` por infraestructura declarativa (Azure + Databricks) | medio | es el estándar de la industria para IaC |
 | **Power BI** sobre el SQL warehouse | el tablero del directorio en la herramienta que usan los bancos | medio | muy pedido en Argentina |
 | **Delta Sharing** | compartir la cartera con un banco socio sin copiar datos | bajo | gobierno y colaboración entre empresas |

@@ -5,7 +5,7 @@ uno, cómo darlo **sin pegar secretos en el chat** y cuánto cuesta.
 
 > Regla general: los tokens y contraseñas **nunca** van en el chat ni en el repo. Para los que yo (Claude) necesito
 > usar, abro un formulario seguro: el valor queda guardado en el entorno de la sesión y yo nunca lo veo. Los que usan
-> los jobs van a Azure Key Vault (con `infra/azure/deploy.sh`) o a los secrets de GitHub.
+> los jobs van a Azure Key Vault (lo crea Terraform, `infra/terraform/`) o a los secrets de GitHub.
 
 ## Resumen
 
@@ -15,7 +15,7 @@ uno, cómo darlo **sin pegar secretos en el chat** y cuánto cuesta.
 | 2 | ID del SQL warehouse | **Sí** | vos me pasás el ID (no es secreto) | incluido | dashboard, alertas, Genie, evaluación |
 | 3 | Grupos en Databricks | **Sí** | vos (consola de cuenta) | — | permisos y máscaras de PII |
 | 4 | Neon (Postgres del core) | **Sí** | me das el OK y lo creo con el conector, o lo creás vos | gratis | la base transaccional de la empresa |
-| 5 | Azure (suscripción) | Sí para la versión completa | **vos** corrés `infra/azure/deploy.sh` | ~USD 1-3/día prendido | Event Hubs, App Service, Key Vault, Databricks |
+| 5 | Azure (suscripción) | Sí para la versión completa | lo crea Terraform desde GitHub Actions | ~USD 1-3/día prendido | Event Hubs, App Service, Key Vault, Databricks |
 | 6 | Secret scope respaldado por Key Vault | Sí | vos (UI de Databricks, 1 minuto) | — | que los jobs lean secretos sin código |
 | 7 | GitHub: secrets, variables, environments | Sí para CI/CD | vos (Settings del repo) | gratis | deploy automático a dev y con aprobación a prod |
 | 8 | Service principal de Databricks | Sí para prod / CI | vos | — | que CI/CD y prod no corran con tu usuario |
@@ -27,7 +27,7 @@ uno, cómo darlo **sin pegar secretos en el chat** y cuánto cuesta.
 ### 1. Workspace de Databricks
 - **Opción A (recomendada para ensayar): Databricks Free Edition.** Gratis, sin tarjeta. Sirve para pipeline,
   vistas, Metric View, dashboard y Genie. Límites: sin Event Hubs (los pagos entran por archivos) y con cuota diaria.
-- **Opción B: Azure Databricks trial Premium** (lo crea `infra/azure/deploy.sh`). Necesario para Unity Catalog
+- **Opción B: Azure Databricks trial Premium** (lo crea Terraform). Necesario para Unity Catalog
   con Key Vault, Event Hubs y la versión "como en una empresa".
 - **Qué necesito:** la URL del workspace (`https://adb-....azuredatabricks.net` o la de Free Edition) y un
   **token personal** con permisos de workspace. El token lo cargás en el formulario seguro que te abro; no lo pegues.
@@ -45,20 +45,20 @@ Crearlos en *Settings → Identity and access → Groups*: `data_engineers`, `ri
 ### 4. Neon
 - **Opción A:** me das el OK y creo el proyecto `andes-credito` con el conector de Neon que ya está conectado,
   aplico el esquema y cargo la historia.
-- **Opción B:** lo creás vos en console.neon.tech y la connection string va a Key Vault (`deploy.sh` la pide como
+- **Opción B:** lo creás vos en console.neon.tech y la connection string va a Key Vault (Terraform la recibe como
   variable de entorno, nunca en el chat).
 
 ### 5. Azure
 - Una suscripción pay-as-you-go con permiso para crear resource groups.
-- Desde Codespaces o tu máquina: `az login` y `bash infra/azure/deploy.sh` (ver `Paso a paso.md`, paso 4).
-  Crea todo en **un solo resource group** que después se borra entero con `infra/azure/destroy.sh`.
+- Desde GitHub Actions (`plataforma.yml`) o desde tu máquina con `az login` y `bash infra/terraform/tf.sh apply`.
+  Crea todo en **un solo resource group** que se borra con `bash infra/terraform/tf.sh destroy`.
 - Antes: alerta de presupuesto (el script la crea, por ejemplo USD 20).
 - **Qué me pasás después:** el nombre del App Service, el namespace de Event Hubs y la URL del workspace
   (no son secretos). Los secretos quedan en Key Vault.
 
 ### 6. Secret scope
 En `https://<workspace>#secrets/createScope`: nombre `andes-credito`, DNS y Resource ID de Key Vault (los imprime
-`deploy.sh`). En Free Edition se usa un secret scope común con `databricks secrets put-secret`.
+Terraform). En Free Edition se usa un secret scope común con `databricks secrets put-secret`.
 
 ### 7. GitHub
 - *Settings → Secrets and variables → Actions*:

@@ -5,7 +5,7 @@
     python scripts/plataforma/databricks_azure.py teardown     # borra el usuario de capturas de Entra ID
 
 Autenticación: DATABRICKS_HOST + DATABRICKS_AUTH_TYPE=azure-cli (la sesión de `az login` / OIDC de GitHub).
-Lee lo que dejó infra/azure/deploy.sh (STORAGE_ACCOUNT, ACCESS_CONNECTOR_ID, KEY_VAULT) del entorno.
+Lee las salidas de Terraform (infra/terraform/tf.sh: STORAGE_ACCOUNT, ACCESS_CONNECTOR_ID, KEY_VAULT) del entorno.
 
 Por qué cada cosa:
 - Storage credential + external location: en Azure, Unity Catalog guarda las tablas en NUESTRO storage (ADLS Gen2)
@@ -78,7 +78,7 @@ def storage(w: WorkspaceClient, wh: str) -> None:
     url = f"abfss://lakehouse@{sa}.dfs.core.windows.net/"
     if not any(c.name == cred for c in w.storage_credentials.list()):
         w.storage_credentials.create(name=cred, azure_managed_identity=uc.AzureManagedIdentityRequest(
-            access_connector_id=ac), comment="Access Connector de AndesCrédito (infra/azure/deploy.sh)")
+            access_connector_id=ac), comment="Access Connector de AndesCrédito (infra/terraform)")
     if not any(x.name == loc for x in w.external_locations.list()):
         for intento in range(10):  # el rol sobre el storage tarda unos minutos en propagarse
             try:

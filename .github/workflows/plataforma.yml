@@ -1,9 +1,9 @@
 name: plataforma
 # Levanta o borra TODA la plataforma de AndesCrédito con un botón (Actions → plataforma → Run workflow):
-#   up        Neon (core) → Azure (Event Hubs, App Service, Key Vault, storage, Databricks) → bundle →
+#   up        Neon (core) → Azure con Terraform (Event Hubs, App Service, Key Vault, storage, Databricks) → bundle →
 #             carga completa → empresa en vivo → corrida horaria → Genie (deploy + evaluación) → capturas
 #   capturas  solo vuelve a sacar las capturas (con la plataforma ya levantada)
-#   down      borra todo: catálogo y credenciales de Unity Catalog, usuario de capturas, resource group, Neon
+#   down      borra todo: catálogo y credenciales de Unity Catalog, usuario de capturas, terraform destroy, Neon
 # También se dispara al cambiar infra/estado.yml (GitOps: el archivo dice cómo tiene que estar la plataforma).
 # Sin contraseñas: Azure por OIDC (infra/azure/bootstrap_github_oidc.sh) y Databricks con la misma identidad.
 on:
@@ -66,6 +66,9 @@ jobs:
         with: { node-version: "20" }
       - uses: databricks/setup-cli@main
         if: steps.q.outputs.accion != 'none'
+      - uses: hashicorp/setup-terraform@v3
+        if: steps.q.outputs.accion != 'none'
+        with: { terraform_version: "1.9.8", terraform_wrapper: false }
       - name: Dependencias
         if: steps.q.outputs.accion != 'none'
         run: |
@@ -89,9 +92,9 @@ jobs:
         if: steps.q.outputs.accion == 'up'
         run: python -m generators.seed --reset --escenario revelado --now "$SIM_NOW"
 
-      - name: "3. Azure: infraestructura"
+      - name: "3. Azure: infraestructura con Terraform (infra/terraform)"
         if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas'
-        run: bash infra/azure/deploy.sh
+        run: bash infra/terraform/tf.sh apply
 
       - name: "4. Azure: API de la empresa en App Service"
         if: steps.q.outputs.accion == 'up'
@@ -162,9 +165,9 @@ jobs:
           fi
           python scripts/plataforma/databricks_azure.py teardown
 
-      - name: "Down: resource group de Azure"
+      - name: "Down: terraform destroy (todo Azure) y storage del estado"
         if: steps.q.outputs.accion == 'down'
-        run: CONFIRM=yes bash infra/azure/destroy.sh
+        run: bash infra/terraform/tf.sh destroy
 
       - name: "Down: Neon"
         if: steps.q.outputs.accion == 'down'

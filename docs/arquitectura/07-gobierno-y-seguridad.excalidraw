@@ -4,7 +4,7 @@
  "source": "null",
  "elements": [
   {
-   "id": "07-gobierno-y-seguridad-te1171",
+   "id": "07-gobierno-y-seguridad-te1",
    "type": "text",
    "x": 40,
    "y": 20,
@@ -21,12 +21,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 309134501,
+   "seed": 1334261963,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088211,
+   "updated": 1795943898710,
    "link": null,
    "locked": false,
    "text": "Gobierno y seguridad",
@@ -40,7 +40,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "07-gobierno-y-seguridad-te1172",
+   "id": "07-gobierno-y-seguridad-te2",
    "type": "text",
    "x": 42,
    "y": 76,
@@ -57,12 +57,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1515111467,
+   "seed": 977128805,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898710,
    "link": null,
    "locked": false,
    "text": "Unity Catalog: quién ve qué. PII enmascarada por columna. Ningún secreto en el código.",
@@ -76,7 +76,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-re1173",
+   "id": "07-gobierno-y-seguridad-re3",
    "type": "rectangle",
    "x": 40,
    "y": 140,
@@ -95,17 +95,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1242507269,
+   "seed": 1801185131,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898710,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1174",
+   "id": "07-gobierno-y-seguridad-li4",
    "type": "line",
    "x": 67.2,
    "y": 171.2,
@@ -124,12 +124,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 2145060555,
+   "seed": 1984485573,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898710,
    "link": null,
    "locked": false,
    "points": [
@@ -161,7 +161,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-re1175",
+   "id": "07-gobierno-y-seguridad-re5",
    "type": "rectangle",
    "x": 61.6,
    "y": 169.6,
@@ -180,17 +180,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1146478437,
+   "seed": 300007947,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898710,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1176",
+   "id": "07-gobierno-y-seguridad-el6",
    "type": "ellipse",
    "x": 73.6,
    "y": 175.2,
@@ -207,17 +207,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1007023467,
+   "seed": 1201371173,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898710,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1177",
+   "id": "07-gobierno-y-seguridad-li7",
    "type": "line",
    "x": 76,
    "y": 179.2,
@@ -234,12 +234,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1737403077,
+   "seed": 739461291,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898710,
    "link": null,
    "locked": false,
    "points": [
@@ -259,7 +259,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-te1178",
+   "id": "07-gobierno-y-seguridad-te8",
    "type": "text",
    "x": 106,
    "y": 156,
@@ -276,12 +276,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 505024523,
+   "seed": 1210264453,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false,
    "text": "Permisos por grupo",
@@ -295,7 +295,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "07-gobierno-y-seguridad-re1179",
+   "id": "07-gobierno-y-seguridad-re9",
    "type": "rectangle",
    "x": 300,
    "y": 200,
@@ -314,22 +314,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1951861285,
+   "seed": 530250571,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Skfs4f_wjLQPc98vrAN2H"
+     "id": "YAf-9VSlue0Cfn9kTNuBu"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1180",
+   "id": "07-gobierno-y-seguridad-re10",
    "type": "rectangle",
    "x": 525,
    "y": 200,
@@ -348,22 +348,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1745999531,
+   "seed": 2015195877,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "BirTaoY7mBqkgTlzW0zU7"
+     "id": "udLrNlDRQ_1UQdwdTSDVk"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1181",
+   "id": "07-gobierno-y-seguridad-re11",
    "type": "rectangle",
    "x": 750,
    "y": 200,
@@ -382,22 +382,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1000111493,
+   "seed": 953375211,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "ZswRXAv1AhW11BwqjmAj5"
+     "id": "0z_CTJbCLAR7NPbCAInva"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1182",
+   "id": "07-gobierno-y-seguridad-re12",
    "type": "rectangle",
    "x": 975,
    "y": 200,
@@ -416,22 +416,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 949471563,
+   "seed": 1947717189,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "IBiZRhC6mqbJpQ4PHbf94"
+     "id": "Q2g3BqBjYi6fCT-TZkNg2"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1183",
+   "id": "07-gobierno-y-seguridad-re13",
    "type": "rectangle",
    "x": 70,
    "y": 280,
@@ -450,22 +450,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 345801957,
+   "seed": 1422320779,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "AvuTNg2rESnEzXz5ydi2E"
+     "id": "sHuaR8sxK0lx2obQIymn8"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1184",
+   "id": "07-gobierno-y-seguridad-re14",
    "type": "rectangle",
    "x": 300,
    "y": 250,
@@ -484,22 +484,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1963354091,
+   "seed": 1794096549,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "GB1oeGxqQOT3dj8RCLso9"
+     "id": "_QqdDk1YyGLHyFsJdPE20"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1185",
+   "id": "07-gobierno-y-seguridad-re15",
    "type": "rectangle",
    "x": 525,
    "y": 250,
@@ -518,22 +518,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 316973125,
+   "seed": 1261443883,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "LIgL_wvkcyDXgrwDe0FBS"
+     "id": "YN3JQ4wXuBL57HDTEzhTn"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1186",
+   "id": "07-gobierno-y-seguridad-re16",
    "type": "rectangle",
    "x": 750,
    "y": 250,
@@ -552,22 +552,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1936208523,
+   "seed": 1406320901,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "lCet4zYBasA1FmbZWzyqo"
+     "id": "gVwP1dGpkfVNQORlJ9tkn"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1187",
+   "id": "07-gobierno-y-seguridad-re17",
    "type": "rectangle",
    "x": 975,
    "y": 250,
@@ -586,22 +586,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2085769125,
+   "seed": 410615243,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "D76x6EG3JMb0wfIgNv0cH"
+     "id": "bs64K4V7ewn5wv0kJ3kXn"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1188",
+   "id": "07-gobierno-y-seguridad-re18",
    "type": "rectangle",
    "x": 70,
    "y": 390,
@@ -620,22 +620,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1685563691,
+   "seed": 1681807461,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "AUqBEJmJkcxVAGxdjck4X"
+     "id": "QHCGKIzW3PvNMc5xzlj3c"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1189",
+   "id": "07-gobierno-y-seguridad-re19",
    "type": "rectangle",
    "x": 300,
    "y": 360,
@@ -654,22 +654,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2131956485,
+   "seed": 1203604587,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "uzkX8-d4A0OLu6sieqRse"
+     "id": "vP7irxEr8Hc2TMoticyZT"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1190",
+   "id": "07-gobierno-y-seguridad-re20",
    "type": "rectangle",
    "x": 525,
    "y": 360,
@@ -688,22 +688,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2107591627,
+   "seed": 1174406085,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "J8G1WV5Yq-MRWPNms38PI"
+     "id": "J4bZpO94I0dK8oRDlkZoL"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1191",
+   "id": "07-gobierno-y-seguridad-re21",
    "type": "rectangle",
    "x": 750,
    "y": 360,
@@ -722,22 +722,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 665086565,
+   "seed": 482789131,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "_j2O00pxCh9OzB6WIOW8A"
+     "id": "KA0zIWACDcw-4LT6I5GIG"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1192",
+   "id": "07-gobierno-y-seguridad-re22",
    "type": "rectangle",
    "x": 975,
    "y": 360,
@@ -756,22 +756,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1660525163,
+   "seed": 221594405,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "-BoxWmxesblTK06FNteY7"
+     "id": "EaPKrg-dOQjWS6frZpDoj"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1193",
+   "id": "07-gobierno-y-seguridad-re23",
    "type": "rectangle",
    "x": 70,
    "y": 500,
@@ -790,22 +790,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 382981573,
+   "seed": 2114956715,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "d_TfpjF7CsmUCNSCaD0vo"
+     "id": "2s1XbD5GywlLe_pHOc7rj"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1194",
+   "id": "07-gobierno-y-seguridad-re24",
    "type": "rectangle",
    "x": 300,
    "y": 470,
@@ -824,22 +824,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1364268299,
+   "seed": 1850447493,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "oFRS2MZ98TUG4G3E2St87"
+     "id": "DHoZRc0tBqI_a-7Zbn7ur"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1195",
+   "id": "07-gobierno-y-seguridad-re25",
    "type": "rectangle",
    "x": 525,
    "y": 470,
@@ -858,22 +858,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2008995109,
+   "seed": 516079691,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "vvPFiF5EZTtdnYuprCmDE"
+     "id": "FLiOPxJaqk2YUJO1hSRGe"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1196",
+   "id": "07-gobierno-y-seguridad-re26",
    "type": "rectangle",
    "x": 750,
    "y": 470,
@@ -892,22 +892,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 136330155,
+   "seed": 872447461,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "-OTvoVj2K4dH6FRYMH7K-"
+     "id": "okg8FSrVpgXbAiKHUtt3D"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1197",
+   "id": "07-gobierno-y-seguridad-re27",
    "type": "rectangle",
    "x": 975,
    "y": 470,
@@ -926,22 +926,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 903014533,
+   "seed": 1757052651,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "CMHgYmGHmaB6lTA_3qFY5"
+     "id": "uaKLi3QAusaotA0gR1_8_"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1198",
+   "id": "07-gobierno-y-seguridad-re28",
    "type": "rectangle",
    "x": 70,
    "y": 610,
@@ -960,22 +960,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1938918987,
+   "seed": 1969322309,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "UqXk2GMIJPUMr5dhDP316"
+     "id": "A3_FWfS3oTFSZG2fdIOpt"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1199",
+   "id": "07-gobierno-y-seguridad-re29",
    "type": "rectangle",
    "x": 300,
    "y": 580,
@@ -994,22 +994,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1926074341,
+   "seed": 646015371,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "1bhkbBZ_b7FRAeoCYsOYQ"
+     "id": "5PlaIjYMDEFDHTR_lwqhk"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1200",
+   "id": "07-gobierno-y-seguridad-re30",
    "type": "rectangle",
    "x": 525,
    "y": 580,
@@ -1028,22 +1028,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 377457899,
+   "seed": 197920933,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "WW4dkDaYccoTans4z8VPo"
+     "id": "BpFLkQyspZjLRYwafbnEv"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1201",
+   "id": "07-gobierno-y-seguridad-re31",
    "type": "rectangle",
    "x": 750,
    "y": 580,
@@ -1062,22 +1062,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1018972997,
+   "seed": 1834090539,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "5LwLXVcJJ4V5cC-rVfER-"
+     "id": "VCzZbgzridUXM_5h5MQOt"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1202",
+   "id": "07-gobierno-y-seguridad-re32",
    "type": "rectangle",
    "x": 975,
    "y": 580,
@@ -1096,22 +1096,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 880064395,
+   "seed": 1223535621,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "ESoFpv6VkR25fJpfbI8-M"
+     "id": "oCuvZizQfpeiD3ZyWSJ1y"
     }
    ],
-   "updated": 1795905088212,
+   "updated": 1795943898711,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1203",
+   "id": "07-gobierno-y-seguridad-te33",
    "type": "text",
    "x": 70,
    "y": 710,
@@ -1128,12 +1128,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 66886309,
+   "seed": 1192673995,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898712,
    "link": null,
    "locked": false,
    "text": "Las vistas gold usan permisos del dueño: el analista consulta gold sin acceso a silver.",
@@ -1147,7 +1147,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-re1204",
+   "id": "07-gobierno-y-seguridad-re34",
    "type": "rectangle",
    "x": 1260,
    "y": 140,
@@ -1166,17 +1166,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1001098795,
+   "seed": 1824777061,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898712,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1205",
+   "id": "07-gobierno-y-seguridad-re35",
    "type": "rectangle",
    "x": 1277.6,
    "y": 164,
@@ -1195,17 +1195,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1362886149,
+   "seed": 476721515,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898712,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1206",
+   "id": "07-gobierno-y-seguridad-te36",
    "type": "text",
    "x": 1280.8,
    "y": 165.6,
@@ -1222,12 +1222,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1863225547,
+   "seed": 1536962245,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898712,
    "link": null,
    "locked": false,
    "text": "***",
@@ -1241,7 +1241,7 @@
    "lineHeight": 1.2
   },
   {
-   "id": "07-gobierno-y-seguridad-te1207",
+   "id": "07-gobierno-y-seguridad-te37",
    "type": "text",
    "x": 1326,
    "y": 156,
@@ -1258,12 +1258,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 997717349,
+   "seed": 1586940939,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898713,
    "link": null,
    "locked": false,
    "text": "Máscara de columna sobre PII",
@@ -1277,7 +1277,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "07-gobierno-y-seguridad-te1208",
+   "id": "07-gobierno-y-seguridad-te38",
    "type": "text",
    "x": 1326,
    "y": 190,
@@ -1294,12 +1294,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1345863531,
+   "seed": 336858661,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898713,
    "link": null,
    "locked": false,
    "text": "silver.clients: dni, full_name, email, phone",
@@ -1313,7 +1313,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-card1209",
+   "id": "07-gobierno-y-seguridad-card39",
    "type": "rectangle",
    "x": 1290,
    "y": 230,
@@ -1332,17 +1332,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 503185605,
+   "seed": 1905726123,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898713,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1211",
+   "id": "07-gobierno-y-seguridad-li41",
    "type": "line",
    "x": 1348.1394365808628,
    "y": 264.74990858506936,
@@ -1359,12 +1359,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1232280075,
+   "seed": 1696137605,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898713,
    "link": null,
    "locked": false,
    "points": [
@@ -1508,7 +1508,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-el1212",
+   "id": "07-gobierno-y-seguridad-el42",
    "type": "ellipse",
    "x": 1321.1456,
    "y": 261.1456,
@@ -1525,17 +1525,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 241934373,
+   "seed": 1444250955,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088213,
+   "updated": 1795943898713,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1213",
+   "id": "07-gobierno-y-seguridad-te43",
    "type": "text",
    "x": 1364,
    "y": 244,
@@ -1552,12 +1552,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 398041259,
+   "seed": 1676183781,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088214,
+   "updated": 1795943898713,
    "link": null,
    "locked": false,
    "text": "ops.mask_pii(valor)",
@@ -1571,7 +1571,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1214",
+   "id": "07-gobierno-y-seguridad-te44",
    "type": "text",
    "x": 1364,
    "y": 275,
@@ -1588,12 +1588,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 313414533,
+   "seed": 325886955,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088214,
+   "updated": 1795943898714,
    "link": null,
    "locked": false,
    "text": "CASE WHEN is_account_group_member('pii_readers')\n       OR is_account_group_member('cobranzas_gestores') THEN valor ELSE '***' || right(valor, 3) END",
@@ -1607,7 +1607,7 @@
    "lineHeight": 1.2
   },
   {
-   "id": "07-gobierno-y-seguridad-te1215",
+   "id": "07-gobierno-y-seguridad-te45",
    "type": "text",
    "x": 1290,
    "y": 370,
@@ -1624,12 +1624,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1958105931,
+   "seed": 571483205,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false,
    "text": "La misma fila, dos usuarios:",
@@ -1643,7 +1643,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "07-gobierno-y-seguridad-el1216",
+   "id": "07-gobierno-y-seguridad-el46",
    "type": "ellipse",
    "x": 1312.4,
    "y": 422.8,
@@ -1660,17 +1660,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 386112229,
+   "seed": 1638329995,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1217",
+   "id": "07-gobierno-y-seguridad-li47",
    "type": "line",
    "x": 1297,
    "y": 487.2,
@@ -1689,12 +1689,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 12825067,
+   "seed": 594367397,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false,
    "points": [
@@ -1730,7 +1730,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-te1218",
+   "id": "07-gobierno-y-seguridad-te48",
    "type": "text",
    "x": 1370,
    "y": 440,
@@ -1747,12 +1747,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 603518533,
+   "seed": 327083307,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false,
    "text": "analista de riesgo",
@@ -1766,7 +1766,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-re1219",
+   "id": "07-gobierno-y-seguridad-re49",
    "type": "rectangle",
    "x": 1290,
    "y": 510,
@@ -1785,22 +1785,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1827421323,
+   "seed": 338532101,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "tl5Z1HlKYtZD0PKOCnUD_"
+     "id": "ed7VRw9CF375rr6wWvLIX"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1220",
+   "id": "07-gobierno-y-seguridad-re50",
    "type": "rectangle",
    "x": 1550,
    "y": 510,
@@ -1819,22 +1819,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1416357285,
+   "seed": 1079969739,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "uLuBcnmkUjU-9-jUNRW19"
+     "id": "bQVBFZhuVzO5pwiDLRsWR"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1221",
+   "id": "07-gobierno-y-seguridad-re51",
    "type": "rectangle",
    "x": 1810,
    "y": 510,
@@ -1853,22 +1853,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1693086507,
+   "seed": 1053716069,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "6gUiYiVkDU83zYpxMdQVZ"
+     "id": "0Ad3fStx-JJXcXG5OGls-"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1222",
+   "id": "07-gobierno-y-seguridad-re52",
    "type": "rectangle",
    "x": 2070,
    "y": 510,
@@ -1887,22 +1887,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 193587461,
+   "seed": 778163819,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "91ijvgPWCYC2VIkRkqu4K"
+     "id": "Eim_A4KLWYCO2r5kVkqCg"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1223",
+   "id": "07-gobierno-y-seguridad-el53",
    "type": "ellipse",
    "x": 1312.4,
    "y": 592.8,
@@ -1919,17 +1919,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 958977483,
+   "seed": 1109219781,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1224",
+   "id": "07-gobierno-y-seguridad-li54",
    "type": "line",
    "x": 1297,
    "y": 657.2,
@@ -1948,12 +1948,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1792049253,
+   "seed": 2085736715,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false,
    "points": [
@@ -1989,7 +1989,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-te1225",
+   "id": "07-gobierno-y-seguridad-te55",
    "type": "text",
    "x": 1370,
    "y": 610,
@@ -2006,12 +2006,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1220666475,
+   "seed": 121100581,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false,
    "text": "gestor de cobranzas",
@@ -2025,7 +2025,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-re1226",
+   "id": "07-gobierno-y-seguridad-re56",
    "type": "rectangle",
    "x": 1290,
    "y": 680,
@@ -2044,22 +2044,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 135080901,
+   "seed": 195655595,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "ix-B-nLGx8ZlUMcfScy1v"
+     "id": "jXJnzzSINpzh9gohGQjbY"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1227",
+   "id": "07-gobierno-y-seguridad-re57",
    "type": "rectangle",
    "x": 1550,
    "y": 680,
@@ -2078,22 +2078,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 729816843,
+   "seed": 2005625989,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "0GMpr1Fvec-EaSXXcBdxS"
+     "id": "T0BuYfjeVqi9iULjkoaXl"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1228",
+   "id": "07-gobierno-y-seguridad-re58",
    "type": "rectangle",
    "x": 1810,
    "y": 680,
@@ -2112,22 +2112,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1667066661,
+   "seed": 714295883,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "TtmXTO5jD-Uww3ZgWc16h"
+     "id": "CHR8XmQSvhv-Bs4drvZ4W"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1229",
+   "id": "07-gobierno-y-seguridad-re59",
    "type": "rectangle",
    "x": 2070,
    "y": 680,
@@ -2146,22 +2146,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 467535275,
+   "seed": 1926599653,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "i1oBkHDcVGYxsxGut2UeX"
+     "id": "8zSXvOzVAYym8cDbBcNIu"
     }
    ],
-   "updated": 1795905088215,
+   "updated": 1795943898715,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1230",
+   "id": "07-gobierno-y-seguridad-te60",
    "type": "text",
    "x": 1290,
    "y": 740,
@@ -2178,12 +2178,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 489602693,
+   "seed": 2112473323,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false,
    "text": "datos simulados (Faker) · la identidad del job del buró está en pii_readers",
@@ -2197,7 +2197,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-re1231",
+   "id": "07-gobierno-y-seguridad-re61",
    "type": "rectangle",
    "x": 40,
    "y": 820,
@@ -2216,17 +2216,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 554047563,
+   "seed": 86232901,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1232",
+   "id": "07-gobierno-y-seguridad-el62",
    "type": "ellipse",
    "x": 57.6,
    "y": 844,
@@ -2243,17 +2243,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1816045029,
+   "seed": 725054347,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1233",
+   "id": "07-gobierno-y-seguridad-el63",
    "type": "ellipse",
    "x": 61.6,
    "y": 848.8,
@@ -2270,17 +2270,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2027083499,
+   "seed": 1557372581,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1234",
+   "id": "07-gobierno-y-seguridad-li64",
    "type": "line",
    "x": 73.6,
    "y": 852,
@@ -2297,12 +2297,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1402642757,
+   "seed": 1119275563,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false,
    "points": [
@@ -2322,7 +2322,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-li1235",
+   "id": "07-gobierno-y-seguridad-li65",
    "type": "line",
    "x": 88,
    "y": 852,
@@ -2339,12 +2339,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1104069003,
+   "seed": 9601541,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false,
    "points": [
@@ -2364,7 +2364,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-li1236",
+   "id": "07-gobierno-y-seguridad-li66",
    "type": "line",
    "x": 83.2,
    "y": 852,
@@ -2381,12 +2381,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 413151397,
+   "seed": 1767001291,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false,
    "points": [
@@ -2406,7 +2406,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-te1237",
+   "id": "07-gobierno-y-seguridad-te67",
    "type": "text",
    "x": 106,
    "y": 836,
@@ -2423,12 +2423,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1697929259,
+   "seed": 1163786597,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false,
    "text": "Secretos: de Azure Key Vault al job, sin pasar por el código",
@@ -2442,7 +2442,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "07-gobierno-y-seguridad-card1238",
+   "id": "07-gobierno-y-seguridad-card68",
    "type": "rectangle",
    "x": 70,
    "y": 920,
@@ -2461,22 +2461,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2029835269,
+   "seed": 1118075755,
    "version": 2,
-   "versionNonce": 1735449067,
+   "versionNonce": 1009494949,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "07-gobierno-y-seguridad-ar1256",
+     "id": "07-gobierno-y-seguridad-ar86",
      "type": "arrow"
     }
    ],
-   "updated": 1795905088225,
+   "updated": 1795943898738,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-re1240",
+   "id": "07-gobierno-y-seguridad-re70",
    "type": "rectangle",
    "x": 84.96,
    "y": 938.8,
@@ -2495,17 +2495,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1089346251,
+   "seed": 75728069,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1241",
+   "id": "07-gobierno-y-seguridad-el71",
    "type": "ellipse",
    "x": 88.8,
    "y": 941.68,
@@ -2522,17 +2522,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 548277093,
+   "seed": 452449803,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1242",
+   "id": "07-gobierno-y-seguridad-el72",
    "type": "ellipse",
    "x": 93.6,
    "y": 941.68,
@@ -2549,17 +2549,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 295078251,
+   "seed": 295740453,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1243",
+   "id": "07-gobierno-y-seguridad-el73",
    "type": "ellipse",
    "x": 98.4,
    "y": 941.68,
@@ -2576,17 +2576,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1610700485,
+   "seed": 1363598507,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088215,
+   "updated": 1795943898716,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1244",
+   "id": "07-gobierno-y-seguridad-te74",
    "type": "text",
    "x": 89.76,
    "y": 950.32,
@@ -2603,12 +2603,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 477635595,
+   "seed": 1889720197,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false,
    "text": ">_",
@@ -2622,11 +2622,11 @@
    "lineHeight": 1.2
   },
   {
-   "id": "07-gobierno-y-seguridad-te1245",
+   "id": "07-gobierno-y-seguridad-te75",
    "type": "text",
    "x": 144,
    "y": 934,
-   "width": 84.130859375,
+   "width": 85.56640625,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2639,26 +2639,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 563361317,
+   "seed": 20713291,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false,
-   "text": "deploy.sh",
+   "text": "Terraform",
    "fontSize": 20,
    "fontFamily": 2,
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 17,
    "containerId": null,
-   "originalText": "deploy.sh",
+   "originalText": "Terraform",
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1246",
+   "id": "07-gobierno-y-seguridad-te76",
    "type": "text",
    "x": 144,
    "y": 965,
@@ -2675,12 +2675,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 428698283,
+   "seed": 1271373541,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false,
    "text": "genera secretos aleatorios\ny los guarda en Key Vault",
@@ -2694,7 +2694,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-card1247",
+   "id": "07-gobierno-y-seguridad-card77",
    "type": "rectangle",
    "x": 530,
    "y": 920,
@@ -2713,26 +2713,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 542386565,
+   "seed": 1831988715,
    "version": 3,
-   "versionNonce": 275618603,
+   "versionNonce": 1305921125,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "07-gobierno-y-seguridad-ar1256",
+     "id": "07-gobierno-y-seguridad-ar86",
      "type": "arrow"
     },
     {
-     "id": "07-gobierno-y-seguridad-ar1265",
+     "id": "07-gobierno-y-seguridad-ar95",
      "type": "arrow"
     }
    ],
-   "updated": 1795905088225,
+   "updated": 1795943898738,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1249",
+   "id": "07-gobierno-y-seguridad-el79",
    "type": "ellipse",
    "x": 545.92,
    "y": 948.4,
@@ -2749,17 +2749,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1568726347,
+   "seed": 698120773,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1250",
+   "id": "07-gobierno-y-seguridad-el80",
    "type": "ellipse",
    "x": 550.72,
    "y": 954.16,
@@ -2776,17 +2776,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1568583909,
+   "seed": 674429067,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1251",
+   "id": "07-gobierno-y-seguridad-li81",
    "type": "line",
    "x": 565.12,
    "y": 958,
@@ -2803,12 +2803,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1135410155,
+   "seed": 1660873125,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false,
    "points": [
@@ -2828,7 +2828,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-li1252",
+   "id": "07-gobierno-y-seguridad-li82",
    "type": "line",
    "x": 582.4,
    "y": 958,
@@ -2845,12 +2845,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1453411397,
+   "seed": 2147069739,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false,
    "points": [
@@ -2870,7 +2870,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-li1253",
+   "id": "07-gobierno-y-seguridad-li83",
    "type": "line",
    "x": 576.64,
    "y": 958,
@@ -2887,12 +2887,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1478248075,
+   "seed": 1495035141,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898717,
    "link": null,
    "locked": false,
    "points": [
@@ -2912,7 +2912,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-te1254",
+   "id": "07-gobierno-y-seguridad-te84",
    "type": "text",
    "x": 604,
    "y": 934,
@@ -2929,12 +2929,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2073656229,
+   "seed": 653300171,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898718,
    "link": null,
    "locked": false,
    "text": "Azure Key Vault",
@@ -2948,7 +2948,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1255",
+   "id": "07-gobierno-y-seguridad-te85",
    "type": "text",
    "x": 604,
    "y": 965,
@@ -2965,12 +2965,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1099513131,
+   "seed": 1802667109,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898721,
    "link": null,
    "locked": false,
    "text": "pg-core-dsn · api-base-url\ncobranzas-* · bureau-api-key\neventhub-connection-string",
@@ -2984,7 +2984,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-ar1256",
+   "id": "07-gobierno-y-seguridad-ar86",
    "type": "arrow",
    "x": 498,
    "y": 995,
@@ -3001,12 +3001,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1687469829,
+   "seed": 506601579,
    "version": 3,
-   "versionNonce": 672288325,
+   "versionNonce": 779226411,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088225,
+   "updated": 1795943898738,
    "link": null,
    "locked": false,
    "points": [
@@ -3021,12 +3021,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1238",
+    "elementId": "07-gobierno-y-seguridad-card68",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1247",
+    "elementId": "07-gobierno-y-seguridad-card77",
     "focus": 0,
     "gap": 8
    },
@@ -3034,7 +3034,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "07-gobierno-y-seguridad-card1257",
+   "id": "07-gobierno-y-seguridad-card87",
    "type": "rectangle",
    "x": 990,
    "y": 920,
@@ -3053,26 +3053,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1801347019,
+   "seed": 768520133,
    "version": 3,
-   "versionNonce": 2073758827,
+   "versionNonce": 34222373,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "07-gobierno-y-seguridad-ar1265",
+     "id": "07-gobierno-y-seguridad-ar95",
      "type": "arrow"
     },
     {
-     "id": "07-gobierno-y-seguridad-ar1272",
+     "id": "07-gobierno-y-seguridad-ar102",
      "type": "arrow"
     }
    ],
-   "updated": 1795905088225,
+   "updated": 1795943898738,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1259",
+   "id": "07-gobierno-y-seguridad-li89",
    "type": "line",
    "x": 1017.44,
    "y": 957.04,
@@ -3091,12 +3091,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1209046629,
+   "seed": 1602804491,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088216,
+   "updated": 1795943898722,
    "link": null,
    "locked": false,
    "points": [
@@ -3128,7 +3128,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-re1260",
+   "id": "07-gobierno-y-seguridad-re90",
    "type": "rectangle",
    "x": 1010.72,
    "y": 955.12,
@@ -3147,17 +3147,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1874210411,
+   "seed": 1582198565,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1261",
+   "id": "07-gobierno-y-seguridad-el91",
    "type": "ellipse",
    "x": 1025.12,
    "y": 961.84,
@@ -3174,17 +3174,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 819626437,
+   "seed": 1198473643,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1262",
+   "id": "07-gobierno-y-seguridad-li92",
    "type": "line",
    "x": 1028,
    "y": 966.64,
@@ -3201,12 +3201,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1096493323,
+   "seed": 459227781,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false,
    "points": [
@@ -3226,7 +3226,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-te1263",
+   "id": "07-gobierno-y-seguridad-te93",
    "type": "text",
    "x": 1064,
    "y": 934,
@@ -3243,12 +3243,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1947205925,
+   "seed": 1058001995,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false,
    "text": "Secret scope",
@@ -3262,7 +3262,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1264",
+   "id": "07-gobierno-y-seguridad-te94",
    "type": "text",
    "x": 1064,
    "y": 965,
@@ -3279,12 +3279,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 365416363,
+   "seed": 1505667557,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false,
    "text": "andes-credito\n(respaldado por Key Vault)",
@@ -3298,7 +3298,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-ar1265",
+   "id": "07-gobierno-y-seguridad-ar95",
    "type": "arrow",
    "x": 958,
    "y": 995,
@@ -3315,12 +3315,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1730057349,
+   "seed": 642061035,
    "version": 3,
-   "versionNonce": 724386053,
+   "versionNonce": 883621483,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088225,
+   "updated": 1795943898738,
    "link": null,
    "locked": false,
    "points": [
@@ -3335,12 +3335,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1247",
+    "elementId": "07-gobierno-y-seguridad-card77",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1257",
+    "elementId": "07-gobierno-y-seguridad-card87",
     "focus": 0,
     "gap": 8
    },
@@ -3348,7 +3348,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "07-gobierno-y-seguridad-card1266",
+   "id": "07-gobierno-y-seguridad-card96",
    "type": "rectangle",
    "x": 1450,
    "y": 920,
@@ -3367,26 +3367,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 254190155,
+   "seed": 444212549,
    "version": 3,
-   "versionNonce": 2022518187,
+   "versionNonce": 1861348325,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "07-gobierno-y-seguridad-ar1272",
+     "id": "07-gobierno-y-seguridad-ar102",
      "type": "arrow"
     },
     {
-     "id": "07-gobierno-y-seguridad-ar1282",
+     "id": "07-gobierno-y-seguridad-ar112",
      "type": "arrow"
     }
    ],
-   "updated": 1795905088225,
+   "updated": 1795943898739,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1268",
+   "id": "07-gobierno-y-seguridad-li98",
    "type": "line",
    "x": 1508.1394365808628,
    "y": 954.7499085850694,
@@ -3403,12 +3403,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1438890981,
+   "seed": 2107211147,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false,
    "points": [
@@ -3552,7 +3552,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-el1269",
+   "id": "07-gobierno-y-seguridad-el99",
    "type": "ellipse",
    "x": 1481.1456,
    "y": 951.1456,
@@ -3569,17 +3569,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 642916587,
+   "seed": 1626289317,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898722,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1270",
+   "id": "07-gobierno-y-seguridad-te100",
    "type": "text",
    "x": 1524,
    "y": 934,
@@ -3596,12 +3596,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 940373829,
+   "seed": 1346868267,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false,
    "text": "Jobs y pipeline",
@@ -3615,7 +3615,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1271",
+   "id": "07-gobierno-y-seguridad-te101",
    "type": "text",
    "x": 1524,
    "y": 965,
@@ -3632,12 +3632,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1423231883,
+   "seed": 1758156805,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false,
    "text": "dbutils.secrets.get(…)\nen local: variables de entorno",
@@ -3651,7 +3651,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-ar1272",
+   "id": "07-gobierno-y-seguridad-ar102",
    "type": "arrow",
    "x": 1418,
    "y": 995,
@@ -3668,12 +3668,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 676841125,
+   "seed": 1580848843,
    "version": 3,
-   "versionNonce": 1757053893,
+   "versionNonce": 533241771,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088225,
+   "updated": 1795943898738,
    "link": null,
    "locked": false,
    "points": [
@@ -3688,12 +3688,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1257",
+    "elementId": "07-gobierno-y-seguridad-card87",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1266",
+    "elementId": "07-gobierno-y-seguridad-card96",
     "focus": 0,
     "gap": 8
    },
@@ -3701,7 +3701,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "07-gobierno-y-seguridad-card1273",
+   "id": "07-gobierno-y-seguridad-card103",
    "type": "rectangle",
    "x": 1910,
    "y": 920,
@@ -3720,22 +3720,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2129207851,
+   "seed": 470552421,
    "version": 2,
-   "versionNonce": 1838170187,
+   "versionNonce": 1811228485,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "07-gobierno-y-seguridad-ar1282",
+     "id": "07-gobierno-y-seguridad-ar112",
      "type": "arrow"
     }
    ],
-   "updated": 1795905088225,
+   "updated": 1795943898739,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-li1275",
+   "id": "07-gobierno-y-seguridad-li105",
    "type": "line",
    "x": 1938.4,
    "y": 941.2,
@@ -3752,12 +3752,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 424782341,
+   "seed": 101369195,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false,
    "points": [
@@ -3777,7 +3777,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-li1276",
+   "id": "07-gobierno-y-seguridad-li106",
    "type": "line",
    "x": 1938.4,
    "y": 963.76,
@@ -3796,12 +3796,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 494511307,
+   "seed": 1224661701,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false,
    "points": [
@@ -3825,7 +3825,7 @@
    "endArrowhead": null
   },
   {
-   "id": "07-gobierno-y-seguridad-el1277",
+   "id": "07-gobierno-y-seguridad-el107",
    "type": "ellipse",
    "x": 1933.6,
    "y": 936.4,
@@ -3842,17 +3842,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1274552677,
+   "seed": 1862590475,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1278",
+   "id": "07-gobierno-y-seguridad-el108",
    "type": "ellipse",
    "x": 1933.6,
    "y": 970,
@@ -3869,17 +3869,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 673239915,
+   "seed": 406927909,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-el1279",
+   "id": "07-gobierno-y-seguridad-el109",
    "type": "ellipse",
    "x": 1952.8,
    "y": 942.64,
@@ -3896,17 +3896,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 93891781,
+   "seed": 1931650731,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false
   },
   {
-   "id": "07-gobierno-y-seguridad-te1280",
+   "id": "07-gobierno-y-seguridad-te110",
    "type": "text",
    "x": 1984,
    "y": 934,
@@ -3923,12 +3923,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1059663371,
+   "seed": 1119923589,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088217,
+   "updated": 1795943898723,
    "link": null,
    "locked": false,
    "text": "CI/CD",
@@ -3942,7 +3942,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1281",
+   "id": "07-gobierno-y-seguridad-te111",
    "type": "text",
    "x": 1984,
    "y": 965,
@@ -3959,12 +3959,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 97569829,
+   "seed": 1225693515,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088218,
+   "updated": 1795943898724,
    "link": null,
    "locked": false,
    "text": "service principal OAuth\nsecrets de GitHub",
@@ -3978,7 +3978,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-ar1282",
+   "id": "07-gobierno-y-seguridad-ar112",
    "type": "arrow",
    "x": 1878,
    "y": 995,
@@ -3995,12 +3995,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 361575595,
+   "seed": 129676517,
    "version": 3,
-   "versionNonce": 73799301,
+   "versionNonce": 576647403,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088225,
+   "updated": 1795943898739,
    "link": null,
    "locked": false,
    "points": [
@@ -4015,12 +4015,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1266",
+    "elementId": "07-gobierno-y-seguridad-card96",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "07-gobierno-y-seguridad-card1273",
+    "elementId": "07-gobierno-y-seguridad-card103",
     "focus": 0,
     "gap": 8
    },
@@ -4028,7 +4028,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "07-gobierno-y-seguridad-te1283",
+   "id": "07-gobierno-y-seguridad-te113",
    "type": "text",
    "x": 70,
    "y": 1110,
@@ -4045,12 +4045,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1015938949,
+   "seed": 1847801835,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088218,
+   "updated": 1795943898724,
    "link": null,
    "locked": false,
    "text": "CI bloquea el PR si encuentra connection strings, SharedAccessKey o tokens dapi… en el repo. .env está en .gitignore.",
@@ -4064,7 +4064,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "07-gobierno-y-seguridad-te1284",
+   "id": "07-gobierno-y-seguridad-te114",
    "type": "text",
    "x": 40,
    "y": 1250,
@@ -4081,12 +4081,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 452421451,
+   "seed": 1656541253,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088218,
+   "updated": 1795943898724,
    "link": null,
    "locked": false,
    "text": "AndesCrédito · Mauricio Nahuel García · github.com/MauricioGarcia98/Andes-credito",
@@ -4100,7 +4100,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "Skfs4f_wjLQPc98vrAN2H",
+   "id": "YAf-9VSlue0Cfn9kTNuBu",
    "type": "text",
    "x": 359.23828125,
    "y": 209.95,
@@ -4117,12 +4117,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1074644709,
+   "seed": 1349190283,
    "version": 2,
-   "versionNonce": 1707230699,
+   "versionNonce": 27557797,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088218,
+   "updated": 1795943898725,
    "link": null,
    "locked": false,
    "text": "data_engineers",
@@ -4131,12 +4131,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1179",
+   "containerId": "07-gobierno-y-seguridad-re9",
    "originalText": "data_engineers",
    "lineHeight": 1.15
   },
   {
-   "id": "BirTaoY7mBqkgTlzW0zU7",
+   "id": "udLrNlDRQ_1UQdwdTSDVk",
    "type": "text",
    "x": 581.9140625,
    "y": 209.95,
@@ -4153,12 +4153,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 48079429,
+   "seed": 950040875,
    "version": 2,
-   "versionNonce": 1559777419,
+   "versionNonce": 2057257733,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088219,
+   "updated": 1795943898726,
    "link": null,
    "locked": false,
    "text": "riesgo_analistas",
@@ -4167,12 +4167,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1180",
+   "containerId": "07-gobierno-y-seguridad-re10",
    "originalText": "riesgo_analistas",
    "lineHeight": 1.15
   },
   {
-   "id": "ZswRXAv1AhW11BwqjmAj5",
+   "id": "0z_CTJbCLAR7NPbCAInva",
    "type": "text",
    "x": 794.46240234375,
    "y": 209.95,
@@ -4189,12 +4189,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1239093669,
+   "seed": 1949178827,
    "version": 2,
-   "versionNonce": 575932203,
+   "versionNonce": 1110088293,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088219,
+   "updated": 1795943898727,
    "link": null,
    "locked": false,
    "text": "cobranzas_gestores",
@@ -4203,12 +4203,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1181",
+   "containerId": "07-gobierno-y-seguridad-re11",
    "originalText": "cobranzas_gestores",
    "lineHeight": 1.15
   },
   {
-   "id": "IBiZRhC6mqbJpQ4PHbf94",
+   "id": "Q2g3BqBjYi6fCT-TZkNg2",
    "type": "text",
    "x": 1053.71044921875,
    "y": 209.95,
@@ -4225,12 +4225,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1647547653,
+   "seed": 1060006507,
    "version": 2,
-   "versionNonce": 1010821579,
+   "versionNonce": 1628702149,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088220,
+   "updated": 1795943898727,
    "link": null,
    "locked": false,
    "text": "directorio",
@@ -4239,12 +4239,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1182",
+   "containerId": "07-gobierno-y-seguridad-re12",
    "originalText": "directorio",
    "lineHeight": 1.15
   },
   {
-   "id": "AvuTNg2rESnEzXz5ydi2E",
+   "id": "sHuaR8sxK0lx2obQIymn8",
    "type": "text",
    "x": 133.731689453125,
    "y": 291.375,
@@ -4261,12 +4261,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 392473701,
+   "seed": 1852564747,
    "version": 2,
-   "versionNonce": 2144761963,
+   "versionNonce": 1786316069,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088220,
+   "updated": 1795943898727,
    "link": null,
    "locked": false,
    "text": "raw / bronze",
@@ -4275,12 +4275,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1183",
+   "containerId": "07-gobierno-y-seguridad-re13",
    "originalText": "raw / bronze",
    "lineHeight": 1.15
   },
   {
-   "id": "GB1oeGxqQOT3dj8RCLso9",
+   "id": "_QqdDk1YyGLHyFsJdPE20",
    "type": "text",
    "x": 400.42578125,
    "y": 289.8,
@@ -4297,12 +4297,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1765529541,
+   "seed": 1499532203,
    "version": 2,
-   "versionNonce": 987902731,
+   "versionNonce": 835131525,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088220,
+   "updated": 1795943898728,
    "link": null,
    "locked": false,
    "text": "✓",
@@ -4311,12 +4311,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1184",
+   "containerId": "07-gobierno-y-seguridad-re14",
    "originalText": "✓",
    "lineHeight": 1.15
   },
   {
-   "id": "LIgL_wvkcyDXgrwDe0FBS",
+   "id": "YN3JQ4wXuBL57HDTEzhTn",
    "type": "text",
    "x": 626,
    "y": 291.525,
@@ -4333,12 +4333,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 30840613,
+   "seed": 70803019,
    "version": 2,
-   "versionNonce": 501062059,
+   "versionNonce": 1086046181,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088220,
+   "updated": 1795943898729,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4347,12 +4347,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1185",
+   "containerId": "07-gobierno-y-seguridad-re15",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "lCet4zYBasA1FmbZWzyqo",
+   "id": "gVwP1dGpkfVNQORlJ9tkn",
    "type": "text",
    "x": 851,
    "y": 291.525,
@@ -4369,12 +4369,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1805806213,
+   "seed": 164388075,
    "version": 2,
-   "versionNonce": 1710435403,
+   "versionNonce": 224688965,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088220,
+   "updated": 1795943898729,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4383,12 +4383,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1186",
+   "containerId": "07-gobierno-y-seguridad-re16",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "D76x6EG3JMb0wfIgNv0cH",
+   "id": "bs64K4V7ewn5wv0kJ3kXn",
    "type": "text",
    "x": 1076,
    "y": 291.525,
@@ -4405,12 +4405,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 123523557,
+   "seed": 1168607115,
    "version": 2,
-   "versionNonce": 1191013099,
+   "versionNonce": 1881066149,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898729,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4419,12 +4419,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1187",
+   "containerId": "07-gobierno-y-seguridad-re17",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "AUqBEJmJkcxVAGxdjck4X",
+   "id": "QHCGKIzW3PvNMc5xzlj3c",
    "type": "text",
    "x": 141.25,
    "y": 401.375,
@@ -4441,12 +4441,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1108561221,
+   "seed": 1040473643,
    "version": 2,
-   "versionNonce": 361158027,
+   "versionNonce": 1503145477,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898730,
    "link": null,
    "locked": false,
    "text": "silver (PII)",
@@ -4455,12 +4455,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1188",
+   "containerId": "07-gobierno-y-seguridad-re18",
    "originalText": "silver (PII)",
    "lineHeight": 1.15
   },
   {
-   "id": "uzkX8-d4A0OLu6sieqRse",
+   "id": "vP7irxEr8Hc2TMoticyZT",
    "type": "text",
    "x": 400.42578125,
    "y": 399.8,
@@ -4477,12 +4477,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 186866853,
+   "seed": 1305305291,
    "version": 2,
-   "versionNonce": 818539563,
+   "versionNonce": 1221469541,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898730,
    "link": null,
    "locked": false,
    "text": "✓",
@@ -4491,12 +4491,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1189",
+   "containerId": "07-gobierno-y-seguridad-re19",
    "originalText": "✓",
    "lineHeight": 1.15
   },
   {
-   "id": "J8G1WV5Yq-MRWPNms38PI",
+   "id": "J4bZpO94I0dK8oRDlkZoL",
    "type": "text",
    "x": 626,
    "y": 401.525,
@@ -4513,12 +4513,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 171606021,
+   "seed": 245174123,
    "version": 2,
-   "versionNonce": 749809355,
+   "versionNonce": 17707205,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898730,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4527,12 +4527,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1190",
+   "containerId": "07-gobierno-y-seguridad-re20",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "_j2O00pxCh9OzB6WIOW8A",
+   "id": "KA0zIWACDcw-4LT6I5GIG",
    "type": "text",
    "x": 851,
    "y": 401.525,
@@ -4549,12 +4549,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 357971813,
+   "seed": 46000651,
    "version": 2,
-   "versionNonce": 1003953515,
+   "versionNonce": 2146816037,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898731,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4563,12 +4563,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1191",
+   "containerId": "07-gobierno-y-seguridad-re21",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "-BoxWmxesblTK06FNteY7",
+   "id": "EaPKrg-dOQjWS6frZpDoj",
    "type": "text",
    "x": 1076,
    "y": 401.525,
@@ -4585,12 +4585,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1724121797,
+   "seed": 2133487787,
    "version": 2,
-   "versionNonce": 1501968395,
+   "versionNonce": 863142789,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898731,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4599,12 +4599,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1192",
+   "containerId": "07-gobierno-y-seguridad-re22",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "d_TfpjF7CsmUCNSCaD0vo",
+   "id": "2s1XbD5GywlLe_pHOc7rj",
    "type": "text",
    "x": 160.8203125,
    "y": 511.375,
@@ -4621,12 +4621,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 320954917,
+   "seed": 1435312971,
    "version": 2,
-   "versionNonce": 867761835,
+   "versionNonce": 1874971365,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088221,
+   "updated": 1795943898731,
    "link": null,
    "locked": false,
    "text": "gold",
@@ -4635,12 +4635,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1193",
+   "containerId": "07-gobierno-y-seguridad-re23",
    "originalText": "gold",
    "lineHeight": 1.15
   },
   {
-   "id": "oFRS2MZ98TUG4G3E2St87",
+   "id": "DHoZRc0tBqI_a-7Zbn7ur",
    "type": "text",
    "x": 400.42578125,
    "y": 509.8,
@@ -4657,12 +4657,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1062983045,
+   "seed": 1044414955,
    "version": 2,
-   "versionNonce": 1427763531,
+   "versionNonce": 628172357,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088222,
+   "updated": 1795943898731,
    "link": null,
    "locked": false,
    "text": "✓",
@@ -4671,12 +4671,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1194",
+   "containerId": "07-gobierno-y-seguridad-re24",
    "originalText": "✓",
    "lineHeight": 1.15
   },
   {
-   "id": "vvPFiF5EZTtdnYuprCmDE",
+   "id": "FLiOPxJaqk2YUJO1hSRGe",
    "type": "text",
    "x": 625.42578125,
    "y": 509.8,
@@ -4693,12 +4693,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 380689637,
+   "seed": 38734987,
    "version": 2,
-   "versionNonce": 251891691,
+   "versionNonce": 1465783717,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088222,
+   "updated": 1795943898731,
    "link": null,
    "locked": false,
    "text": "✓",
@@ -4707,12 +4707,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1195",
+   "containerId": "07-gobierno-y-seguridad-re25",
    "originalText": "✓",
    "lineHeight": 1.15
   },
   {
-   "id": "-OTvoVj2K4dH6FRYMH7K-",
+   "id": "okg8FSrVpgXbAiKHUtt3D",
    "type": "text",
    "x": 850.42578125,
    "y": 509.8,
@@ -4729,12 +4729,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 11401285,
+   "seed": 1702052651,
    "version": 2,
-   "versionNonce": 595614347,
+   "versionNonce": 1354111237,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088222,
+   "updated": 1795943898732,
    "link": null,
    "locked": false,
    "text": "✓",
@@ -4743,12 +4743,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1196",
+   "containerId": "07-gobierno-y-seguridad-re26",
    "originalText": "✓",
    "lineHeight": 1.15
   },
   {
-   "id": "CMHgYmGHmaB6lTA_3qFY5",
+   "id": "uaKLi3QAusaotA0gR1_8_",
    "type": "text",
    "x": 1040.59912109375,
    "y": 504.05,
@@ -4765,12 +4765,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 389064613,
+   "seed": 1343727051,
    "version": 2,
-   "versionNonce": 793432363,
+   "versionNonce": 452374629,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088222,
+   "updated": 1795943898733,
    "link": null,
    "locked": false,
    "text": "mv · cosechas\nroll_rates",
@@ -4779,12 +4779,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 26,
-   "containerId": "07-gobierno-y-seguridad-re1197",
+   "containerId": "07-gobierno-y-seguridad-re27",
    "originalText": "mv · cosechas\nroll_rates",
    "lineHeight": 1.15
   },
   {
-   "id": "UqXk2GMIJPUMr5dhDP316",
+   "id": "A3_FWfS3oTFSZG2fdIOpt",
    "type": "text",
    "x": 162.90771484375,
    "y": 621.375,
@@ -4801,12 +4801,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1550215941,
+   "seed": 961983595,
    "version": 2,
-   "versionNonce": 1405973451,
+   "versionNonce": 871193541,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088222,
+   "updated": 1795943898734,
    "link": null,
    "locked": false,
    "text": "ops",
@@ -4815,12 +4815,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1198",
+   "containerId": "07-gobierno-y-seguridad-re28",
    "originalText": "ops",
    "lineHeight": 1.15
   },
   {
-   "id": "1bhkbBZ_b7FRAeoCYsOYQ",
+   "id": "5PlaIjYMDEFDHTR_lwqhk",
    "type": "text",
    "x": 400.42578125,
    "y": 619.8,
@@ -4837,12 +4837,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 818725477,
+   "seed": 1358622475,
    "version": 2,
-   "versionNonce": 555926123,
+   "versionNonce": 62364453,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088223,
+   "updated": 1795943898734,
    "link": null,
    "locked": false,
    "text": "✓",
@@ -4851,12 +4851,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "07-gobierno-y-seguridad-re1199",
+   "containerId": "07-gobierno-y-seguridad-re29",
    "originalText": "✓",
    "lineHeight": 1.15
   },
   {
-   "id": "WW4dkDaYccoTans4z8VPo",
+   "id": "BpFLkQyspZjLRYwafbnEv",
    "type": "text",
    "x": 597.08642578125,
    "y": 621.525,
@@ -4873,12 +4873,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 154217925,
+   "seed": 1769919915,
    "version": 2,
-   "versionNonce": 1075133707,
+   "versionNonce": 314764933,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088223,
+   "updated": 1795943898734,
    "link": null,
    "locked": false,
    "text": "prob_pago()",
@@ -4887,12 +4887,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1200",
+   "containerId": "07-gobierno-y-seguridad-re30",
    "originalText": "prob_pago()",
    "lineHeight": 1.15
   },
   {
-   "id": "5LwLXVcJJ4V5cC-rVfER-",
+   "id": "VCzZbgzridUXM_5h5MQOt",
    "type": "text",
    "x": 822.08642578125,
    "y": 621.525,
@@ -4909,12 +4909,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1689333029,
+   "seed": 571271243,
    "version": 2,
-   "versionNonce": 1545561003,
+   "versionNonce": 2144130533,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088223,
+   "updated": 1795943898735,
    "link": null,
    "locked": false,
    "text": "prob_pago()",
@@ -4923,12 +4923,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1201",
+   "containerId": "07-gobierno-y-seguridad-re31",
    "originalText": "prob_pago()",
    "lineHeight": 1.15
   },
   {
-   "id": "ESoFpv6VkR25fJpfbI8-M",
+   "id": "oCuvZizQfpeiD3ZyWSJ1y",
    "type": "text",
    "x": 1076,
    "y": 621.525,
@@ -4945,12 +4945,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 45760645,
+   "seed": 1350543083,
    "version": 2,
-   "versionNonce": 1298904651,
+   "versionNonce": 904057157,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088223,
+   "updated": 1795943898735,
    "link": null,
    "locked": false,
    "text": "—",
@@ -4959,12 +4959,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 11,
-   "containerId": "07-gobierno-y-seguridad-re1202",
+   "containerId": "07-gobierno-y-seguridad-re32",
    "originalText": "—",
    "lineHeight": 1.15
   },
   {
-   "id": "tl5Z1HlKYtZD0PKOCnUD_",
+   "id": "ed7VRw9CF375rr6wWvLIX",
    "type": "text",
    "x": 1386.1328125,
    "y": 521,
@@ -4981,12 +4981,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1493821413,
+   "seed": 727814539,
    "version": 2,
-   "versionNonce": 47494379,
+   "versionNonce": 1650614437,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088223,
+   "updated": 1795943898736,
    "link": null,
    "locked": false,
    "text": "***678",
@@ -4995,12 +4995,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1219",
+   "containerId": "07-gobierno-y-seguridad-re49",
    "originalText": "***678",
    "lineHeight": 1.2
   },
   {
-   "id": "uLuBcnmkUjU-9-jUNRW19",
+   "id": "bQVBFZhuVzO5pwiDLRsWR",
    "type": "text",
    "x": 1646.1328125,
    "y": 521,
@@ -5017,12 +5017,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1236116293,
+   "seed": 871180331,
    "version": 2,
-   "versionNonce": 736419723,
+   "versionNonce": 720962565,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898736,
    "link": null,
    "locked": false,
    "text": "***rez",
@@ -5031,12 +5031,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1220",
+   "containerId": "07-gobierno-y-seguridad-re50",
    "originalText": "***rez",
    "lineHeight": 1.2
   },
   {
-   "id": "6gUiYiVkDU83zYpxMdQVZ",
+   "id": "0Ad3fStx-JJXcXG5OGls-",
    "type": "text",
    "x": 1906.1328125,
    "y": 521,
@@ -5053,12 +5053,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 419623589,
+   "seed": 1611459275,
    "version": 2,
-   "versionNonce": 584496683,
+   "versionNonce": 597965669,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898736,
    "link": null,
    "locked": false,
    "text": "***com",
@@ -5067,12 +5067,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1221",
+   "containerId": "07-gobierno-y-seguridad-re51",
    "originalText": "***com",
    "lineHeight": 1.2
   },
   {
-   "id": "91ijvgPWCYC2VIkRkqu4K",
+   "id": "Eim_A4KLWYCO2r5kVkqCg",
    "type": "text",
    "x": 2166.1328125,
    "y": 521,
@@ -5089,12 +5089,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 599217669,
+   "seed": 73095531,
    "version": 2,
-   "versionNonce": 378845387,
+   "versionNonce": 78743237,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898737,
    "link": null,
    "locked": false,
    "text": "***321",
@@ -5103,12 +5103,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1222",
+   "containerId": "07-gobierno-y-seguridad-re52",
    "originalText": "***321",
    "lineHeight": 1.2
   },
   {
-   "id": "ix-B-nLGx8ZlUMcfScy1v",
+   "id": "jXJnzzSINpzh9gohGQjbY",
    "type": "text",
    "x": 1377.34375,
    "y": 691,
@@ -5125,12 +5125,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1422413157,
+   "seed": 2116219915,
    "version": 2,
-   "versionNonce": 1958307691,
+   "versionNonce": 549348901,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898737,
    "link": null,
    "locked": false,
    "text": "31245678",
@@ -5139,12 +5139,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1226",
+   "containerId": "07-gobierno-y-seguridad-re56",
    "originalText": "31245678",
    "lineHeight": 1.2
   },
   {
-   "id": "0GMpr1Fvec-EaSXXcBdxS",
+   "id": "T0BuYfjeVqi9iULjkoaXl",
    "type": "text",
    "x": 1632.94921875,
    "y": 691,
@@ -5161,12 +5161,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1535334597,
+   "seed": 492714667,
    "version": 2,
-   "versionNonce": 328155659,
+   "versionNonce": 448289157,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898737,
    "link": null,
    "locked": false,
    "text": "Ana Pérez",
@@ -5175,12 +5175,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1227",
+   "containerId": "07-gobierno-y-seguridad-re57",
    "originalText": "Ana Pérez",
    "lineHeight": 1.2
   },
   {
-   "id": "TtmXTO5jD-Uww3ZgWc16h",
+   "id": "CHR8XmQSvhv-Bs4drvZ4W",
    "type": "text",
    "x": 1853.3984375,
    "y": 691,
@@ -5197,12 +5197,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 562427941,
+   "seed": 1320660299,
    "version": 2,
-   "versionNonce": 470861995,
+   "versionNonce": 1541202149,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898738,
    "link": null,
    "locked": false,
    "text": "ana.perez@mail.com",
@@ -5211,12 +5211,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1228",
+   "containerId": "07-gobierno-y-seguridad-re58",
    "originalText": "ana.perez@mail.com",
    "lineHeight": 1.2
   },
   {
-   "id": "i1oBkHDcVGYxsxGut2UeX",
+   "id": "8zSXvOzVAYym8cDbBcNIu",
    "type": "text",
    "x": 2113.3984375,
    "y": 691,
@@ -5233,12 +5233,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 12430213,
+   "seed": 92916715,
    "version": 2,
-   "versionNonce": 870873931,
+   "versionNonce": 1236892741,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795905088224,
+   "updated": 1795943898738,
    "link": null,
    "locked": false,
    "text": "+54 9 11 4567-4321",
@@ -5247,7 +5247,7 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 14,
-   "containerId": "07-gobierno-y-seguridad-re1229",
+   "containerId": "07-gobierno-y-seguridad-re59",
    "originalText": "+54 9 11 4567-4321",
    "lineHeight": 1.2
   }

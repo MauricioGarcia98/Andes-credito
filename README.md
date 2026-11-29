@@ -1,6 +1,6 @@
 # AndesCrédito: plataforma de datos de una fintech de microcréditos
 
-**Azure · Databricks (Unity Catalog, Lakeflow Declarative Pipelines, Metric Views, Genie) · Postgres · Event Hubs · FastAPI · CI/CD con DABs + GitHub Actions**
+**Azure · Databricks (Unity Catalog, Lakeflow Declarative Pipelines, Metric Views, Genie) · Postgres · Event Hubs · FastAPI · Terraform · CI/CD con DABs + GitHub Actions**
 
 > Proyecto de portfolio de **Mauricio Nahuel García** ([MauricioGarcia98](https://github.com/MauricioGarcia98)).
 > La empresa es inventada. Los problemas, las fuentes y las fallas son los que pasan en producción.
@@ -204,7 +204,7 @@ make test                                # unitarios + SQL con Spark local + int
 python scripts/local_lakehouse.py        # el SQL del pipeline con Spark local → gráfico de hallazgos
 ```
 
-En la nube: Neon (core) → Azure (`infra/azure/deploy.sh`: Event Hubs, App Service, Key Vault, Databricks,
+En la nube: Neon (core) → Azure con Terraform (`infra/terraform/`: Event Hubs, App Service, Key Vault, Databricks,
 presupuesto) → `databricks bundle deploy -t dev` → `databricks bundle run andes_credito_bootstrap -t dev`.
 
 ---

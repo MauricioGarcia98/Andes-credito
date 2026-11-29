@@ -34,6 +34,16 @@ jobs:
       - name: Build del wheel
         run: uv build --wheel
 
+  terraform:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with: { terraform_version: "1.9.8" }
+      - name: Formato y validación de Terraform (sin conectarse a Azure)
+        working-directory: infra/terraform
+        run: terraform fmt -check && terraform init -backend=false -input=false && terraform validate
+
   bundle-validate:
     runs-on: ubuntu-latest
     needs: test

@@ -551,7 +551,7 @@ def gobierno():
     d.text(1290, 740, "datos simulados (Faker) · la identidad del job del buró está en pii_readers", 15, C["muted"])
 
     d.zone(40, 820, 2320, 400, "Secretos: de Azure Key Vault al job, sin pasar por el código", "yellow", "key")
-    cards = [("deploy.sh", "genera secretos aleatorios\ny los guarda en Key Vault", "terminal", "gray"),
+    cards = [("Terraform", "genera secretos aleatorios\ny los guarda en Key Vault", "terminal", "gray"),
              ("Azure Key Vault", "pg-core-dsn · api-base-url\ncobranzas-* · bureau-api-key\neventhub-connection-string", "key", "yellow"),
              ("Secret scope", "andes-credito\n(respaldado por Key Vault)", "lock", "red"),
              ("Jobs y pipeline", "dbutils.secrets.get(…)\nen local: variables de entorno", "gear", "gray"),
@@ -801,7 +801,7 @@ def plataforma_azure():
     d.arrow(start=repo, end=ci, stroke=C["gray"])
 
     # Azure
-    d.zone(480, 180, 1180, 1060, "Azure · suscripción", "blue", "cloud", "todo lo crea infra/azure/deploy.sh (idempotente)")
+    d.zone(480, 180, 1180, 1060, "Azure · suscripción", "blue", "cloud", "todo lo crea Terraform (infra/terraform) · estado en un storage aparte")
     entra = d.card(500, 260, 360, 130, "Entra ID", "app gh-andes-credito (OIDC)\n+ usuario temporal de capturas\n(se borra con down)", "violet", "person")
     d.rect(880, 250, 760, 970, C["blue"], "#ffffff", sw=2, dashed=True, rough=0)
     d.text(900, 262, "rg-andescredito", 22, C["blue"], HAND)
@@ -910,7 +910,7 @@ def up_down():
                 ".github/workflows/plataforma.yml · los mismos datos cada vez (escenario revelado + misma fecha de corte)")
     pasos = [("1", "Neon", "crea el proyecto del core\n(API de Neon)", "green", "db"),
              ("2", "Core", "16 meses de historia\nmisma semilla → mismos datos", "green", "terminal"),
-             ("3", "Azure", "RG, Event Hubs, App Service,\nKey Vault, storage, Databricks", "blue", "cloud"),
+             ("3", "Terraform", "RG, Event Hubs, App Service,\nKey Vault, storage, Databricks", "blue", "cloud"),
              ("4", "API", "zip deploy al App Service\n+ health check", "cyan", "api"),
              ("5", "Databricks", "warehouse, storage credential,\ncatálogo, secretos, grupos", "red", "databricks"),
              ("6", "Bundle", "pipeline, jobs, dashboard,\nalertas + backfill al Volume", "red", "layers"),
@@ -934,7 +934,7 @@ def up_down():
     d.zone(40, 760, 1160, 380, "down", "red", "warning", "≈ 15 minutos · el orden importa")
     downs = [("Unity Catalog", "DROP CATALOG, external location y\ncredencial (viven en la cuenta)", "red", "layers"),
              ("Usuario de capturas", "se borra de Entra ID", "violet", "person"),
-             ("Resource group", "borra todo Azure + purga Key Vault\npara poder recrear con el mismo nombre", "blue", "cloud"),
+             ("terraform destroy", "borra todo Azure, purga Key Vault\ny el storage del estado", "blue", "cloud"),
              ("Neon", "borra el proyecto y los datos", "green", "db")]
     prev = None
     for i, (t, b, th, ic) in enumerate(downs):
@@ -981,8 +981,10 @@ def por_que():
          "Igual, con certificación de métricas."),
         ("Genie", "violet", "preguntas en lenguaje natural", "Instrucciones, ejemplos y benchmarks\nversionados en el repo y evaluados en CI.",
          "Un chatbot con LLM + SQL a mano: sin\ngobierno ni permisos de UC.", "Más benchmarks y monitoreo\nde respuestas."),
+        ("Terraform", "violet", "infraestructura de Azure", "Declarativo: crea, ajusta y borra exactamente\nlo que está en el código; plan antes de aplicar.",
+         "Scripts bash con az CLI: había que programar\na mano la idempotencia y el borrado.", "Módulos por entorno y estado con\nbloqueo por equipo."),
         ("Declarative Automation Bundles", "red", "Databricks como código", "Jobs, pipeline, dashboard y alertas en\nYAML; dev y prod con el mismo código.",
-         "Terraform: más verboso para objetos\nde Databricks.", "Terraform para Azure + bundles\npara Databricks."),
+         "Terraform también para Databricks: más\nverboso para jobs y pipelines.", "Igual: Terraform para la nube,\nbundles para Databricks."),
         ("GitHub Actions + OIDC", "gray", "CI/CD y up/down", "Sin contraseñas: GitHub firma un token\nque Azure acepta solo para este repo.",
          "Service principal con secreto: hay que\nrotarlo y se puede filtrar.", "Igual; environments con\naprobación por equipo."),
         ("Playwright + Excalidraw", "pink", "capturas y diagramas", "Capturas reproducibles desde código;\ndiagramas editables y versionados.",

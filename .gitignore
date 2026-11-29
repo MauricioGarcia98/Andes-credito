@@ -15,3 +15,5 @@ derby.log
 scripts/diagrams/build/
 node_modules/
 infra/azure/.outputs.env
+infra/terraform/.terraform/
+*.tfstate*

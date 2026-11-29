@@ -69,6 +69,25 @@ En el repo → **Settings → Environments → New environment** → `azure`. De
 Las capturas quedan en [`docs/capturas/azure/`](capturas/azure/) y las respuestas de Genie en
 `docs/casos/genie_respuestas/azure/`, commiteadas por el propio workflow.
 
+## Terraform: qué hace y cómo leerlo
+
+La infraestructura de Azure está en [`infra/terraform/`](../infra/terraform/):
+
+| Archivo | Qué tiene |
+|---|---|
+| `versions.tf` | versión de Terraform y de los providers (azurerm, random) y cómo se autentica (OIDC en GitHub, `az login` en local) |
+| `backend.tf` | dónde guarda el estado: un blob en un storage de Azure aparte (`rg-andescredito-tfstate`) |
+| `variables.tf` | lo configurable: prefijo, región, DSN de Neon (sensible), SKU de Databricks, presupuesto |
+| `main.tf` | los recursos: resource group, Event Hubs, App Service, Key Vault y secretos, storage ADLS Gen2, Access Connector con su rol, workspace de Databricks y presupuesto |
+| `outputs.tf` | nombres y URLs que usan los pasos siguientes (ningún secreto) |
+| `tf.sh` | envoltorio: crea el storage del estado si falta, `init`, `plan`/`apply`/`destroy`, y exporta las salidas |
+
+Cómo funciona en cada `up`: `tf.sh apply` hace `terraform init` contra el estado remoto, compara el código con lo que
+existe en Azure y crea o ajusta solo la diferencia. En `down`, `tf.sh destroy` borra todo lo que figura en el
+estado y después borra el propio storage del estado.
+
+En tu máquina: `az login`, `export PG_DSN=...` y `bash infra/terraform/tf.sh plan` para ver qué haría sin tocar nada.
+
 ## Costos
 
 | Recurso | Costo aproximado prendido |

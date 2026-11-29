@@ -75,7 +75,7 @@ python scripts/casos/contrafactual.py            # cuánto aportó realmente cad
 az login
 export PG_DSN="postgresql://...neon.tech/neondb?sslmode=require"
 export BUDGET_EMAIL="tu-mail"
-bash infra/azure/deploy.sh           # imprime API_URL, secretos y DATABRICKS_HOST: guardalos en .env
+bash infra/terraform/tf.sh apply     # Terraform: crea todo Azure e imprime API_URL, DATABRICKS_HOST, etc.
 export APP=app-andescredito-xxxxx    # el nombre que imprimió
 bash infra/azure/deploy_api.sh
 curl https://$APP.azurewebsites.net/health
@@ -103,7 +103,7 @@ Actualizá `.env`: `API_URL`, `WEBHOOK_SECRET`, `ADMIN_TOKEN`, `COBRANZAS_CLIENT
    `cobranzas_gestores`, `directorio`, `pii_readers`. Agregate a `data_engineers` y a `pii_readers`
    (el job del buró corre con tu identidad en dev y necesita leer los DNI sin máscara; en prod, el service principal).
 5. **Secret scope respaldado por Key Vault**: abrí `https://<workspace>#secrets/createScope`
-   - Scope name: `andes-credito` · DNS name y Resource ID: los que imprimió `deploy.sh`.
+   - Scope name: `andes-credito` · DNS name y Resource ID del Key Vault que creó Terraform (`terraform -chdir=infra/terraform output`).
    - Verificá: `databricks secrets list-secrets andes-credito` → `pg-core-dsn`, `api-base-url`,
      `cobranzas-client-id`, `cobranzas-client-secret`, `bureau-api-key`, `eventhub-connection-string`.
 
@@ -219,6 +219,6 @@ Errores que aparecieron en la primera corrida y cómo quedaron resueltos (ya est
 ```bash
 # Ctrl+C en generators.live
 databricks bundle destroy -t dev
-bash infra/azure/destroy.sh          # borra el resource group completo
+bash infra/terraform/tf.sh destroy   # Terraform borra todo Azure y el storage del estado
 ```
 El repo queda como evidencia (código, tests, postmortems, capturas en `docs/`).
