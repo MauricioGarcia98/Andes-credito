@@ -16,39 +16,60 @@ async function clickIf(page, selector, timeout = 4000) {
   try { await page.locator(selector).first().click({ timeout }); return true; } catch { return false; }
 }
 
+async function enLogin(page) {
+  // Pantallas que NO son el workspace: la de Databricks ("Continue with Microsoft Entra ID") o las de Microsoft.
+  const t = await page.content();
+  return /Continue with Microsoft Entra ID|Sign in with Microsoft Entra ID|name="loginfmt"|name="passwd"|login\.microsoftonline/.test(t)
+    || page.url().includes('login.microsoftonline');
+}
+
 async function login(page) {
   await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
-  for (let i = 0; i < 40; i++) {                       // máquina de estados del login de Entra ID
-    const url = page.url();
-    if (url.startsWith(host) && !url.includes('login')) {
-      await page.waitForTimeout(3000);
-      if (!(await page.locator('input[name=loginfmt]').count())) return;
+  for (let i = 0; i < 50; i++) {                      // máquina de estados del login
+    await page.waitForTimeout(2500);
+    if (await clickIf(page, 'button:has-text("Microsoft Entra ID"), a:has-text("Microsoft Entra ID")', 1500)) {
+      continue;                                       // pantalla de login de Databricks
     }
     if (await page.locator('input[name=loginfmt]:visible').count()) {
       await page.fill('input[name=loginfmt]', process.env.CAP_USER);
       await clickIf(page, 'input[type=submit]');
-    } else if (await page.locator('input[name=passwd]:visible').count()) {
+      continue;
+    }
+    if (await page.locator('input[name=passwd]:visible').count()) {
       await page.fill('input[name=passwd]', process.env.CAP_PASS);
       await clickIf(page, 'input[type=submit]');
-    } else if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later")', 1500)) {
-      // "Más información requerida": se puede posponer 14 días con los security defaults
-    } else if (await page.locator('#KmsiCheckboxField, text=Stay signed in').count()) {
-      await clickIf(page, '#idBtn_Back, input[value=No]');
-    } else if (await clickIf(page, 'button:has-text("Accept"), input[value=Accept]', 1000)) {
-      // consentimiento de la app de Databricks
-    } else if (await clickIf(page, 'a:has-text("Microsoft Entra ID"), button:has-text("Microsoft Entra ID"), button:has-text("Sign in with")', 1000)) {
-      // pantalla de login de Databricks (elige proveedor)
+      continue;
     }
-    await page.waitForTimeout(2500);
+    if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later"), a:has-text("Skip for now")', 1000)) {
+      continue;                                       // "Más información requerida" (MFA posponible)
+    }
+    if (await page.locator('#KmsiCheckboxField, #idBtn_Back').count()) {
+      await clickIf(page, '#idBtn_Back, input[value=No]');   // "¿Mantener la sesión iniciada?"
+      continue;
+    }
+    if (await clickIf(page, 'input[value=Accept], button:has-text("Accept")', 800)) {
+      continue;                                       // consentimiento de la app
+    }
+    if (page.url().startsWith(host) && !(await enLogin(page))) {
+      await page.waitForTimeout(4000);
+      if (!(await enLogin(page))) return;            // adentro del workspace
+    }
   }
-  throw new Error('No se pudo completar el login en ' + page.url());
+  throw new Error('No se pudo completar el login; última URL: ' + page.url());
 }
 
 (async () => {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1600, height: 1000 }, deviceScaleFactor: 2, locale: 'es-AR' });
   const page = await ctx.newPage();
-  await login(page);
+  try {
+    await login(page);
+  } catch (e) {
+    await page.screenshot({ path: path.join(outDir, 'zz-login-debug.png') }).catch(() => {});
+    console.log('LOGIN FALLÓ (ver zz-login-debug.png):', String(e).slice(0, 300));
+    await browser.close();
+    process.exit(1);
+  }
   console.log('login ok');
   let ok = 0;
   for (const t of targets) {
@@ -66,6 +87,7 @@ async function login(page) {
         await clickIf(page, 'button:has-text("Show code"), button:has-text("Mostrar código")', 2000);
         await page.waitForTimeout(2000);
       }
+      if (await enLogin(page)) throw new Error('la página pide login (sesión no válida)');
       const out = path.join(outDir, t.name + '.png');
       await page.screenshot({ path: out, fullPage: false });
       console.log('ok', out);
