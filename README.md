@@ -7,7 +7,7 @@
 
 ![Arquitectura general](docs/arquitectura/img/01-general.png)
 
-📖 **[Explicación completa del proyecto](docs/explicacion-completa.md)** · ☁️ **[Levantar / borrar todo con un botón](docs/plataforma.md)** ·
+📖 **[Explicación completa del proyecto](docs/explicacion-completa.md)** · 🪜 **[Guía visual paso a paso](docs/guia-paso-a-paso.md)** · ☁️ **[Levantar / borrar todo con un botón](docs/plataforma.md)** ·
 🎯 [Qué quiero lograr (para cualquier lector)](docs/objetivo.md) · 🧩 [8 casos de negocio ambiguos](docs/casos/) ·
 🕵️ [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) · 📐 [15 diagramas](docs/arquitectura/) ·
 📸 [Capturas](docs/capturas/) · 🔑 [Accesos necesarios](docs/accesos.md) · 🧭 [Paso a paso](Paso%20a%20paso.md) ·
