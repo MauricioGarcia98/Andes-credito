@@ -93,6 +93,24 @@ def storage(w: WorkspaceClient, wh: str) -> None:
                "COMMENT 'AndesCrédito: lakehouse (bronze/silver/gold/ops)'")
 
 
+def system_tables(w: WorkspaceClient, wh: str) -> None:
+    """Habilita los esquemas de sistema que usa el agente DataOps (si la identidad tiene permisos de admin)."""
+    try:
+        ms = w.metastores.current()
+        for schema in ["lakeflow", "billing", "access"]:
+            try:
+                w.system_schemas.enable(ms.metastore_id, schema)
+            except Exception as exc:  # noqa: BLE001
+                print(f"   system.{schema}: {str(exc)[:120]}")
+        sql(w, wh, "GRANT USE CATALOG ON CATALOG system TO `account users`")
+        for schema in ["lakeflow", "billing"]:
+            sql(w, wh, f"GRANT USE SCHEMA, SELECT ON SCHEMA system.{schema} TO `account users`")
+        print("tablas de sistema habilitadas")
+    except Exception as exc:  # noqa: BLE001
+        print(f"::warning::tablas de sistema sin acceso ({str(exc)[:160]}). Las funciones del agente DataOps que las "
+              "usan se omiten; un admin del metastore puede habilitarlas (ver docs/plataforma.md).")
+
+
 def secret_scope(w: WorkspaceClient) -> None:
     if not any(s.name == SCOPE for s in w.secrets.list_scopes()):
         w.secrets.create_scope(SCOPE)
@@ -200,6 +218,7 @@ def setup() -> None:
     gh_env("DATABRICKS_WAREHOUSE_ID", wh)
     gh_env("BUNDLE_VAR_warehouse_id", wh)
     storage(w, wh)
+    system_tables(w, wh)
     secret_scope(w)
     groups(w)
     if os.getenv("AZURE_DOMAIN"):

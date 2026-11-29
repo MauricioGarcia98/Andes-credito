@@ -36,10 +36,19 @@ if __name__ == "__main__":
             try:
                 spark.sql(stmt)
             except Exception as exc:
+                msg = str(exc)
+                # Las tablas de sistema (system.lakeflow, system.billing) requieren que un admin del metastore las
+                # habilite y dé permiso. Si no hay acceso, las funciones que las usan (agente DataOps) se omiten
+                # con un aviso: el resto de la plataforma no depende de ellas.
+                if "system." in stmt and ("INSUFFICIENT_PERMISSIONS" in msg or "TABLE_OR_VIEW_NOT_FOUND" in msg
+                                          or "SCHEMA_NOT_FOUND" in msg):
+                    fallas += 1
+                    log.warning("    omitida: sin acceso a tablas de sistema (%s)", msg.splitlines()[0][:160])
+                    continue
                 if f not in a.best_effort:
                     raise
                 fallas += 1
                 log.warning("    no se aplicó (best effort): %s", str(exc).splitlines()[0][:200])
         if fallas:
-            log.warning("%s: %s de %s sentencias no se aplicaron. En Databricks Free Edition los grupos del workspace "
-                        "no son principales de Unity Catalog (hacen falta grupos de cuenta).", f, fallas, len(stmts))
+            log.warning("%s: %s de %s sentencias no se aplicaron (permisos a grupos que no son de cuenta, o tablas de "
+                        "sistema sin acceso: ver docs/plataforma.md).", f, fallas, len(stmts))

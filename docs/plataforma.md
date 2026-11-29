@@ -74,6 +74,16 @@ Después del primer `up` (cuando Terraform ya creó el workspace):
 
 No hace falta repetirlo: aunque `down` borre todo, la cuenta de Databricks queda activa.
 
+
+### Tablas de sistema (opcional, para el agente DataOps)
+
+Las funciones `ops.ultimas_fallas_de_job`, `ops.tareas_fallidas` y `ops.costo_dbu_por_job` leen las tablas de sistema
+de Databricks (`system.lakeflow`, `system.billing`). En una cuenta nueva solo un **admin del metastore** puede
+habilitarlas y dar permiso. Si no hay acceso, el despliegue las omite con un aviso y todo lo demás funciona.
+Para habilitarlas: como account admin, en el SQL editor del workspace corré
+`GRANT USE CATALOG ON CATALOG system TO \`account users\`` y
+`GRANT USE SCHEMA, SELECT ON SCHEMA system.lakeflow TO \`account users\`` (idem `system.billing`), y volvé a correr `up`.
+
 ## Usarlo
 
 - **Botón:** Actions → **plataforma** → *Run workflow* → `up` / `capturas` / `down`.
