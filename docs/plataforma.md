@@ -61,6 +61,19 @@ En el repo → **Settings → Environments → New environment** → `azure`. De
 | Variable (opcional) | `BUDGET_EMAIL` | mail para la alerta de presupuesto y las fallas de jobs |
 | **Secret** | `NEON_API_KEY` | la API key de Neon |
 
+### 4. Databricks: activar la cuenta (una sola vez en la vida del tenant)
+
+La primera vez que se crea un workspace de Azure Databricks en tu organización, se crea también la **cuenta de
+Databricks**, pero queda sin dueño hasta que un **Administrador Global** de Entra ID entra una vez (regla de
+seguridad de Databricks). Hasta entonces la API responde `Did not find workspace with specified org ID`.
+
+Después del primer `up` (cuando Terraform ya creó el workspace):
+1. portal.azure.com → **dbw-andescredito** → **Launch Workspace** (entrar y cerrar).
+2. https://accounts.azuredatabricks.net → **Sign in with Microsoft Entra ID** (quedás como account admin).
+3. Volver a correr `up`.
+
+No hace falta repetirlo: aunque `down` borre todo, la cuenta de Databricks queda activa.
+
 ## Usarlo
 
 - **Botón:** Actions → **plataforma** → *Run workflow* → `up` / `capturas` / `down`.
