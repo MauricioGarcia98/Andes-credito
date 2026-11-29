@@ -169,7 +169,7 @@ def g04() -> None:
 # ---------------------------------------------------------------- 5. Terraform (real)
 def g05() -> None:
     lineas = (DATA / "terraform.txt").read_text().splitlines()
-    terminal("g05-terraform", "Paso 5 · Terraform crea Azure (extracto real del log de la corrida)",
+    terminal("g05-terraform", "Paso 5 · Terraform crea Azure (extracto de los logs reales de las corridas; tiempos reales)",
              "bash infra/terraform/tf.sh apply", lineas)
 
 
