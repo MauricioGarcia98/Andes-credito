@@ -136,7 +136,7 @@ Los motivos de fondo:
 
 Todo Azure vive en **un solo resource group** (App Service, Event Hubs, Key Vault, storage, Access Connector,
 Databricks) y lo crea **Terraform** (`infra/terraform/`): el código describe cada recurso, `apply` crea solo lo que
-falta y `destroy` borra exactamente lo que creó. El estado de Terraform se guarda en un storage aparte. Unity Catalog vive a nivel cuenta. Neon está en la misma región (eastus2).
+falta y `destroy` borra exactamente lo que creó. El estado de Terraform se guarda en un storage aparte. Unity Catalog vive a nivel cuenta. Neon está en Virginia (aws-us-east-1), la misma zona geográfica que eastus2.
 
 ![Up / down](arquitectura/img/14-reproducible-up-down.png)
 

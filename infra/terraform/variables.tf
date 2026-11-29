@@ -5,7 +5,7 @@ variable "prefix" {
 }
 
 variable "location" {
-  description = "Región de Azure. eastus2: misma región que el proyecto de Neon (azure-eastus2) y con cómputo serverless de Databricks"
+  description = "Región de Azure. eastus2: misma zona geográfica que el proyecto de Neon (aws-us-east-1, Virginia) y con cómputo serverless de Databricks"
   type        = string
   default     = "eastus2"
 }

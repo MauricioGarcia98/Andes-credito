@@ -785,7 +785,7 @@ def plataforma_azure():
                 "Vista de despliegue. Todo se crea y se borra desde GitHub Actions, sin contraseñas (OIDC).")
     x = 42
     for s_, th in [("1 resource group: se borra entero", "gray"), ("0 claves en el repo", "green"),
-                   ("eastus2: Azure y Neon en la misma región", "blue"), ("Databricks trial: Premium gratis 14 días", "red"),
+                   ("eastus2 + Neon en Virginia: baja latencia", "blue"), ("Databricks trial: Premium gratis 14 días", "red"),
                    ("~USD 1-3/día prendido", "yellow")]:
         x += d.chip(x, 112, s_, th, size=16, h=34) + 14
 
@@ -829,7 +829,7 @@ def plataforma_azure():
 
     # Neon
     d.zone(2100, 180, 300, 560, "Neon", "green", "db", "Postgres serverless")
-    neon = d.card(2120, 260, 260, 170, "Core de préstamos", "proyecto andes-credito\nregión azure-eastus2\nclientes · préstamos ·\ncuotas · outbox", "green", "db")
+    neon = d.card(2120, 260, 260, 170, "Core de préstamos", "proyecto andes-credito\nregión aws-us-east-1\n(Virginia, junto a eastus2)\nclientes · préstamos ·\ncuotas · outbox", "green", "db")
     d.note(2120, 470, 260, 240, "Por qué Neon y no Azure\nDatabase for PostgreSQL:\n• gratis y se crea por API\n  en 5 segundos\n• se apaga solo sin uso\n• branching para probar\n  migraciones", "green", 14)
 
     # Flechas

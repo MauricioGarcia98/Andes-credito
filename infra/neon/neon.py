@@ -3,7 +3,7 @@
     NEON_API_KEY=... python infra/neon/neon.py up     # crea (o reusa) y escribe PG_DSN en $GITHUB_ENV / stdout
     NEON_API_KEY=... python infra/neon/neon.py down   # borra el proyecto (y con él, todos los datos)
 
-Variables: NEON_PROJECT_NAME (default andes-credito), NEON_REGION (default azure-eastus2: misma región que Azure).
+Variables: NEON_PROJECT_NAME (default andes-credito), NEON_REGION (default aws-us-east-1: Virginia, la misma zona que eastus2 de Azure; Neon dejó de ofrecer regiones de Azure).
 En GitHub Actions la connection string se enmascara en los logs y se pasa a los pasos siguientes por $GITHUB_ENV.
 """
 
@@ -16,7 +16,7 @@ import urllib.request
 
 API = "https://console.neon.tech/api/v2"
 NAME = os.getenv("NEON_PROJECT_NAME", "andes-credito")
-REGION = os.getenv("NEON_REGION", "azure-eastus2")
+REGION = os.getenv("NEON_REGION", "aws-us-east-1")
 
 
 def call(method: str, path: str, body: dict | None = None) -> dict:
