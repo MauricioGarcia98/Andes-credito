@@ -33,6 +33,12 @@ dan exactamente los mismos números (verificado: 45.432 préstamos y 504.291 cuo
 4. Al final imprime 4 valores: `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `AZURE_DOMAIN`.
    **No son secretos**: sin el token que GitHub emite solo para este repo, no sirven para nada.
 
+> **Si el login a Azure falla con `AADSTS700213`**: GitHub usa un formato nuevo de identidad que incluye números
+> de dueño y de repo (`repo:OWNER@123/REPO@456:environment:azure`). El error muestra el valor exacto: volvé a
+> correr el script pasándolo como segundo argumento, o agregá esa credencial federada en Entra ID → App
+> registrations → gh-andes-credito → Certificates & secrets → Federated credentials. **Si copiás el proyecto a
+> otro repositorio**, corré el script de nuevo con el nombre del repo nuevo.
+
 Qué crea: una *app registration* con credencial federada para el environment `azure` de este repo, los roles
 *Contributor* y *Role Based Access Control Administrator* en la suscripción, y el permiso de Graph para crear y
 borrar el usuario temporal de las capturas. Para deshacerlo: el mismo script con `--remove`.

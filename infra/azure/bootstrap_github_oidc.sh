@@ -18,7 +18,7 @@
 # =====================================================================
 set -euo pipefail
 
-REPO="${1:?Uso: bootstrap_github_oidc.sh <owner>/<repo> [--remove]}"
+REPO="${1:?Uso: bootstrap_github_oidc.sh <owner>/<repo> [OWNER@ID/REPO@ID | --remove]}"
 APP_NAME="gh-andes-credito"
 SUB_ID=$(az account show --query id -o tsv)
 TENANT_ID=$(az account show --query tenantId -o tsv)
@@ -43,15 +43,32 @@ fi
 az ad sp show --id "$APP_ID" -o none 2>/dev/null || az ad sp create --id "$APP_ID" -o none
 SP_OID=$(az ad sp show --id "$APP_ID" --query id -o tsv)
 
-echo "==> Credencial federada (repo:$REPO:environment:azure)"
-if ! az ad app federated-credential list --id "$APP_ID" --query "[?name=='github-azure']" -o tsv | grep -q .; then
-  az ad app federated-credential create --id "$APP_ID" --parameters "{
-    \"name\": \"github-azure\",
-    \"issuer\": \"https://token.actions.githubusercontent.com\",
-    \"subject\": \"repo:${REPO}:environment:azure\",
-    \"audiences\": [\"api://AzureADTokenExchange\"]
-  }" -o none
+echo "==> Credenciales federadas (formato clásico y formato nuevo con IDs de GitHub)"
+# GitHub está migrando el "subject" del token OIDC a un formato con IDs inmutables:
+#   repo:OWNER@OWNER_ID/REPO@REPO_ID:environment:azure
+# Se registran los dos para que funcione en cualquier repo. Los IDs salen de la API pública de GitHub
+# (si el repo es privado y no hay acceso, se puede pasar como 2° argumento: OWNER@ID/REPO@ID).
+SUBJECTS=("repo:${REPO}:environment:azure")
+IMMUTABLE="${2:-}"
+if [ -z "$IMMUTABLE" ]; then
+  J=$(curl -s "https://api.github.com/repos/${REPO}" || true)
+  RID=$(echo "$J" | python3 -c "import sys,json; print(json.load(sys.stdin).get('id',''))" 2>/dev/null || true)
+  OID=$(echo "$J" | python3 -c "import sys,json; print(json.load(sys.stdin).get('owner',{}).get('id',''))" 2>/dev/null || true)
+  [ -n "$RID" ] && [ -n "$OID" ] && IMMUTABLE="${REPO%%/*}@${OID}/${REPO##*/}@${RID}"
 fi
+[ -n "$IMMUTABLE" ] && SUBJECTS+=("repo:${IMMUTABLE}:environment:azure")
+i=0
+for SUBJ in "${SUBJECTS[@]}"; do
+  i=$((i+1)); NAME="github-azure-$i"
+  if ! az ad app federated-credential list --id "$APP_ID" --query "[?subject=='$SUBJ']" -o tsv | grep -q .; then
+    az ad app federated-credential create --id "$APP_ID" --parameters "{
+      \"name\": \"$NAME\", \"issuer\": \"https://token.actions.githubusercontent.com\",
+      \"subject\": \"$SUBJ\", \"audiences\": [\"api://AzureADTokenExchange\"]}" -o none
+  fi
+  echo "   $SUBJ"
+done
+[ -z "$IMMUTABLE" ] && echo "   (repo privado: si el login falla con AADSTS700213, el error muestra el subject exacto;
+   corré de nuevo con: bash bootstrap_github_oidc.sh $REPO 'OWNER@ID/REPO@ID')"
 
 echo "==> Roles en la suscripción"
 for role in "Contributor" "Role Based Access Control Administrator"; do
