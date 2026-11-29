@@ -6,7 +6,7 @@
 data "azurerm_client_config" "current" {}
 
 locals {
-  # Sufijo estable por suscripción: los nombres de Key Vault, storage y App Service son globales en Azure,
+  # Sufijo estable por suscripción: los nombres de Key Vault, storage y del registro de imágenes son globales en Azure,
   # así que dos personas que despliegan el proyecto no chocan.
   suffix = substr(md5("${var.prefix}${data.azurerm_client_config.current.subscription_id}"), 0, 5)
   tags   = { proyecto = "andes-credito", gestionado_por = "terraform" }
@@ -60,43 +60,149 @@ resource "azurerm_eventhub_authorization_rule" "databricks_listen" {
   listen              = true
 }
 
-# ---------------------------------------------------------------- App Service (API de la empresa)
-resource "azurerm_service_plan" "main" {
-  name                = "asp-${var.prefix}"
+# ---------------------------------------------------------------- API de la empresa: Azure Container Apps
+# Por qué Container Apps y no App Service: las suscripciones nuevas suelen tener cuota 0 para App Service
+# (incluso el plan gratis F1). Container Apps usa otra cuota, cobra por uso y trae HTTPS incluido.
+#
+# Cómo llega el código: tf.sh crea primero el registro (ACR), construye la imagen con source_apis/Dockerfile,
+# la sube y recién ahí crea la Container App apuntando a esa imagen (var.api_image).
+
+resource "azurerm_container_registry" "main" {
+  name                = "acr${var.prefix}${local.suffix}"
   location            = azurerm_resource_group.main.location
   resource_group_name = azurerm_resource_group.main.name
-  os_type             = "Linux"
-  sku_name            = var.app_service_sku # F1 gratis por defecto; B1 si la suscripción tiene cuota
+  sku                 = "Basic"
+  admin_enabled       = false # sin usuario/clave: la app baja la imagen con una identidad administrada
   tags                = local.tags
 }
 
-resource "azurerm_linux_web_app" "api" {
-  name                = "app-${var.prefix}-${local.suffix}"
+# Identidad con la que la Container App baja la imagen del registro (rol AcrPull, nada más).
+resource "azurerm_user_assigned_identity" "api" {
+  name                = "id-${var.prefix}-api"
   location            = azurerm_resource_group.main.location
   resource_group_name = azurerm_resource_group.main.name
-  service_plan_id     = azurerm_service_plan.main.id
-  https_only          = true
   tags                = local.tags
+}
 
-  site_config {
-    always_on        = false
-    app_command_line = "gunicorn -w 2 -k uvicorn.workers.UvicornWorker source_apis.app.main:app --timeout 60"
-    application_stack {
-      python_version = "3.12"
+resource "azurerm_role_assignment" "api_acr_pull" {
+  scope                = azurerm_container_registry.main.id
+  role_definition_name = "AcrPull"
+  principal_id         = azurerm_user_assigned_identity.api.principal_id
+}
+
+resource "azurerm_container_app_environment" "main" {
+  name                = "cae-${var.prefix}"
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+  tags                = local.tags
+}
+
+resource "azurerm_container_app" "api" {
+  count                        = var.api_image == "" ? 0 : 1 # se crea en la 2.ª pasada, cuando la imagen existe
+  name                         = "ca-${var.prefix}-api"
+  container_app_environment_id = azurerm_container_app_environment.main.id
+  resource_group_name          = azurerm_resource_group.main.name
+  revision_mode                = "Single"
+  tags                         = local.tags
+  depends_on                   = [azurerm_role_assignment.api_acr_pull]
+
+  identity {
+    type         = "UserAssigned"
+    identity_ids = [azurerm_user_assigned_identity.api.id]
+  }
+
+  registry {
+    server   = azurerm_container_registry.main.login_server
+    identity = azurerm_user_assigned_identity.api.id
+  }
+
+  ingress {
+    external_enabled = true # URL pública con HTTPS: la usan el procesador de pagos (webhooks) y Databricks
+    target_port      = 8000
+    traffic_weight {
+      latest_revision = true
+      percentage      = 100
     }
   }
 
-  app_settings = {
-    SCM_DO_BUILD_DURING_DEPLOYMENT = "true"
-    PG_DSN                         = var.pg_dsn
-    JWT_SECRET                     = random_password.api["jwt-secret"].result
-    WEBHOOK_SECRET                 = random_password.api["webhook-secret"].result
-    ADMIN_TOKEN                    = random_password.api["admin-token"].result
-    EVENTHUB_CONNECTION_STRING     = azurerm_eventhub_authorization_rule.api_send.primary_connection_string
-    EVENTHUB_NAME                  = azurerm_eventhub.pagos.name
-    OAUTH_CLIENTS                  = jsonencode({ "databricks-ingesta" = random_password.api["cobranzas-client-secret"].result })
-    BUREAU_API_KEYS                = jsonencode({ (random_password.api["bureau-api-key"].result) = "andescredito" })
+  # Valores sensibles como "secrets" de la Container App (no quedan visibles en la configuración).
+  secret {
+    name  = "pg-dsn"
+    value = var.pg_dsn
   }
+  secret {
+    name  = "jwt-secret"
+    value = random_password.api["jwt-secret"].result
+  }
+  secret {
+    name  = "webhook-secret"
+    value = random_password.api["webhook-secret"].result
+  }
+  secret {
+    name  = "admin-token"
+    value = random_password.api["admin-token"].result
+  }
+  secret {
+    name  = "eventhub-send"
+    value = azurerm_eventhub_authorization_rule.api_send.primary_connection_string
+  }
+  secret {
+    name  = "oauth-clients"
+    value = jsonencode({ "databricks-ingesta" = random_password.api["cobranzas-client-secret"].result })
+  }
+  secret {
+    name  = "bureau-api-keys"
+    value = jsonencode({ (random_password.api["bureau-api-key"].result) = "andescredito" })
+  }
+
+  template {
+    min_replicas = 1 # siempre prendida durante la demo (los webhooks no esperan un arranque en frío)
+    max_replicas = 1
+
+    container {
+      name   = "api"
+      image  = var.api_image
+      cpu    = 0.5
+      memory = "1Gi"
+
+      env {
+        name        = "PG_DSN"
+        secret_name = "pg-dsn"
+      }
+      env {
+        name        = "JWT_SECRET"
+        secret_name = "jwt-secret"
+      }
+      env {
+        name        = "WEBHOOK_SECRET"
+        secret_name = "webhook-secret"
+      }
+      env {
+        name        = "ADMIN_TOKEN"
+        secret_name = "admin-token"
+      }
+      env {
+        name        = "EVENTHUB_CONNECTION_STRING"
+        secret_name = "eventhub-send"
+      }
+      env {
+        name  = "EVENTHUB_NAME"
+        value = azurerm_eventhub.pagos.name
+      }
+      env {
+        name        = "OAUTH_CLIENTS"
+        secret_name = "oauth-clients"
+      }
+      env {
+        name        = "BUREAU_API_KEYS"
+        secret_name = "bureau-api-keys"
+      }
+    }
+  }
+}
+
+locals {
+  api_url = var.api_image == "" ? "" : "https://${azurerm_container_app.api[0].ingress[0].fqdn}"
 }
 
 # ---------------------------------------------------------------- Key Vault (única fuente de secretos)
@@ -121,7 +227,7 @@ resource "azurerm_key_vault" "main" {
 locals {
   kv_secrets = {
     "pg-core-dsn"                = var.pg_dsn
-    "api-base-url"               = "https://${azurerm_linux_web_app.api.default_hostname}"
+    "api-base-url"               = local.api_url
     "cobranzas-client-id"        = "databricks-ingesta"
     "cobranzas-client-secret"    = random_password.api["cobranzas-client-secret"].result
     "bureau-api-key"             = random_password.api["bureau-api-key"].result

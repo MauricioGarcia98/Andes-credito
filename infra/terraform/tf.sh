@@ -32,6 +32,10 @@ else
 fi
 
 state_storage() {
+  # Proveedores que usa el proyecto: en suscripciones nuevas vienen sin registrar.
+  for rp in Microsoft.App Microsoft.ContainerRegistry Microsoft.OperationalInsights Microsoft.ManagedIdentity; do
+    az provider register --namespace "$rp" --wait -o none
+  done
   echo "==> Storage del estado de Terraform ($STATE_RG / $STATE_SA)"
   az group create -n "$STATE_RG" -l "$LOCATION" --tags proyecto=andes-credito uso=terraform-state -o none
   az storage account show -g "$STATE_RG" -n "$STATE_SA" -o none 2>/dev/null || \
@@ -79,6 +83,19 @@ case "$ACTION" in
     ;;
   apply)
     state_storage; init; tfvars
+    # 1.ª pasada: solo el registro de imágenes (ACR) y la identidad que la API usa para bajar la imagen.
+    terraform apply -input=false -auto-approve \
+      -target=azurerm_container_registry.main -target=azurerm_role_assignment.api_acr_pull
+    # Construir la imagen de la API (source_apis/Dockerfile) y subirla al ACR.
+    ACR="acr${PREFIX}${SUFFIX}"
+    TAG=$(git rev-parse --short HEAD 2>/dev/null || date +%s)
+    IMAGE="$(az acr show -n "$ACR" --query loginServer -o tsv)/andes-credito-api:${TAG}"
+    echo "==> Imagen de la API: $IMAGE"
+    az acr login -n "$ACR"
+    docker build -q -f ../../source_apis/Dockerfile -t "$IMAGE" ../..
+    docker push -q "$IMAGE"
+    # 2.ª pasada: todo lo demás, con la Container App apuntando a esa imagen.
+    export TF_VAR_api_image="$IMAGE"
     terraform apply -input=false -auto-approve
     export_outputs
     ;;

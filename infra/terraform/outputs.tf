@@ -9,12 +9,16 @@ output "location" {
   value = azurerm_resource_group.main.location
 }
 
+output "acr_login_server" {
+  value = azurerm_container_registry.main.login_server
+}
+
 output "app_name" {
-  value = azurerm_linux_web_app.api.name
+  value = var.api_image == "" ? "" : azurerm_container_app.api[0].name
 }
 
 output "api_url" {
-  value = "https://${azurerm_linux_web_app.api.default_hostname}"
+  value = local.api_url
 }
 
 output "key_vault" {

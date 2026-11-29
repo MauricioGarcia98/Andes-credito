@@ -6,7 +6,7 @@ Toda la nube de AndesCrédito (Neon + Azure + Databricks) se crea y se destruye 
 
 | Acción | Qué hace | Tiempo |
 |---|---|---|
-| `up` | Neon → core con 16 meses de historia → Azure (Event Hubs, App Service, Key Vault, storage, Databricks) → API → catálogo y secretos → bundle → carga completa → empresa en vivo → corrida horaria → Genie (deploy, evaluación, preguntas ambiguas) → capturas commiteadas al repo | 60-90 min |
+| `up` | Neon → core con 16 meses de historia → Azure (Event Hubs, Container Apps, Key Vault, storage, Databricks) → API → catálogo y secretos → bundle → carga completa → empresa en vivo → corrida horaria → Genie (deploy, evaluación, preguntas ambiguas) → capturas commiteadas al repo | 60-90 min |
 | `capturas` | Vuelve a sacar las capturas (con la plataforma levantada) | 10 min |
 | `down` | Borra catálogo y credenciales de Unity Catalog, el usuario de capturas, el resource group entero y el proyecto de Neon | 15 min |
 
@@ -78,7 +78,7 @@ La infraestructura de Azure está en [`infra/terraform/`](../infra/terraform/):
 | `versions.tf` | versión de Terraform y de los providers (azurerm, random) y cómo se autentica (OIDC en GitHub, `az login` en local) |
 | `backend.tf` | dónde guarda el estado: un blob en un storage de Azure aparte (`rg-andescredito-tfstate`) |
 | `variables.tf` | lo configurable: prefijo, región, DSN de Neon (sensible), SKU de Databricks, presupuesto |
-| `main.tf` | los recursos: resource group, Event Hubs, App Service, Key Vault y secretos, storage ADLS Gen2, Access Connector con su rol, workspace de Databricks y presupuesto |
+| `main.tf` | los recursos: resource group, Event Hubs, registro de imágenes (ACR) y Container Apps para la API, Key Vault y secretos, storage ADLS Gen2, Access Connector con su rol, workspace de Databricks y presupuesto |
 | `outputs.tf` | nombres y URLs que usan los pasos siguientes (ningún secreto) |
 | `tf.sh` | envoltorio: crea el storage del estado si falta, `init`, `plan`/`apply`/`destroy`, y exporta las salidas |
 
@@ -92,7 +92,7 @@ En tu máquina: `az login`, `export PG_DSN=...` y `bash infra/terraform/tf.sh pl
 
 | Recurso | Costo aproximado prendido |
 |---|---|
-| App Service F1 (gratis; B1 si la suscripción tiene cuota: USD 0,45/día) | USD 0 |
+| Container Apps (API, 0,5 vCPU) + ACR Basic | ~USD 0,2-0,5/día (Container Apps tiene un cupo gratis mensual) |
 | Event Hubs Basic | USD 0,35/día |
 | Storage, Key Vault | centavos |
 | Azure Databricks (trial) | DBUs gratis 14 días; serverless se cobra aparte del trial según la región |

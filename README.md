@@ -60,7 +60,7 @@ no separó la **maduración natural** de una cartera joven, que resultó ser la 
 flowchart LR
   subgraph Empresa["Sistemas de AndesCrédito (simulados y vivos)"]
     APP[App de clientes] --> CORE[(Core de préstamos<br/>Postgres · Neon)]
-    PROC[Procesador de pagos] -- webhook HMAC --> API[API de la empresa<br/>FastAPI · App Service]
+    PROC[Procesador de pagos] -- webhook HMAC --> API[API de la empresa<br/>FastAPI · Container Apps]
     CC[Call center] --> API
     BURO[Buró de crédito<br/>API paga] --> API
     API --> EH[[Event Hubs 'pagos']]
@@ -204,7 +204,7 @@ make test                                # unitarios + SQL con Spark local + int
 python scripts/local_lakehouse.py        # el SQL del pipeline con Spark local → gráfico de hallazgos
 ```
 
-En la nube: Neon (core) → Azure con Terraform (`infra/terraform/`: Event Hubs, App Service, Key Vault, Databricks,
+En la nube: Neon (core) → Azure con Terraform (`infra/terraform/`: Event Hubs, Container Apps, Key Vault, Databricks,
 presupuesto) → `databricks bundle deploy -t dev` → `databricks bundle run andes_credito_bootstrap -t dev`.
 
 ---

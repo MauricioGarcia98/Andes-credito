@@ -1,4 +1,4 @@
-"""APIs de los sistemas de AndesCrédito (se despliega en Azure App Service).
+"""APIs de los sistemas de AndesCrédito (se despliega en Azure Container Apps).
 
 Tres "sistemas" en una sola app para mantener bajo el costo:
 

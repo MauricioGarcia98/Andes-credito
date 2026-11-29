@@ -60,7 +60,7 @@ febrero y una política de aprobación más laxa desde abril) y su orden de impo
 | Buró de crédito | informe por DNI, $350 cada consulta | API externa | timeouts que hacen reintentar y pagar dos veces |
 | INDEC / BCRA | series económicas reales | APIs públicas | — |
 
-La **API de la empresa** (FastAPI en Azure App Service) recibe los webhooks firmados con HMAC, los publica en Event
+La **API de la empresa** (FastAPI en Azure Container Apps) recibe los webhooks firmados con HMAC, los publica en Event
 Hubs y expone las APIs de cobranzas y buró.
 
 ### 4.2 Ingesta (traer los datos sin perder ni duplicar)
@@ -134,7 +134,7 @@ Los motivos de fondo:
 
 ![Plataforma en Azure](arquitectura/img/12-plataforma-azure.png)
 
-Todo Azure vive en **un solo resource group** (App Service, Event Hubs, Key Vault, storage, Access Connector,
+Todo Azure vive en **un solo resource group** (Container Apps, Event Hubs, Key Vault, storage, Access Connector,
 Databricks) y lo crea **Terraform** (`infra/terraform/`): el código describe cada recurso, `apply` crea solo lo que
 falta y `destroy` borra exactamente lo que creó. El estado de Terraform se guarda en un storage aparte. Unity Catalog vive a nivel cuenta. Neon está en Virginia (aws-us-east-1), la misma zona geográfica que eastus2.
 

@@ -1,5 +1,5 @@
 """Perillas de caos de la API, guardadas en Postgres (sim.state) para que
-apliquen a todas las instancias del App Service. Los scripts de
+apliquen a todas las instancias de la API. Los scripts de
 ``generators/chaos`` las cambian con ``PUT /admin/chaos``."""
 
 from __future__ import annotations

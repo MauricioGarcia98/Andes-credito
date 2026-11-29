@@ -1,6 +1,6 @@
 name: plataforma
 # Levanta o borra TODA la plataforma de AndesCrédito con un botón (Actions → plataforma → Run workflow):
-#   up        Neon (core) → Azure con Terraform (Event Hubs, App Service, Key Vault, storage, Databricks) → bundle →
+#   up        Neon (core) → Azure con Terraform (Event Hubs, Container Apps, Key Vault, storage, Databricks) → bundle →
 #             carga completa → empresa en vivo → corrida horaria → Genie (deploy + evaluación) → capturas
 #   capturas  solo vuelve a sacar las capturas (con la plataforma ya levantada)
 #   down      borra todo: catálogo y credenciales de Unity Catalog, usuario de capturas, terraform destroy, Neon
@@ -96,11 +96,11 @@ jobs:
         if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas'
         run: bash infra/terraform/tf.sh apply
 
-      - name: "4. Azure: API de la empresa en App Service"
+      - name: "4. API de la empresa (Container Apps): esperar a que responda"
         if: steps.q.outputs.accion == 'up'
         run: |
-          bash infra/azure/deploy_api.sh
-          for i in $(seq 1 30); do curl -sf "$API_URL/health" && break; sleep 20; done
+          for i in $(seq 1 30); do curl -sf "$API_URL/health" && exit 0; sleep 20; done
+          echo "::error::La API no respondió en $API_URL/health"; exit 1
 
       - name: "5. Databricks: warehouse, storage, catálogo, secretos, grupos, usuario de capturas"
         if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas'

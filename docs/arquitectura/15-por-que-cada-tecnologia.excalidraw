@@ -4,7 +4,7 @@
  "source": "null",
  "elements": [
   {
-   "id": "15-por-que-cada-tecnologia-te468",
+   "id": "15-por-que-cada-tecnologia-te653",
    "type": "text",
    "x": 40,
    "y": 20,
@@ -21,12 +21,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1009295187,
+   "seed": 1191042883,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false,
    "text": "Por qué cada tecnología (y qué haría distinto con 10× datos)",
@@ -40,7 +40,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "15-por-que-cada-tecnologia-te469",
+   "id": "15-por-que-cada-tecnologia-te654",
    "type": "text",
    "x": 42,
    "y": 76,
@@ -57,12 +57,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1873933149,
+   "seed": 398781037,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false,
    "text": "Decisiones de arquitectura en una tabla. Cada fila: el problema que resuelve, la alternativa y el límite.",
@@ -76,7 +76,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "15-por-que-cada-tecnologia-re470",
+   "id": "15-por-que-cada-tecnologia-re655",
    "type": "rectangle",
    "x": 40,
    "y": 160,
@@ -93,22 +93,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 320814323,
+   "seed": 1663500003,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "dqyoMVlRUg96M2y8M35AE"
+     "id": "HYznFSCwnY9q5Q1DOhaaa"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re471",
+   "id": "15-por-que-cada-tecnologia-re656",
    "type": "rectangle",
    "x": 380,
    "y": 160,
@@ -125,22 +125,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 523599805,
+   "seed": 100078797,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "ett5hgV41qpHwmOWzEezU"
+     "id": "_8mV5ZcXVt0qioKYmkjBU"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re472",
+   "id": "15-por-que-cada-tecnologia-re657",
    "type": "rectangle",
    "x": 740,
    "y": 160,
@@ -157,22 +157,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 951133843,
+   "seed": 1212885635,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "fJTRpizr0KjnENc0WPfO1"
+     "id": "zV2jaFb5rPS-mPCOmjuAN"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re473",
+   "id": "15-por-que-cada-tecnologia-re658",
    "type": "rectangle",
    "x": 1420,
    "y": 160,
@@ -189,22 +189,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1128824861,
+   "seed": 355791661,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "FbhVOyV3pgnpPdhnyxZbC"
+     "id": "orqICU2hnNciMEcyX3MUf"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re474",
+   "id": "15-por-que-cada-tecnologia-re659",
    "type": "rectangle",
    "x": 2020,
    "y": 160,
@@ -221,22 +221,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1402264627,
+   "seed": 992535075,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "GQD2k3sQmUNAWeJoePygR"
+     "id": "vmk49Ou0tPlLaYpwReIwn"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re475",
+   "id": "15-por-que-cada-tecnologia-re660",
    "type": "rectangle",
    "x": 40,
    "y": 210,
@@ -253,22 +253,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 31224957,
+   "seed": 300418445,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "vmzMwslM45-moTw_fwme8"
+     "id": "fN-3T7b2ngGyI8wkuXJpD"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re476",
+   "id": "15-por-que-cada-tecnologia-re661",
    "type": "rectangle",
    "x": 380,
    "y": 210,
@@ -285,22 +285,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1873862099,
+   "seed": 1689167299,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "9m5naI_Zf9ztI9OcptM-Q"
+     "id": "tvAW_igQWRgO6epVjHgj3"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re477",
+   "id": "15-por-que-cada-tecnologia-re662",
    "type": "rectangle",
    "x": 740,
    "y": 210,
@@ -317,22 +317,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1186127069,
+   "seed": 2135542765,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "ye-Uq0gWWD-D88kPSY6Sq"
+     "id": "Bk51eaH4mnfGBu__4_efj"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re478",
+   "id": "15-por-que-cada-tecnologia-re663",
    "type": "rectangle",
    "x": 1420,
    "y": 210,
@@ -349,22 +349,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1478208371,
+   "seed": 1274738019,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Ef4jrZz5u7xXRPdNur9mE"
+     "id": "xcsKG8drKaiOY0r5t4DA_"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re479",
+   "id": "15-por-que-cada-tecnologia-re664",
    "type": "rectangle",
    "x": 2020,
    "y": 210,
@@ -381,22 +381,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 157104445,
+   "seed": 1029949005,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "li7T3NwbzD8U5Uej78Pgo"
+     "id": "XHAFADTKhz9LqtJbxkXgv"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re480",
+   "id": "15-por-que-cada-tecnologia-re665",
    "type": "rectangle",
    "x": 40,
    "y": 310,
@@ -413,22 +413,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 823903507,
+   "seed": 274485507,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "W6uGB1lXCZUVLVk6b9E_1"
+     "id": "O3sPtcugM1JeiYCAXxOML"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re481",
+   "id": "15-por-que-cada-tecnologia-re666",
    "type": "rectangle",
    "x": 380,
    "y": 310,
@@ -445,22 +445,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1396509085,
+   "seed": 1863283885,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "SBcWmomgM704EG8nNDOLF"
+     "id": "COFJLPsMiQyAZEXSUOnUI"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re482",
+   "id": "15-por-que-cada-tecnologia-re667",
    "type": "rectangle",
    "x": 740,
    "y": 310,
@@ -477,22 +477,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1378331315,
+   "seed": 1666267299,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "e94LhVggvjIp-J-y7kTrD"
+     "id": "n0QiEeoIEsL_njQYtqUOX"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re483",
+   "id": "15-por-que-cada-tecnologia-re668",
    "type": "rectangle",
    "x": 1420,
    "y": 310,
@@ -509,22 +509,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 92524029,
+   "seed": 536237837,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "WlRYeGcKwQqd_uRxW5Vyl"
+     "id": "5ORRDgWFCj60uRAuz6mME"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re484",
+   "id": "15-por-que-cada-tecnologia-re669",
    "type": "rectangle",
    "x": 2020,
    "y": 310,
@@ -541,22 +541,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1608899667,
+   "seed": 1116220483,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "3T_HT3IT-Zv_EFNj67m6i"
+     "id": "hUOMZslKWnpUDb9iXpPun"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re485",
+   "id": "15-por-que-cada-tecnologia-re670",
    "type": "rectangle",
    "x": 40,
    "y": 410,
@@ -573,22 +573,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1597179485,
+   "seed": 714206573,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "zm6sjELYV6c-TUcKVYTBS"
+     "id": "I-Wzbu7bg2oGOYO9fFhug"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re486",
+   "id": "15-por-que-cada-tecnologia-re671",
    "type": "rectangle",
    "x": 380,
    "y": 410,
@@ -605,22 +605,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 640473587,
+   "seed": 1910483939,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Qeklte8a2IG901KwKLSM6"
+     "id": "As7D040z3EQdj27f1ijeB"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re487",
+   "id": "15-por-que-cada-tecnologia-re672",
    "type": "rectangle",
    "x": 740,
    "y": 410,
@@ -637,22 +637,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1125921469,
+   "seed": 1579923405,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "vCNnHtTQsL_Onbr2waXMZ"
+     "id": "rrr8pyQ-qsxOqYDQh_20B"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re488",
+   "id": "15-por-que-cada-tecnologia-re673",
    "type": "rectangle",
    "x": 1420,
    "y": 410,
@@ -669,22 +669,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 839066515,
+   "seed": 895891331,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "NHp9qFpZDpctN-vDX-_mX"
+     "id": "CaBf9BimOoz8w1u4RhzsE"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re489",
+   "id": "15-por-que-cada-tecnologia-re674",
    "type": "rectangle",
    "x": 2020,
    "y": 410,
@@ -701,22 +701,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1038144285,
+   "seed": 1692218925,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "YpK72z2_hOoEOB0ThFAqV"
+     "id": "HjS41UYdDCEMckn_MV1uq"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re490",
+   "id": "15-por-que-cada-tecnologia-re675",
    "type": "rectangle",
    "x": 40,
    "y": 510,
@@ -733,22 +733,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 731855155,
+   "seed": 1264209699,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "QNHDRNlyP6r9k9Septbgh"
+     "id": "tF_Mw6issm7YGeSX_qlKp"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re491",
+   "id": "15-por-que-cada-tecnologia-re676",
    "type": "rectangle",
    "x": 380,
    "y": 510,
@@ -765,22 +765,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1274177405,
+   "seed": 1771038861,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "tdL7YnK790D_sxEjMg1zH"
+     "id": "1wRPMJmaittSZ7CEgLOZr"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re492",
+   "id": "15-por-que-cada-tecnologia-re677",
    "type": "rectangle",
    "x": 740,
    "y": 510,
@@ -797,22 +797,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1885838035,
+   "seed": 640316099,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "gOnKJsX0i1clmjFf7I3ni"
+     "id": "edzdc6fx4oeSMYe5zeE05"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re493",
+   "id": "15-por-que-cada-tecnologia-re678",
    "type": "rectangle",
    "x": 1420,
    "y": 510,
@@ -829,22 +829,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1603432413,
+   "seed": 2113752813,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "uitOiKoF6qXaaAPribtM2"
+     "id": "nKTyuYyZpJTiU6EMjef5F"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re494",
+   "id": "15-por-que-cada-tecnologia-re679",
    "type": "rectangle",
    "x": 2020,
    "y": 510,
@@ -861,22 +861,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1827850355,
+   "seed": 1718952547,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "WbR4IbpiwSMeQeb0KmM4Z"
+     "id": "CjI_BqD7gQh8C5qgY7_RO"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re495",
+   "id": "15-por-que-cada-tecnologia-re680",
    "type": "rectangle",
    "x": 40,
    "y": 610,
@@ -893,22 +893,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 651324477,
+   "seed": 1085204813,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "szuOJ0YB24Omsj29EET7e"
+     "id": "HuEOwcFZT6kcRcXLldAIT"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re496",
+   "id": "15-por-que-cada-tecnologia-re681",
    "type": "rectangle",
    "x": 380,
    "y": 610,
@@ -925,22 +925,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 923222547,
+   "seed": 352902659,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "dK__dFpz6Dj5S0SSJBDrt"
+     "id": "8-aPKJtTDYJPuYXOFQ7jo"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re497",
+   "id": "15-por-que-cada-tecnologia-re682",
    "type": "rectangle",
    "x": 740,
    "y": 610,
@@ -957,22 +957,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 294902941,
+   "seed": 1123956653,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "YJk_kjdv2552r4GdZ1EvH"
+     "id": "y6EHFCX2pnv_kdV3sg6zN"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re498",
+   "id": "15-por-que-cada-tecnologia-re683",
    "type": "rectangle",
    "x": 1420,
    "y": 610,
@@ -989,22 +989,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1738246067,
+   "seed": 484713891,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "buQOK3waJy2NLWhTF_BhZ"
+     "id": "NUddfd1oHJcWgFidUqKe7"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re499",
+   "id": "15-por-que-cada-tecnologia-re684",
    "type": "rectangle",
    "x": 2020,
    "y": 610,
@@ -1021,22 +1021,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 394805501,
+   "seed": 789887501,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "RASgI6CE8RCgy2z3qsM8Q"
+     "id": "zixl8T76jQV2eIv11Hf-7"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re500",
+   "id": "15-por-que-cada-tecnologia-re685",
    "type": "rectangle",
    "x": 40,
    "y": 710,
@@ -1053,22 +1053,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 886446419,
+   "seed": 87390531,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "KAAlbfuMpil-EdaJiThBQ"
+     "id": "arHPaYcQJK61DwNJdMJw2"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re501",
+   "id": "15-por-que-cada-tecnologia-re686",
    "type": "rectangle",
    "x": 380,
    "y": 710,
@@ -1085,22 +1085,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1043405149,
+   "seed": 770437229,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "A3GUZuwBne3N6nMuHZiNO"
+     "id": "uAL7DI3eImbGJAUxb83A8"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re502",
+   "id": "15-por-que-cada-tecnologia-re687",
    "type": "rectangle",
    "x": 740,
    "y": 710,
@@ -1117,22 +1117,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1275950835,
+   "seed": 1801148643,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "jRbPdyLtUjZ-9z0QQkJ7G"
+     "id": "J_qPOg-RZWgihEJmI_5wd"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re503",
+   "id": "15-por-que-cada-tecnologia-re688",
    "type": "rectangle",
    "x": 1420,
    "y": 710,
@@ -1149,22 +1149,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1591731645,
+   "seed": 223173325,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "U5y8kMuapOToELG56bHhE"
+     "id": "hCMmfDL9d_uN2HDd2wfSd"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re504",
+   "id": "15-por-que-cada-tecnologia-re689",
    "type": "rectangle",
    "x": 2020,
    "y": 710,
@@ -1181,22 +1181,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1808277651,
+   "seed": 1021592707,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "bQJLB7C2CJtmvHZaz1RVK"
+     "id": "bhWntheMv9YRcdCpBnwwU"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re505",
+   "id": "15-por-que-cada-tecnologia-re690",
    "type": "rectangle",
    "x": 40,
    "y": 810,
@@ -1213,22 +1213,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 750134813,
+   "seed": 634550573,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "x8JtLi9rfaZEua6NroogS"
+     "id": "46v2oYmAGVnYgBwg-dJXP"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re506",
+   "id": "15-por-que-cada-tecnologia-re691",
    "type": "rectangle",
    "x": 380,
    "y": 810,
@@ -1245,22 +1245,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1035769395,
+   "seed": 831437859,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "EReAQJ6awsTKux5iOktm6"
+     "id": "X3fA1AE1qnU8m0VZLCMFL"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re507",
+   "id": "15-por-que-cada-tecnologia-re692",
    "type": "rectangle",
    "x": 740,
    "y": 810,
@@ -1277,22 +1277,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2057656957,
+   "seed": 14994317,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Xc3zD332aiyLekCDXkFvp"
+     "id": "KtnnFCcv5zeq_THWHNSW6"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re508",
+   "id": "15-por-que-cada-tecnologia-re693",
    "type": "rectangle",
    "x": 1420,
    "y": 810,
@@ -1309,22 +1309,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1892767699,
+   "seed": 88686531,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "n1KzbRrnEx5yh6HcYTS4s"
+     "id": "_AA1P-VW3a8oKkMUyD89U"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re509",
+   "id": "15-por-que-cada-tecnologia-re694",
    "type": "rectangle",
    "x": 2020,
    "y": 810,
@@ -1341,22 +1341,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1097794269,
+   "seed": 1052627437,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "53Rmg0en6LiYyCB0Ll3Ai"
+     "id": "JUneziI_fCUR_L3TW3N99"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re510",
+   "id": "15-por-que-cada-tecnologia-re695",
    "type": "rectangle",
    "x": 40,
    "y": 910,
@@ -1373,22 +1373,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 320660851,
+   "seed": 1915899747,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "zq3i2z7N6PmbbxRZ5k6IA"
+     "id": "Mnb_yTpOgtwYYpJiZ5Tg-"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re511",
+   "id": "15-por-que-cada-tecnologia-re696",
    "type": "rectangle",
    "x": 380,
    "y": 910,
@@ -1405,22 +1405,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1705287485,
+   "seed": 1013386317,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "S35J0w3F-nnxzMR22g4Ii"
+     "id": "jZXYjohvy1OiwwUyB9kSY"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re512",
+   "id": "15-por-que-cada-tecnologia-re697",
    "type": "rectangle",
    "x": 740,
    "y": 910,
@@ -1437,22 +1437,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 736476947,
+   "seed": 1788373763,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "NBH2ECQd42QAoAPFnO9Hl"
+     "id": "yeoUgravdUrdjNi-6NnjP"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re513",
+   "id": "15-por-que-cada-tecnologia-re698",
    "type": "rectangle",
    "x": 1420,
    "y": 910,
@@ -1469,22 +1469,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1034399645,
+   "seed": 2042231469,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "au0sCYCf9iLIr6flN8CmB"
+     "id": "5wz64sFvYTHo0KhbAc6it"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re514",
+   "id": "15-por-que-cada-tecnologia-re699",
    "type": "rectangle",
    "x": 2020,
    "y": 910,
@@ -1501,22 +1501,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 362964147,
+   "seed": 318378659,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "MUG_dn98kYYcA_fo86cgY"
+     "id": "G96K3x7g1Laf4jeuF4_2l"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re515",
+   "id": "15-por-que-cada-tecnologia-re700",
    "type": "rectangle",
    "x": 40,
    "y": 1010,
@@ -1533,22 +1533,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1470739453,
+   "seed": 1063263501,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "WdngwZJdsfAQTsRuVw60x"
+     "id": "SEylFrllmNZTF_mmUwFXh"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re516",
+   "id": "15-por-que-cada-tecnologia-re701",
    "type": "rectangle",
    "x": 380,
    "y": 1010,
@@ -1565,22 +1565,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 402216531,
+   "seed": 2080753219,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "etLhJqkfMCehL7YohwTzV"
+     "id": "66mZUcmI_KDqPg3qOObgB"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re517",
+   "id": "15-por-que-cada-tecnologia-re702",
    "type": "rectangle",
    "x": 740,
    "y": 1010,
@@ -1597,22 +1597,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2141989981,
+   "seed": 80933741,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "HGYAyh3r1b0JL2cJVqY0Y"
+     "id": "3zvZSCDSTQ6IHZLivF25u"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re518",
+   "id": "15-por-que-cada-tecnologia-re703",
    "type": "rectangle",
    "x": 1420,
    "y": 1010,
@@ -1629,22 +1629,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1103172595,
+   "seed": 479856099,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "mCWe9YcyQ05y6tN_m6Oja"
+     "id": "3H9rJkyA-YVuQAo9vVtQn"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re519",
+   "id": "15-por-que-cada-tecnologia-re704",
    "type": "rectangle",
    "x": 2020,
    "y": 1010,
@@ -1661,22 +1661,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 92313789,
+   "seed": 375127501,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "wc8Y9byiuyF5QEUJ7HpOI"
+     "id": "bfHa26nf3J2gwQQiIWwM4"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re520",
+   "id": "15-por-que-cada-tecnologia-re705",
    "type": "rectangle",
    "x": 40,
    "y": 1110,
@@ -1693,22 +1693,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 50339219,
+   "seed": 197480835,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Hy-lLNXzVhL9l5sfjjh5S"
+     "id": "W1VVluhj7i9ub6qy5R5sU"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re521",
+   "id": "15-por-que-cada-tecnologia-re706",
    "type": "rectangle",
    "x": 380,
    "y": 1110,
@@ -1725,22 +1725,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1120434461,
+   "seed": 2064956461,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "1dGzXSdtZ3-KT7kfd-_Im"
+     "id": "qDyIdJbxPpYmhQFpL0lib"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re522",
+   "id": "15-por-que-cada-tecnologia-re707",
    "type": "rectangle",
    "x": 740,
    "y": 1110,
@@ -1757,22 +1757,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 116192051,
+   "seed": 2059807011,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "lZX0faLmprQcmckOtxb2E"
+     "id": "DdWj5QsLY--CrlrlBKwMQ"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re523",
+   "id": "15-por-que-cada-tecnologia-re708",
    "type": "rectangle",
    "x": 1420,
    "y": 1110,
@@ -1789,22 +1789,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1626688893,
+   "seed": 451325581,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "_gjI0NR4EZD2eBIIIATrm"
+     "id": "tFxzBhnyMpYBS_bAChcsU"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re524",
+   "id": "15-por-que-cada-tecnologia-re709",
    "type": "rectangle",
    "x": 2020,
    "y": 1110,
@@ -1821,22 +1821,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1307448531,
+   "seed": 1862995139,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "YNoC6QQfnm5t8tq-ClVz2"
+     "id": "9d6BEo8okaxYt6NzfcikK"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re525",
+   "id": "15-por-que-cada-tecnologia-re710",
    "type": "rectangle",
    "x": 40,
    "y": 1210,
@@ -1853,22 +1853,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1598592477,
+   "seed": 613111021,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "DEPj7AcLrHzC8qCG4v32P"
+     "id": "YDEec4QDCjc1uICejTnJe"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re526",
+   "id": "15-por-que-cada-tecnologia-re711",
    "type": "rectangle",
    "x": 380,
    "y": 1210,
@@ -1885,22 +1885,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 127533683,
+   "seed": 1009941603,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "LaKBiZkh1IK7p1nLx0a4P"
+     "id": "CED3fVKhpUXmwiIrf7m5z"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re527",
+   "id": "15-por-que-cada-tecnologia-re712",
    "type": "rectangle",
    "x": 740,
    "y": 1210,
@@ -1917,22 +1917,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1490276925,
+   "seed": 864825165,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "gjpp_ev99DgKdWqzuiYnv"
+     "id": "dZiuRlxc8ez9EQa-uCtA_"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re528",
+   "id": "15-por-que-cada-tecnologia-re713",
    "type": "rectangle",
    "x": 1420,
    "y": 1210,
@@ -1949,22 +1949,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 750205971,
+   "seed": 1040906243,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "WQkhc0yNDdcL5d1iZ8KFv"
+     "id": "OaJMnZXZpTDfzrvp8ey_p"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re529",
+   "id": "15-por-que-cada-tecnologia-re714",
    "type": "rectangle",
    "x": 2020,
    "y": 1210,
@@ -1981,22 +1981,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 175669917,
+   "seed": 910343597,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "-PVcWGTxqaGImU1XHMSbj"
+     "id": "71GlETSuiFxicm9MD2962"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re530",
+   "id": "15-por-que-cada-tecnologia-re715",
    "type": "rectangle",
    "x": 40,
    "y": 1310,
@@ -2013,22 +2013,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1497121203,
+   "seed": 1385365411,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "5PCFlhcG5GQFEkQDKud3p"
+     "id": "kOWTenUy37IRtVBgLroJA"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re531",
+   "id": "15-por-que-cada-tecnologia-re716",
    "type": "rectangle",
    "x": 380,
    "y": 1310,
@@ -2045,22 +2045,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 417867517,
+   "seed": 332955661,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "QHSZ0IdAc3cr3Vk9wNy8_"
+     "id": "eENkvJH90tqrHQmF8Cl36"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re532",
+   "id": "15-por-que-cada-tecnologia-re717",
    "type": "rectangle",
    "x": 740,
    "y": 1310,
@@ -2077,22 +2077,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1716491091,
+   "seed": 335090499,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "c5_GD69La0dfBxSjOmF48"
+     "id": "I1xHhZBGLIsPW5bWbv1mc"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re533",
+   "id": "15-por-que-cada-tecnologia-re718",
    "type": "rectangle",
    "x": 1420,
    "y": 1310,
@@ -2109,22 +2109,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 379862877,
+   "seed": 306640493,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "3ZBE7fiLlDA-D5lZt3ONV"
+     "id": "9gHZ1IEGNp_6KW8S1NdYF"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re534",
+   "id": "15-por-que-cada-tecnologia-re719",
    "type": "rectangle",
    "x": 2020,
    "y": 1310,
@@ -2141,22 +2141,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1145549043,
+   "seed": 1385935587,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "GItoURTx0q2txXIp3oc5O"
+     "id": "eHgABfLHu73qRToj_MsLN"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re535",
+   "id": "15-por-que-cada-tecnologia-re720",
    "type": "rectangle",
    "x": 40,
    "y": 1410,
@@ -2173,22 +2173,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1241402301,
+   "seed": 2086117581,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "-EmJDorxTosxgDRHTEU36"
+     "id": "gcRUfAYzzG4e4ADSIzJcp"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re536",
+   "id": "15-por-que-cada-tecnologia-re721",
    "type": "rectangle",
    "x": 380,
    "y": 1410,
@@ -2205,22 +2205,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 346757779,
+   "seed": 1326014083,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "NdZzDARGhgoh3BaeujLI6"
+     "id": "jZf9deF4yzoBbRhEc4wZr"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re537",
+   "id": "15-por-que-cada-tecnologia-re722",
    "type": "rectangle",
    "x": 740,
    "y": 1410,
@@ -2237,22 +2237,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 857197597,
+   "seed": 128188205,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Fx-rDQkNEH-m-JvA7IJbo"
+     "id": "miFw6fTcN0cvwOPXBLmQ5"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re538",
+   "id": "15-por-que-cada-tecnologia-re723",
    "type": "rectangle",
    "x": 1420,
    "y": 1410,
@@ -2269,22 +2269,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 70275123,
+   "seed": 872453667,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "75HTYPBQ9VNS3ZsK7FbX2"
+     "id": "dZWz5uy63AS6r1ewQCPU6"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re539",
+   "id": "15-por-que-cada-tecnologia-re724",
    "type": "rectangle",
    "x": 2020,
    "y": 1410,
@@ -2301,22 +2301,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1373782141,
+   "seed": 2056622477,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "uBQlLK0ico6PY9t-9tdQB"
+     "id": "NtMnLWLu5MMbcKK-HVrk4"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re540",
+   "id": "15-por-que-cada-tecnologia-re725",
    "type": "rectangle",
    "x": 40,
    "y": 1510,
@@ -2333,22 +2333,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1690161619,
+   "seed": 1349507523,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "vDUOChwvaflgMKuvyxHUp"
+     "id": "PLGPYh34Ef76bK4njlgxv"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re541",
+   "id": "15-por-que-cada-tecnologia-re726",
    "type": "rectangle",
    "x": 380,
    "y": 1510,
@@ -2365,22 +2365,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 740239581,
+   "seed": 308664301,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "UWgfdS8af7ENIr-4n7xS-"
+     "id": "A2-mIMsskQrFr8Cyte6dq"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re542",
+   "id": "15-por-que-cada-tecnologia-re727",
    "type": "rectangle",
    "x": 740,
    "y": 1510,
@@ -2397,22 +2397,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 124395379,
+   "seed": 292923747,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "lv6Jqf_1LOY1Ym86093tE"
+     "id": "bP6-ZG-1cW7NtrPJYE337"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re543",
+   "id": "15-por-que-cada-tecnologia-re728",
    "type": "rectangle",
    "x": 1420,
    "y": 1510,
@@ -2429,22 +2429,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 325059901,
+   "seed": 689853005,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "h_jJAHl0IuF4T-IXQPZfP"
+     "id": "4rhWEmLlPea64Cp8DQ8Vc"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-re544",
+   "id": "15-por-que-cada-tecnologia-re729",
    "type": "rectangle",
    "x": 2020,
    "y": 1510,
@@ -2461,22 +2461,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1450948883,
+   "seed": 1012958467,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Vlkp5ZUfGBGL7OHBNxMW1"
+     "id": "vTD0ZcFMnuPKaiF9BsB8k"
     }
    ],
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false
   },
   {
-   "id": "15-por-que-cada-tecnologia-te545",
+   "id": "15-por-que-cada-tecnologia-te730",
    "type": "text",
    "x": 40,
    "y": 1640,
@@ -2493,12 +2493,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 721835421,
+   "seed": 462979245,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833978,
+   "updated": 1795946538490,
    "link": null,
    "locked": false,
    "text": "AndesCrédito · Mauricio Nahuel García · github.com/MauricioGarcia98/Andes-credito",
@@ -2512,7 +2512,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "dqyoMVlRUg96M2y8M35AE",
+   "id": "HYznFSCwnY9q5Q1DOhaaa",
    "type": "text",
    "x": 161.630859375,
    "y": 173.5,
@@ -2529,12 +2529,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 795418291,
+   "seed": 1756294307,
    "version": 2,
-   "versionNonce": 776182269,
+   "versionNonce": 1870521101,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833978,
+   "updated": 1795946538491,
    "link": null,
    "locked": false,
    "text": "Tecnología",
@@ -2543,12 +2543,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re470",
+   "containerId": "15-por-que-cada-tecnologia-re655",
    "originalText": "Tecnología",
    "lineHeight": 1.15
   },
   {
-   "id": "ett5hgV41qpHwmOWzEezU",
+   "id": "_8mV5ZcXVt0qioKYmkjBU",
    "type": "text",
    "x": 519.4140625,
    "y": 173.5,
@@ -2565,12 +2565,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2094583891,
+   "seed": 974086211,
    "version": 2,
-   "versionNonce": 1981370973,
+   "versionNonce": 961018221,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833978,
+   "updated": 1795946538491,
    "link": null,
    "locked": false,
    "text": "Para qué",
@@ -2579,12 +2579,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re471",
+   "containerId": "15-por-que-cada-tecnologia-re656",
    "originalText": "Para qué",
    "lineHeight": 1.15
   },
   {
-   "id": "fJTRpizr0KjnENc0WPfO1",
+   "id": "zV2jaFb5rPS-mPCOmjuAN",
    "type": "text",
    "x": 1023.2958984375,
    "y": 173.5,
@@ -2601,12 +2601,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 279006707,
+   "seed": 1516265443,
    "version": 2,
-   "versionNonce": 1062796989,
+   "versionNonce": 1111507917,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538491,
    "link": null,
    "locked": false,
    "text": "Por qué esta",
@@ -2615,12 +2615,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re472",
+   "containerId": "15-por-que-cada-tecnologia-re657",
    "originalText": "Por qué esta",
    "lineHeight": 1.15
   },
   {
-   "id": "FbhVOyV3pgnpPdhnyxZbC",
+   "id": "orqICU2hnNciMEcyX3MUf",
    "type": "text",
    "x": 1612.158203125,
    "y": 173.5,
@@ -2637,12 +2637,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1036588947,
+   "seed": 867199875,
    "version": 2,
-   "versionNonce": 816062237,
+   "versionNonce": 1853899309,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538491,
    "link": null,
    "locked": false,
    "text": "Alternativa que descarté",
@@ -2651,12 +2651,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re473",
+   "containerId": "15-por-que-cada-tecnologia-re658",
    "originalText": "Alternativa que descarté",
    "lineHeight": 1.15
   },
   {
-   "id": "GQD2k3sQmUNAWeJoePygR",
+   "id": "vmk49Ou0tPlLaYpwReIwn",
    "type": "text",
    "x": 2194.6728515625,
    "y": 173.5,
@@ -2673,12 +2673,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 847686963,
+   "seed": 1782448931,
    "version": 2,
-   "versionNonce": 543961981,
+   "versionNonce": 1659991181,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538491,
    "link": null,
    "locked": false,
    "text": "Con 10× datos",
@@ -2687,12 +2687,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re474",
+   "containerId": "15-por-que-cada-tecnologia-re659",
    "originalText": "Con 10× datos",
    "lineHeight": 1.15
   },
   {
-   "id": "vmzMwslM45-moTw_fwme8",
+   "id": "fN-3T7b2ngGyI8wkuXJpD",
    "type": "text",
    "x": 137.1923828125,
    "y": 248.5,
@@ -2709,12 +2709,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 306220755,
+   "seed": 376940227,
    "version": 2,
-   "versionNonce": 452115421,
+   "versionNonce": 1800231661,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538491,
    "link": null,
    "locked": false,
    "text": "Neon (Postgres)",
@@ -2723,12 +2723,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re475",
+   "containerId": "15-por-que-cada-tecnologia-re660",
    "originalText": "Neon (Postgres)",
    "lineHeight": 1.15
   },
   {
-   "id": "9m5naI_Zf9ztI9OcptM-Q",
+   "id": "tvAW_igQWRgO6epVjHgj3",
    "type": "text",
    "x": 385,
    "y": 250.225,
@@ -2745,12 +2745,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1334656115,
+   "seed": 1056691811,
    "version": 2,
-   "versionNonce": 675887165,
+   "versionNonce": 538801485,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538492,
    "link": null,
    "locked": false,
    "text": "el core transaccional de la empresa",
@@ -2759,12 +2759,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re476",
+   "containerId": "15-por-que-cada-tecnologia-re661",
    "originalText": "el core transaccional de la empresa",
    "lineHeight": 1.15
   },
   {
-   "id": "ye-Uq0gWWD-D88kPSY6Sq",
+   "id": "Bk51eaH4mnfGBu__4_efj",
    "type": "text",
    "x": 745,
    "y": 240.45,
@@ -2781,12 +2781,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1177761299,
+   "seed": 312021507,
    "version": 2,
-   "versionNonce": 1381050525,
+   "versionNonce": 1287340973,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538492,
    "link": null,
    "locked": false,
    "text": "Postgres real, gratis, se crea por API y se\napaga solo. Branching para probar migraciones.",
@@ -2795,12 +2795,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re477",
+   "containerId": "15-por-que-cada-tecnologia-re662",
    "originalText": "Postgres real, gratis, se crea por API y se\napaga solo. Branching para probar migraciones.",
    "lineHeight": 1.15
   },
   {
-   "id": "Ef4jrZz5u7xXRPdNur9mE",
+   "id": "xcsKG8drKaiOY0r5t4DA_",
    "type": "text",
    "x": 1425,
    "y": 240.45,
@@ -2817,12 +2817,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 355007411,
+   "seed": 1649269155,
    "version": 2,
-   "versionNonce": 1790708989,
+   "versionNonce": 357582349,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833979,
+   "updated": 1795946538492,
    "link": null,
    "locked": false,
    "text": "Azure Database for PostgreSQL: cuesta\naunque no se use y tarda ~10 min en crearse.",
@@ -2831,12 +2831,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re478",
+   "containerId": "15-por-que-cada-tecnologia-re663",
    "originalText": "Azure Database for PostgreSQL: cuesta\naunque no se use y tarda ~10 min en crearse.",
    "lineHeight": 1.15
   },
   {
-   "id": "li7T3NwbzD8U5Uej78Pgo",
+   "id": "XHAFADTKhz9LqtJbxkXgv",
    "type": "text",
    "x": 2025,
    "y": 240.45,
@@ -2853,12 +2853,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 949292371,
+   "seed": 1531489603,
    "version": 2,
-   "versionNonce": 285959517,
+   "versionNonce": 1557527661,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538492,
    "link": null,
    "locked": false,
    "text": "Azure PostgreSQL Flexible + réplica de\nlectura para la extracción.",
@@ -2867,16 +2867,16 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re479",
+   "containerId": "15-por-que-cada-tecnologia-re664",
    "originalText": "Azure PostgreSQL Flexible + réplica de\nlectura para la extracción.",
    "lineHeight": 1.15
   },
   {
-   "id": "W6uGB1lXCZUVLVk6b9E_1",
+   "id": "O3sPtcugM1JeiYCAXxOML",
    "type": "text",
-   "x": 109.12109375,
+   "x": 94.1064453125,
    "y": 348.5,
-   "width": 201.7578125,
+   "width": 231.787109375,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2889,26 +2889,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1674439411,
+   "seed": 15207651,
    "version": 2,
-   "versionNonce": 2022748605,
+   "versionNonce": 1796597453,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538492,
    "link": null,
    "locked": false,
-   "text": "App Service + FastAPI",
+   "text": "Container Apps + FastAPI",
    "fontSize": 20,
    "fontFamily": 2,
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re480",
-   "originalText": "App Service + FastAPI",
+   "containerId": "15-por-que-cada-tecnologia-re665",
+   "originalText": "Container Apps + FastAPI",
    "lineHeight": 1.15
   },
   {
-   "id": "SBcWmomgM704EG8nNDOLF",
+   "id": "COFJLPsMiQyAZEXSUOnUI",
    "type": "text",
    "x": 385,
    "y": 340.45,
@@ -2925,12 +2925,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 458888339,
+   "seed": 1723496579,
    "version": 2,
-   "versionNonce": 1852666397,
+   "versionNonce": 1386841389,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538492,
    "link": null,
    "locked": false,
    "text": "la API de la empresa (webhooks,\nburó, cobranzas)",
@@ -2939,16 +2939,16 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re481",
+   "containerId": "15-por-que-cada-tecnologia-re666",
    "originalText": "la API de la empresa (webhooks,\nburó, cobranzas)",
    "lineHeight": 1.15
   },
   {
-   "id": "e94LhVggvjIp-J-y7kTrD",
+   "id": "n0QiEeoIEsL_njQYtqUOX",
    "type": "text",
    "x": 745,
    "y": 340.45,
-   "width": 339.21142578125,
+   "width": 320.3271484375,
    "height": 39.099999999999994,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2961,26 +2961,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 250612275,
+   "seed": 712929315,
    "version": 2,
-   "versionNonce": 529737341,
+   "versionNonce": 385505165,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538493,
    "link": null,
    "locked": false,
-   "text": "HTTPS y dominio en 1 comando; FastAPI da\nOpenAPI, validación y async.",
+   "text": "HTTPS incluido, pago por uso; FastAPI da\nOpenAPI, validación y async.",
    "fontSize": 17,
    "fontFamily": 2,
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re482",
-   "originalText": "HTTPS y dominio en 1 comando; FastAPI da\nOpenAPI, validación y async.",
+   "containerId": "15-por-que-cada-tecnologia-re667",
+   "originalText": "HTTPS incluido, pago por uso; FastAPI da\nOpenAPI, validación y async.",
    "lineHeight": 1.15
   },
   {
-   "id": "WlRYeGcKwQqd_uRxW5Vyl",
+   "id": "5ORRDgWFCj60uRAuz6mME",
    "type": "text",
    "x": 1425,
    "y": 340.45,
@@ -2997,12 +2997,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 863390675,
+   "seed": 774009795,
    "version": 2,
-   "versionNonce": 516116189,
+   "versionNonce": 306306541,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538494,
    "link": null,
    "locked": false,
    "text": "Functions: arranque en frío y límites\nde tiempo para los webhooks.",
@@ -3011,12 +3011,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re483",
+   "containerId": "15-por-que-cada-tecnologia-re668",
    "originalText": "Functions: arranque en frío y límites\nde tiempo para los webhooks.",
    "lineHeight": 1.15
   },
   {
-   "id": "3T_HT3IT-Zv_EFNj67m6i",
+   "id": "hUOMZslKWnpUDb9iXpPun",
    "type": "text",
    "x": 2025,
    "y": 350.225,
@@ -3033,12 +3033,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 486758771,
+   "seed": 298124131,
    "version": 2,
-   "versionNonce": 714042173,
+   "versionNonce": 462002253,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538494,
    "link": null,
    "locked": false,
    "text": "Container Apps con autoescalado.",
@@ -3047,12 +3047,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re484",
+   "containerId": "15-por-que-cada-tecnologia-re669",
    "originalText": "Container Apps con autoescalado.",
    "lineHeight": 1.15
   },
   {
-   "id": "zm6sjELYV6c-TUcKVYTBS",
+   "id": "I-Wzbu7bg2oGOYO9fFhug",
    "type": "text",
    "x": 158.3056640625,
    "y": 448.5,
@@ -3069,12 +3069,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 417182483,
+   "seed": 1840553731,
    "version": 2,
-   "versionNonce": 861469597,
+   "versionNonce": 1823147693,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "Event Hubs",
@@ -3083,12 +3083,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re485",
+   "containerId": "15-por-que-cada-tecnologia-re670",
    "originalText": "Event Hubs",
    "lineHeight": 1.15
   },
   {
-   "id": "Qeklte8a2IG901KwKLSM6",
+   "id": "As7D040z3EQdj27f1ijeB",
    "type": "text",
    "x": 385,
    "y": 450.225,
@@ -3105,12 +3105,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 125556915,
+   "seed": 1282393763,
    "version": 2,
-   "versionNonce": 558989309,
+   "versionNonce": 1213180173,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833980,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "pagos en tiempo real",
@@ -3119,12 +3119,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re486",
+   "containerId": "15-por-que-cada-tecnologia-re671",
    "originalText": "pagos en tiempo real",
    "lineHeight": 1.15
   },
   {
-   "id": "vCNnHtTQsL_Onbr2waXMZ",
+   "id": "rrr8pyQ-qsxOqYDQh_20B",
    "type": "text",
    "x": 745,
    "y": 440.45,
@@ -3141,12 +3141,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1988381267,
+   "seed": 1688533571,
    "version": 2,
-   "versionNonce": 1517975645,
+   "versionNonce": 1609629549,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833981,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "Habla Kafka: Databricks lo lee nativo.\nBasic = centavos por día.",
@@ -3155,12 +3155,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re487",
+   "containerId": "15-por-que-cada-tecnologia-re672",
    "originalText": "Habla Kafka: Databricks lo lee nativo.\nBasic = centavos por día.",
    "lineHeight": 1.15
   },
   {
-   "id": "NHp9qFpZDpctN-vDX-_mX",
+   "id": "CaBf9BimOoz8w1u4RhzsE",
    "type": "text",
    "x": 1425,
    "y": 440.45,
@@ -3177,12 +3177,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2060290035,
+   "seed": 322091491,
    "version": 2,
-   "versionNonce": 145056957,
+   "versionNonce": 2044234189,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833981,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "Kafka propio (Confluent): más caro\ny más operación para 1 tópico.",
@@ -3191,12 +3191,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re488",
+   "containerId": "15-por-que-cada-tecnologia-re673",
    "originalText": "Kafka propio (Confluent): más caro\ny más operación para 1 tópico.",
    "lineHeight": 1.15
   },
   {
-   "id": "YpK72z2_hOoEOB0ThFAqV",
+   "id": "HjS41UYdDCEMckn_MV1uq",
    "type": "text",
    "x": 2025,
    "y": 440.45,
@@ -3213,12 +3213,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1247678867,
+   "seed": 354911619,
    "version": 2,
-   "versionNonce": 527680797,
+   "versionNonce": 1461700653,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833982,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "Standard con más particiones y\ncaptura a ADLS.",
@@ -3227,12 +3227,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re489",
+   "containerId": "15-por-que-cada-tecnologia-re674",
    "originalText": "Standard con más particiones y\ncaptura a ADLS.",
    "lineHeight": 1.15
   },
   {
-   "id": "QNHDRNlyP6r9k9Septbgh",
+   "id": "tF_Mw6issm7YGeSX_qlKp",
    "type": "text",
    "x": 167.939453125,
    "y": 548.5,
@@ -3249,12 +3249,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 376203059,
+   "seed": 29482275,
    "version": 2,
-   "versionNonce": 576133501,
+   "versionNonce": 1504721549,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833982,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "Key Vault",
@@ -3263,12 +3263,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re490",
+   "containerId": "15-por-que-cada-tecnologia-re675",
    "originalText": "Key Vault",
    "lineHeight": 1.15
   },
   {
-   "id": "tdL7YnK790D_sxEjMg1zH",
+   "id": "1wRPMJmaittSZ7CEgLOZr",
    "type": "text",
    "x": 385,
    "y": 550.225,
@@ -3285,12 +3285,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 626985171,
+   "seed": 74465475,
    "version": 2,
-   "versionNonce": 714138077,
+   "versionNonce": 1782800621,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833982,
+   "updated": 1795946538495,
    "link": null,
    "locked": false,
    "text": "secretos",
@@ -3299,12 +3299,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re491",
+   "containerId": "15-por-que-cada-tecnologia-re676",
    "originalText": "secretos",
    "lineHeight": 1.15
   },
   {
-   "id": "gOnKJsX0i1clmjFf7I3ni",
+   "id": "edzdc6fx4oeSMYe5zeE05",
    "type": "text",
    "x": 745,
    "y": 540.45,
@@ -3321,12 +3321,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 751597171,
+   "seed": 1456549987,
    "version": 2,
-   "versionNonce": 758292029,
+   "versionNonce": 509786957,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833982,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "Una sola fuente de secretos; nadie los\nve, los jobs los leen.",
@@ -3335,12 +3335,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re492",
+   "containerId": "15-por-que-cada-tecnologia-re677",
    "originalText": "Una sola fuente de secretos; nadie los\nve, los jobs los leen.",
    "lineHeight": 1.15
   },
   {
-   "id": "uitOiKoF6qXaaAPribtM2",
+   "id": "nKTyuYyZpJTiU6EMjef5F",
    "type": "text",
    "x": 1425,
    "y": 540.45,
@@ -3357,12 +3357,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1803235347,
+   "seed": 2058562563,
    "version": 2,
-   "versionNonce": 18730653,
+   "versionNonce": 510118317,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833982,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "Variables de entorno: quedan en logs\ny en la configuración.",
@@ -3371,12 +3371,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re493",
+   "containerId": "15-por-que-cada-tecnologia-re678",
    "originalText": "Variables de entorno: quedan en logs\ny en la configuración.",
    "lineHeight": 1.15
   },
   {
-   "id": "WbR4IbpiwSMeQeb0KmM4Z",
+   "id": "CjI_BqD7gQh8C5qgY7_RO",
    "type": "text",
    "x": 2025,
    "y": 550.225,
@@ -3393,12 +3393,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 56735155,
+   "seed": 873771939,
    "version": 2,
-   "versionNonce": 621015805,
+   "versionNonce": 1266420749,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "Igual, con rotación automática.",
@@ -3407,12 +3407,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re494",
+   "containerId": "15-por-que-cada-tecnologia-re679",
    "originalText": "Igual, con rotación automática.",
    "lineHeight": 1.15
   },
   {
-   "id": "szuOJ0YB24Omsj29EET7e",
+   "id": "HuEOwcFZT6kcRcXLldAIT",
    "type": "text",
    "x": 64.091796875,
    "y": 648.5,
@@ -3429,12 +3429,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 329680723,
+   "seed": 1126451011,
    "version": 2,
-   "versionNonce": 1164348253,
+   "versionNonce": 630784621,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "ADLS Gen2 + Access Connector",
@@ -3443,12 +3443,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re495",
+   "containerId": "15-por-que-cada-tecnologia-re680",
    "originalText": "ADLS Gen2 + Access Connector",
    "lineHeight": 1.15
   },
   {
-   "id": "dK__dFpz6Dj5S0SSJBDrt",
+   "id": "8-aPKJtTDYJPuYXOFQ7jo",
    "type": "text",
    "x": 385,
    "y": 650.225,
@@ -3465,12 +3465,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 312485107,
+   "seed": 1581278947,
    "version": 2,
-   "versionNonce": 43456445,
+   "versionNonce": 1904749773,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "almacenamiento del lakehouse",
@@ -3479,12 +3479,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re496",
+   "containerId": "15-por-que-cada-tecnologia-re681",
    "originalText": "almacenamiento del lakehouse",
    "lineHeight": 1.15
   },
   {
-   "id": "YJk_kjdv2552r4GdZ1EvH",
+   "id": "y6EHFCX2pnv_kdV3sg6zN",
    "type": "text",
    "x": 745,
    "y": 640.45,
@@ -3501,12 +3501,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1742016147,
+   "seed": 1811387011,
    "version": 2,
-   "versionNonce": 1991710749,
+   "versionNonce": 518196013,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "Los datos en NUESTRA cuenta; Databricks\nentra con identidad administrada, sin claves.",
@@ -3515,12 +3515,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re497",
+   "containerId": "15-por-que-cada-tecnologia-re682",
    "originalText": "Los datos en NUESTRA cuenta; Databricks\nentra con identidad administrada, sin claves.",
    "lineHeight": 1.15
   },
   {
-   "id": "buQOK3waJy2NLWhTF_BhZ",
+   "id": "NUddfd1oHJcWgFidUqKe7",
    "type": "text",
    "x": 1425,
    "y": 640.45,
@@ -3537,12 +3537,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1174127667,
+   "seed": 2097695267,
    "version": 2,
-   "versionNonce": 2075659389,
+   "versionNonce": 1846746509,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538496,
    "link": null,
    "locked": false,
    "text": "Storage administrado de Databricks:\nmenos control sobre retención y acceso.",
@@ -3551,12 +3551,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re498",
+   "containerId": "15-por-que-cada-tecnologia-re683",
    "originalText": "Storage administrado de Databricks:\nmenos control sobre retención y acceso.",
    "lineHeight": 1.15
   },
   {
-   "id": "RASgI6CE8RCgy2z3qsM8Q",
+   "id": "zixl8T76jQV2eIv11Hf-7",
    "type": "text",
    "x": 2025,
    "y": 650.225,
@@ -3573,12 +3573,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1157285331,
+   "seed": 107023811,
    "version": 2,
-   "versionNonce": 828077277,
+   "versionNonce": 1448207341,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "Igual + lifecycle a capa fría.",
@@ -3587,12 +3587,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re499",
+   "containerId": "15-por-que-cada-tecnologia-re684",
    "originalText": "Igual + lifecycle a capa fría.",
    "lineHeight": 1.15
   },
   {
-   "id": "KAAlbfuMpil-EdaJiThBQ",
+   "id": "arHPaYcQJK61DwNJdMJw2",
    "type": "text",
    "x": 62.4365234375,
    "y": 748.5,
@@ -3609,12 +3609,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1005097843,
+   "seed": 1528847715,
    "version": 2,
-   "versionNonce": 1127403837,
+   "versionNonce": 732487245,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "Azure Databricks + Unity Catalog",
@@ -3623,12 +3623,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re500",
+   "containerId": "15-por-que-cada-tecnologia-re685",
    "originalText": "Azure Databricks + Unity Catalog",
    "lineHeight": 1.15
   },
   {
-   "id": "A3GUZuwBne3N6nMuHZiNO",
+   "id": "uAL7DI3eImbGJAUxb83A8",
    "type": "text",
    "x": 385,
    "y": 750.225,
@@ -3645,12 +3645,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1527491859,
+   "seed": 1721022723,
    "version": 2,
-   "versionNonce": 1855955357,
+   "versionNonce": 82939053,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "lakehouse, gobierno, IA",
@@ -3659,12 +3659,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re501",
+   "containerId": "15-por-que-cada-tecnologia-re686",
    "originalText": "lakehouse, gobierno, IA",
    "lineHeight": 1.15
   },
   {
-   "id": "jRbPdyLtUjZ-9z0QQkJ7G",
+   "id": "J_qPOg-RZWgihEJmI_5wd",
    "type": "text",
    "x": 745,
    "y": 740.45,
@@ -3681,12 +3681,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 98210483,
+   "seed": 641507491,
    "version": 2,
-   "versionNonce": 1221813757,
+   "versionNonce": 1641377549,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "Un solo lugar para ingesta, SQL, IA y\npermisos; linaje y máscaras de PII nativas.",
@@ -3695,12 +3695,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re502",
+   "containerId": "15-por-que-cada-tecnologia-re687",
    "originalText": "Un solo lugar para ingesta, SQL, IA y\npermisos; linaje y máscaras de PII nativas.",
    "lineHeight": 1.15
   },
   {
-   "id": "U5y8kMuapOToELG56bHhE",
+   "id": "hCMmfDL9d_uN2HDd2wfSd",
    "type": "text",
    "x": 1425,
    "y": 740.45,
@@ -3717,12 +3717,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1828439123,
+   "seed": 1673958467,
    "version": 2,
-   "versionNonce": 1154457181,
+   "versionNonce": 281937261,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833983,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "Synapse/Fabric: menos maduro en\nstreaming + CDC declarativo.",
@@ -3731,12 +3731,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re503",
+   "containerId": "15-por-que-cada-tecnologia-re688",
    "originalText": "Synapse/Fabric: menos maduro en\nstreaming + CDC declarativo.",
    "lineHeight": 1.15
   },
   {
-   "id": "bQJLB7C2CJtmvHZaz1RVK",
+   "id": "bhWntheMv9YRcdCpBnwwU",
    "type": "text",
    "x": 2025,
    "y": 740.45,
@@ -3753,12 +3753,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1749402099,
+   "seed": 789648355,
    "version": 2,
-   "versionNonce": 2036714173,
+   "versionNonce": 1428475853,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "Igual; separar dev/prod en\nworkspaces distintos.",
@@ -3767,12 +3767,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re504",
+   "containerId": "15-por-que-cada-tecnologia-re689",
    "originalText": "Igual; separar dev/prod en\nworkspaces distintos.",
    "lineHeight": 1.15
   },
   {
-   "id": "x8JtLi9rfaZEua6NroogS",
+   "id": "46v2oYmAGVnYgBwg-dJXP",
    "type": "text",
    "x": 74.375,
    "y": 848.5,
@@ -3789,12 +3789,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 280955795,
+   "seed": 405446531,
    "version": 2,
-   "versionNonce": 657943325,
+   "versionNonce": 1291013677,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538497,
    "link": null,
    "locked": false,
    "text": "Lakeflow Declarative Pipelines",
@@ -3803,12 +3803,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re505",
+   "containerId": "15-por-que-cada-tecnologia-re690",
    "originalText": "Lakeflow Declarative Pipelines",
    "lineHeight": 1.15
   },
   {
-   "id": "EReAQJ6awsTKux5iOktm6",
+   "id": "X3fA1AE1qnU8m0VZLCMFL",
    "type": "text",
    "x": 385,
    "y": 850.225,
@@ -3825,12 +3825,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 446570803,
+   "seed": 693221155,
    "version": 2,
-   "versionNonce": 2125856637,
+   "versionNonce": 388169869,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538498,
    "link": null,
    "locked": false,
    "text": "bronze → silver → gold",
@@ -3839,12 +3839,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re506",
+   "containerId": "15-por-que-cada-tecnologia-re691",
    "originalText": "bronze → silver → gold",
    "lineHeight": 1.15
   },
   {
-   "id": "Xc3zD332aiyLekCDXkFvp",
+   "id": "KtnnFCcv5zeq_THWHNSW6",
    "type": "text",
    "x": 745,
    "y": 840.45,
@@ -3861,12 +3861,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1867088595,
+   "seed": 552917699,
    "version": 2,
-   "versionNonce": 639829981,
+   "versionNonce": 963471085,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538498,
    "link": null,
    "locked": false,
    "text": "AUTO CDC, expectations y orden de\ndependencias declarativos: menos código.",
@@ -3875,12 +3875,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re507",
+   "containerId": "15-por-que-cada-tecnologia-re692",
    "originalText": "AUTO CDC, expectations y orden de\ndependencias declarativos: menos código.",
    "lineHeight": 1.15
   },
   {
-   "id": "n1KzbRrnEx5yh6HcYTS4s",
+   "id": "_AA1P-VW3a8oKkMUyD89U",
    "type": "text",
    "x": 1425,
    "y": 840.45,
@@ -3897,12 +3897,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 123187315,
+   "seed": 1806862947,
    "version": 2,
-   "versionNonce": 2140144701,
+   "versionNonce": 1180434765,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538498,
    "link": null,
    "locked": false,
    "text": "Notebooks con MERGE a mano: más bugs\nde idempotencia (incidente #1).",
@@ -3911,12 +3911,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re508",
+   "containerId": "15-por-que-cada-tecnologia-re693",
    "originalText": "Notebooks con MERGE a mano: más bugs\nde idempotencia (incidente #1).",
    "lineHeight": 1.15
   },
   {
-   "id": "53Rmg0en6LiYyCB0Ll3Ai",
+   "id": "JUneziI_fCUR_L3TW3N99",
    "type": "text",
    "x": 2025,
    "y": 840.45,
@@ -3933,12 +3933,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 76491283,
+   "seed": 1582908931,
    "version": 2,
-   "versionNonce": 786330781,
+   "versionNonce": 1128812461,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538499,
    "link": null,
    "locked": false,
    "text": "Modo continuo para pagos;\nliquid clustering.",
@@ -3947,12 +3947,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re509",
+   "containerId": "15-por-que-cada-tecnologia-re694",
    "originalText": "Modo continuo para pagos;\nliquid clustering.",
    "lineHeight": 1.15
   },
   {
-   "id": "zq3i2z7N6PmbbxRZ5k6IA",
+   "id": "Mnb_yTpOgtwYYpJiZ5Tg-",
    "type": "text",
    "x": 140.5322265625,
    "y": 948.5,
@@ -3969,12 +3969,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 199651251,
+   "seed": 803704227,
    "version": 2,
-   "versionNonce": 1606408445,
+   "versionNonce": 1314640397,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538499,
    "link": null,
    "locked": false,
    "text": "Jobs serverless",
@@ -3983,12 +3983,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re510",
+   "containerId": "15-por-que-cada-tecnologia-re695",
    "originalText": "Jobs serverless",
    "lineHeight": 1.15
   },
   {
-   "id": "S35J0w3F-nnxzMR22g4Ii",
+   "id": "jZXYjohvy1OiwwUyB9kSY",
    "type": "text",
    "x": 385,
    "y": 950.225,
@@ -4005,12 +4005,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1602486611,
+   "seed": 864805187,
    "version": 2,
-   "versionNonce": 1270198621,
+   "versionNonce": 76548205,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538500,
    "link": null,
    "locked": false,
    "text": "orquestación horaria",
@@ -4019,12 +4019,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re511",
+   "containerId": "15-por-que-cada-tecnologia-re696",
    "originalText": "orquestación horaria",
    "lineHeight": 1.15
   },
   {
-   "id": "NBH2ECQd42QAoAPFnO9Hl",
+   "id": "yeoUgravdUrdjNi-6NnjP",
    "type": "text",
    "x": 745,
    "y": 940.45,
@@ -4041,12 +4041,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 952000243,
+   "seed": 1386528995,
    "version": 2,
-   "versionNonce": 1146301,
+   "versionNonce": 665744077,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833984,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "Sin clusters que administrar; se paga por\nsegundo de uso.",
@@ -4055,12 +4055,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re512",
+   "containerId": "15-por-que-cada-tecnologia-re697",
    "originalText": "Sin clusters que administrar; se paga por\nsegundo de uso.",
    "lineHeight": 1.15
   },
   {
-   "id": "au0sCYCf9iLIr6flN8CmB",
+   "id": "5wz64sFvYTHo0KhbAc6it",
    "type": "text",
    "x": 1425,
    "y": 950.225,
@@ -4077,12 +4077,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1646004371,
+   "seed": 1187032195,
    "version": 2,
-   "versionNonce": 1676983837,
+   "versionNonce": 72388909,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "Airflow: otro sistema más para operar.",
@@ -4091,12 +4091,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re513",
+   "containerId": "15-por-que-cada-tecnologia-re698",
    "originalText": "Airflow: otro sistema más para operar.",
    "lineHeight": 1.15
   },
   {
-   "id": "MUG_dn98kYYcA_fo86cgY",
+   "id": "G96K3x7g1Laf4jeuF4_2l",
    "type": "text",
    "x": 2025,
    "y": 940.45,
@@ -4113,12 +4113,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 290684467,
+   "seed": 329131043,
    "version": 2,
-   "versionNonce": 2119234173,
+   "versionNonce": 400548749,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "Igual, con colas y reintentos\npor tarea.",
@@ -4127,12 +4127,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re514",
+   "containerId": "15-por-que-cada-tecnologia-re699",
    "originalText": "Igual, con colas y reintentos\npor tarea.",
    "lineHeight": 1.15
   },
   {
-   "id": "WdngwZJdsfAQTsRuVw60x",
+   "id": "SEylFrllmNZTF_mmUwFXh",
    "type": "text",
    "x": 158.505859375,
    "y": 1048.5,
@@ -4149,12 +4149,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 21708755,
+   "seed": 1093380035,
    "version": 2,
-   "versionNonce": 2078776029,
+   "versionNonce": 1989536237,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "Metric View",
@@ -4163,12 +4163,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re515",
+   "containerId": "15-por-que-cada-tecnologia-re700",
    "originalText": "Metric View",
    "lineHeight": 1.15
   },
   {
-   "id": "etLhJqkfMCehL7YohwTzV",
+   "id": "66mZUcmI_KDqPg3qOObgB",
    "type": "text",
    "x": 385,
    "y": 1050.225,
@@ -4185,12 +4185,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1276759411,
+   "seed": 1434957667,
    "version": 2,
-   "versionNonce": 1967798077,
+   "versionNonce": 1903961165,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "UNA definición de mora",
@@ -4199,12 +4199,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re516",
+   "containerId": "15-por-que-cada-tecnologia-re701",
    "originalText": "UNA definición de mora",
    "lineHeight": 1.15
   },
   {
-   "id": "HGYAyh3r1b0JL2cJVqY0Y",
+   "id": "3zvZSCDSTQ6IHZLivF25u",
    "type": "text",
    "x": 745,
    "y": 1040.45,
@@ -4221,12 +4221,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 84256531,
+   "seed": 251712259,
    "version": 2,
-   "versionNonce": 1960462237,
+   "versionNonce": 2087457453,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "Dashboard y Genie leen la misma medida:\nterminó el incidente #6.",
@@ -4235,12 +4235,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re517",
+   "containerId": "15-por-que-cada-tecnologia-re702",
    "originalText": "Dashboard y Genie leen la misma medida:\nterminó el incidente #6.",
    "lineHeight": 1.15
   },
   {
-   "id": "mCWe9YcyQ05y6tN_m6Oja",
+   "id": "3H9rJkyA-YVuQAo9vVtQn",
    "type": "text",
    "x": 1425,
    "y": 1040.45,
@@ -4257,12 +4257,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 310725811,
+   "seed": 1578465955,
    "version": 2,
-   "versionNonce": 1019825149,
+   "versionNonce": 1410282765,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538501,
    "link": null,
    "locked": false,
    "text": "Vistas SQL sueltas: cada equipo\ncalcula a su manera.",
@@ -4271,12 +4271,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re518",
+   "containerId": "15-por-que-cada-tecnologia-re703",
    "originalText": "Vistas SQL sueltas: cada equipo\ncalcula a su manera.",
    "lineHeight": 1.15
   },
   {
-   "id": "wc8Y9byiuyF5QEUJ7HpOI",
+   "id": "bfHa26nf3J2gwQQiIWwM4",
    "type": "text",
    "x": 2025,
    "y": 1050.225,
@@ -4293,12 +4293,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1212104275,
+   "seed": 527707715,
    "version": 2,
-   "versionNonce": 1293468765,
+   "versionNonce": 1675561837,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "Igual, con certificación de métricas.",
@@ -4307,12 +4307,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re519",
+   "containerId": "15-por-que-cada-tecnologia-re704",
    "originalText": "Igual, con certificación de métricas.",
    "lineHeight": 1.15
   },
   {
-   "id": "Hy-lLNXzVhL9l5sfjjh5S",
+   "id": "W1VVluhj7i9ub6qy5R5sU",
    "type": "text",
    "x": 183.3154296875,
    "y": 1148.5,
@@ -4329,12 +4329,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1091173363,
+   "seed": 368799203,
    "version": 2,
-   "versionNonce": 697970877,
+   "versionNonce": 1814369741,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "Genie",
@@ -4343,12 +4343,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re520",
+   "containerId": "15-por-que-cada-tecnologia-re705",
    "originalText": "Genie",
    "lineHeight": 1.15
   },
   {
-   "id": "1dGzXSdtZ3-KT7kfd-_Im",
+   "id": "qDyIdJbxPpYmhQFpL0lib",
    "type": "text",
    "x": 385,
    "y": 1150.225,
@@ -4365,12 +4365,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2028733843,
+   "seed": 616151427,
    "version": 2,
-   "versionNonce": 1609503005,
+   "versionNonce": 1744491565,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "preguntas en lenguaje natural",
@@ -4379,12 +4379,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re521",
+   "containerId": "15-por-que-cada-tecnologia-re706",
    "originalText": "preguntas en lenguaje natural",
    "lineHeight": 1.15
   },
   {
-   "id": "lZX0faLmprQcmckOtxb2E",
+   "id": "DdWj5QsLY--CrlrlBKwMQ",
    "type": "text",
    "x": 745,
    "y": 1140.45,
@@ -4401,12 +4401,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 656137011,
+   "seed": 1223528739,
    "version": 2,
-   "versionNonce": 1300817277,
+   "versionNonce": 860472973,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833985,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "Instrucciones, ejemplos y benchmarks\nversionados en el repo y evaluados en CI.",
@@ -4415,12 +4415,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re522",
+   "containerId": "15-por-que-cada-tecnologia-re707",
    "originalText": "Instrucciones, ejemplos y benchmarks\nversionados en el repo y evaluados en CI.",
    "lineHeight": 1.15
   },
   {
-   "id": "_gjI0NR4EZD2eBIIIATrm",
+   "id": "tFxzBhnyMpYBS_bAChcsU",
    "type": "text",
    "x": 1425,
    "y": 1140.45,
@@ -4437,12 +4437,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1476394195,
+   "seed": 1409643715,
    "version": 2,
-   "versionNonce": 631844317,
+   "versionNonce": 1892379885,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "Un chatbot con LLM + SQL a mano: sin\ngobierno ni permisos de UC.",
@@ -4451,12 +4451,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re523",
+   "containerId": "15-por-que-cada-tecnologia-re708",
    "originalText": "Un chatbot con LLM + SQL a mano: sin\ngobierno ni permisos de UC.",
    "lineHeight": 1.15
   },
   {
-   "id": "YNoC6QQfnm5t8tq-ClVz2",
+   "id": "9d6BEo8okaxYt6NzfcikK",
    "type": "text",
    "x": 2025,
    "y": 1140.45,
@@ -4473,12 +4473,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1194257011,
+   "seed": 1704977507,
    "version": 2,
-   "versionNonce": 929131069,
+   "versionNonce": 805914445,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "Más benchmarks y monitoreo\nde respuestas.",
@@ -4487,12 +4487,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re524",
+   "containerId": "15-por-que-cada-tecnologia-re709",
    "originalText": "Más benchmarks y monitoreo\nde respuestas.",
    "lineHeight": 1.15
   },
   {
-   "id": "DEPj7AcLrHzC8qCG4v32P",
+   "id": "YDEec4QDCjc1uICejTnJe",
    "type": "text",
    "x": 167.216796875,
    "y": 1248.5,
@@ -4509,12 +4509,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2037326867,
+   "seed": 629891075,
    "version": 2,
-   "versionNonce": 1939020445,
+   "versionNonce": 1398592941,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538502,
    "link": null,
    "locked": false,
    "text": "Terraform",
@@ -4523,12 +4523,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re525",
+   "containerId": "15-por-que-cada-tecnologia-re710",
    "originalText": "Terraform",
    "lineHeight": 1.15
   },
   {
-   "id": "LaKBiZkh1IK7p1nLx0a4P",
+   "id": "CED3fVKhpUXmwiIrf7m5z",
    "type": "text",
    "x": 385,
    "y": 1250.225,
@@ -4545,12 +4545,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 381102515,
+   "seed": 1036412835,
    "version": 2,
-   "versionNonce": 854572797,
+   "versionNonce": 904894477,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "infraestructura de Azure",
@@ -4559,12 +4559,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re526",
+   "containerId": "15-por-que-cada-tecnologia-re711",
    "originalText": "infraestructura de Azure",
    "lineHeight": 1.15
   },
   {
-   "id": "gjpp_ev99DgKdWqzuiYnv",
+   "id": "dZiuRlxc8ez9EQa-uCtA_",
    "type": "text",
    "x": 745,
    "y": 1240.45,
@@ -4581,12 +4581,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 70089555,
+   "seed": 343898947,
    "version": 2,
-   "versionNonce": 1006163805,
+   "versionNonce": 297471597,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "Declarativo: crea, ajusta y borra exactamente\nlo que está en el código; plan antes de aplicar.",
@@ -4595,12 +4595,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re527",
+   "containerId": "15-por-que-cada-tecnologia-re712",
    "originalText": "Declarativo: crea, ajusta y borra exactamente\nlo que está en el código; plan antes de aplicar.",
    "lineHeight": 1.15
   },
   {
-   "id": "WQkhc0yNDdcL5d1iZ8KFv",
+   "id": "OaJMnZXZpTDfzrvp8ey_p",
    "type": "text",
    "x": 1425,
    "y": 1240.45,
@@ -4617,12 +4617,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1042847987,
+   "seed": 1175788259,
    "version": 2,
-   "versionNonce": 150987709,
+   "versionNonce": 629717197,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "Scripts bash con az CLI: había que programar\na mano la idempotencia y el borrado.",
@@ -4631,12 +4631,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re528",
+   "containerId": "15-por-que-cada-tecnologia-re713",
    "originalText": "Scripts bash con az CLI: había que programar\na mano la idempotencia y el borrado.",
    "lineHeight": 1.15
   },
   {
-   "id": "-PVcWGTxqaGImU1XHMSbj",
+   "id": "71GlETSuiFxicm9MD2962",
    "type": "text",
    "x": 2025,
    "y": 1240.45,
@@ -4653,12 +4653,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1915683475,
+   "seed": 1595262595,
    "version": 2,
-   "versionNonce": 1311138845,
+   "versionNonce": 452073261,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "Módulos por entorno y estado con\nbloqueo por equipo.",
@@ -4667,12 +4667,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re529",
+   "containerId": "15-por-que-cada-tecnologia-re714",
    "originalText": "Módulos por entorno y estado con\nbloqueo por equipo.",
    "lineHeight": 1.15
   },
   {
-   "id": "5PCFlhcG5GQFEkQDKud3p",
+   "id": "kOWTenUy37IRtVBgLroJA",
    "type": "text",
    "x": 67.7001953125,
    "y": 1348.5,
@@ -4689,12 +4689,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1492596787,
+   "seed": 1447034403,
    "version": 2,
-   "versionNonce": 1063114877,
+   "versionNonce": 744532365,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833986,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "Declarative Automation Bundles",
@@ -4703,12 +4703,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re530",
+   "containerId": "15-por-que-cada-tecnologia-re715",
    "originalText": "Declarative Automation Bundles",
    "lineHeight": 1.15
   },
   {
-   "id": "QHSZ0IdAc3cr3Vk9wNy8_",
+   "id": "eENkvJH90tqrHQmF8Cl36",
    "type": "text",
    "x": 385,
    "y": 1350.225,
@@ -4725,12 +4725,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1348975059,
+   "seed": 1182941635,
    "version": 2,
-   "versionNonce": 375898333,
+   "versionNonce": 185462765,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "Databricks como código",
@@ -4739,12 +4739,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re531",
+   "containerId": "15-por-que-cada-tecnologia-re716",
    "originalText": "Databricks como código",
    "lineHeight": 1.15
   },
   {
-   "id": "c5_GD69La0dfBxSjOmF48",
+   "id": "I1xHhZBGLIsPW5bWbv1mc",
    "type": "text",
    "x": 745,
    "y": 1340.45,
@@ -4761,12 +4761,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 899090291,
+   "seed": 1761284451,
    "version": 2,
-   "versionNonce": 1490394429,
+   "versionNonce": 84109901,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538503,
    "link": null,
    "locked": false,
    "text": "Jobs, pipeline, dashboard y alertas en\nYAML; dev y prod con el mismo código.",
@@ -4775,12 +4775,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re532",
+   "containerId": "15-por-que-cada-tecnologia-re717",
    "originalText": "Jobs, pipeline, dashboard y alertas en\nYAML; dev y prod con el mismo código.",
    "lineHeight": 1.15
   },
   {
-   "id": "3ZBE7fiLlDA-D5lZt3ONV",
+   "id": "9gHZ1IEGNp_6KW8S1NdYF",
    "type": "text",
    "x": 1425,
    "y": 1340.45,
@@ -4797,12 +4797,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2127274259,
+   "seed": 1324936451,
    "version": 2,
-   "versionNonce": 1577643421,
+   "versionNonce": 1796905133,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "Terraform también para Databricks: más\nverboso para jobs y pipelines.",
@@ -4811,12 +4811,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re533",
+   "containerId": "15-por-que-cada-tecnologia-re718",
    "originalText": "Terraform también para Databricks: más\nverboso para jobs y pipelines.",
    "lineHeight": 1.15
   },
   {
-   "id": "GItoURTx0q2txXIp3oc5O",
+   "id": "eHgABfLHu73qRToj_MsLN",
    "type": "text",
    "x": 2025,
    "y": 1340.45,
@@ -4833,12 +4833,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 360449715,
+   "seed": 1543132323,
    "version": 2,
-   "versionNonce": 355676669,
+   "versionNonce": 922549005,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "Igual: Terraform para la nube,\nbundles para Databricks.",
@@ -4847,12 +4847,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re534",
+   "containerId": "15-por-que-cada-tecnologia-re719",
    "originalText": "Igual: Terraform para la nube,\nbundles para Databricks.",
    "lineHeight": 1.15
   },
   {
-   "id": "-EmJDorxTosxgDRHTEU36",
+   "id": "gcRUfAYzzG4e4ADSIzJcp",
    "type": "text",
    "x": 106.9091796875,
    "y": 1448.5,
@@ -4869,12 +4869,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1884207187,
+   "seed": 2142095427,
    "version": 2,
-   "versionNonce": 190179933,
+   "versionNonce": 1898189165,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "GitHub Actions + OIDC",
@@ -4883,12 +4883,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re535",
+   "containerId": "15-por-que-cada-tecnologia-re720",
    "originalText": "GitHub Actions + OIDC",
    "lineHeight": 1.15
   },
   {
-   "id": "NdZzDARGhgoh3BaeujLI6",
+   "id": "jZf9deF4yzoBbRhEc4wZr",
    "type": "text",
    "x": 385,
    "y": 1450.225,
@@ -4905,12 +4905,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1830434291,
+   "seed": 804374499,
    "version": 2,
-   "versionNonce": 826447549,
+   "versionNonce": 1457085389,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "CI/CD y up/down",
@@ -4919,12 +4919,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re536",
+   "containerId": "15-por-que-cada-tecnologia-re721",
    "originalText": "CI/CD y up/down",
    "lineHeight": 1.15
   },
   {
-   "id": "Fx-rDQkNEH-m-JvA7IJbo",
+   "id": "miFw6fTcN0cvwOPXBLmQ5",
    "type": "text",
    "x": 745,
    "y": 1440.45,
@@ -4941,12 +4941,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1793392531,
+   "seed": 584373123,
    "version": 2,
-   "versionNonce": 1637529373,
+   "versionNonce": 1077303853,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "Sin contraseñas: GitHub firma un token\nque Azure acepta solo para este repo.",
@@ -4955,12 +4955,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re537",
+   "containerId": "15-por-que-cada-tecnologia-re722",
    "originalText": "Sin contraseñas: GitHub firma un token\nque Azure acepta solo para este repo.",
    "lineHeight": 1.15
   },
   {
-   "id": "75HTYPBQ9VNS3ZsK7FbX2",
+   "id": "dZWz5uy63AS6r1ewQCPU6",
    "type": "text",
    "x": 1425,
    "y": 1440.45,
@@ -4977,12 +4977,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 602248499,
+   "seed": 1217751843,
    "version": 2,
-   "versionNonce": 651152253,
+   "versionNonce": 1176800397,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "Service principal con secreto: hay que\nrotarlo y se puede filtrar.",
@@ -4991,12 +4991,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re538",
+   "containerId": "15-por-que-cada-tecnologia-re723",
    "originalText": "Service principal con secreto: hay que\nrotarlo y se puede filtrar.",
    "lineHeight": 1.15
   },
   {
-   "id": "uBQlLK0ico6PY9t-9tdQB",
+   "id": "NtMnLWLu5MMbcKK-HVrk4",
    "type": "text",
    "x": 2025,
    "y": 1440.45,
@@ -5013,12 +5013,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1199732435,
+   "seed": 94506691,
    "version": 2,
-   "versionNonce": 1092834269,
+   "versionNonce": 677212909,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833987,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "Igual; environments con\naprobación por equipo.",
@@ -5027,12 +5027,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re539",
+   "containerId": "15-por-que-cada-tecnologia-re724",
    "originalText": "Igual; environments con\naprobación por equipo.",
    "lineHeight": 1.15
   },
   {
-   "id": "vDUOChwvaflgMKuvyxHUp",
+   "id": "PLGPYh34Ef76bK4njlgxv",
    "type": "text",
    "x": 104.1259765625,
    "y": 1548.5,
@@ -5049,12 +5049,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1414669427,
+   "seed": 748240483,
    "version": 2,
-   "versionNonce": 1822871613,
+   "versionNonce": 1936362829,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833988,
+   "updated": 1795946538504,
    "link": null,
    "locked": false,
    "text": "Playwright + Excalidraw",
@@ -5063,12 +5063,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 17,
-   "containerId": "15-por-que-cada-tecnologia-re540",
+   "containerId": "15-por-que-cada-tecnologia-re725",
    "originalText": "Playwright + Excalidraw",
    "lineHeight": 1.15
   },
   {
-   "id": "UWgfdS8af7ENIr-4n7xS-",
+   "id": "A2-mIMsskQrFr8Cyte6dq",
    "type": "text",
    "x": 385,
    "y": 1550.225,
@@ -5085,12 +5085,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 840637971,
+   "seed": 944339459,
    "version": 2,
-   "versionNonce": 1731969181,
+   "versionNonce": 1722112941,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833988,
+   "updated": 1795946538505,
    "link": null,
    "locked": false,
    "text": "capturas y diagramas",
@@ -5099,12 +5099,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re541",
+   "containerId": "15-por-que-cada-tecnologia-re726",
    "originalText": "capturas y diagramas",
    "lineHeight": 1.15
   },
   {
-   "id": "lv6Jqf_1LOY1Ym86093tE",
+   "id": "bP6-ZG-1cW7NtrPJYE337",
    "type": "text",
    "x": 745,
    "y": 1540.45,
@@ -5121,12 +5121,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 198435763,
+   "seed": 1169244579,
    "version": 2,
-   "versionNonce": 915645693,
+   "versionNonce": 439836173,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833988,
+   "updated": 1795946538505,
    "link": null,
    "locked": false,
    "text": "Capturas reproducibles desde código;\ndiagramas editables y versionados.",
@@ -5135,12 +5135,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 35,
-   "containerId": "15-por-que-cada-tecnologia-re542",
+   "containerId": "15-por-que-cada-tecnologia-re727",
    "originalText": "Capturas reproducibles desde código;\ndiagramas editables y versionados.",
    "lineHeight": 1.15
   },
   {
-   "id": "h_jJAHl0IuF4T-IXQPZfP",
+   "id": "4rhWEmLlPea64Cp8DQ8Vc",
    "type": "text",
    "x": 1425,
    "y": 1550.225,
@@ -5157,12 +5157,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1772287315,
+   "seed": 1308562755,
    "version": 2,
-   "versionNonce": 774896989,
+   "versionNonce": 1696207981,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833988,
+   "updated": 1795946538505,
    "link": null,
    "locked": false,
    "text": "Capturas a mano: se desactualizan.",
@@ -5171,12 +5171,12 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re543",
+   "containerId": "15-por-que-cada-tecnologia-re728",
    "originalText": "Capturas a mano: se desactualizan.",
    "lineHeight": 1.15
   },
   {
-   "id": "Vlkp5ZUfGBGL7OHBNxMW1",
+   "id": "vTD0ZcFMnuPKaiF9BsB8k",
    "type": "text",
    "x": 2025,
    "y": 1550.225,
@@ -5193,12 +5193,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 182375155,
+   "seed": 546403555,
    "version": 2,
-   "versionNonce": 895633853,
+   "versionNonce": 51838669,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833988,
+   "updated": 1795946538505,
    "link": null,
    "locked": false,
    "text": "—",
@@ -5207,7 +5207,7 @@
    "textAlign": "left",
    "verticalAlign": "middle",
    "baseline": 15,
-   "containerId": "15-por-que-cada-tecnologia-re544",
+   "containerId": "15-por-que-cada-tecnologia-re729",
    "originalText": "—",
    "lineHeight": 1.15
   }

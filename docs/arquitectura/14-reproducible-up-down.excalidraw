@@ -4,7 +4,7 @@
  "source": "null",
  "elements": [
   {
-   "id": "14-reproducible-up-down-te315",
+   "id": "14-reproducible-up-down-te500",
    "type": "text",
    "x": 40,
    "y": 20,
@@ -21,12 +21,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1111274941,
+   "seed": 1246440141,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833432,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "text": "Reproducible: toda la plataforma con un botón (y borrarla con otro)",
@@ -40,7 +40,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "14-reproducible-up-down-te316",
+   "id": "14-reproducible-up-down-te501",
    "type": "text",
    "x": 42,
    "y": 76,
@@ -57,12 +57,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 358633619,
+   "seed": 862680195,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833432,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "text": ".github/workflows/plataforma.yml · los mismos datos cada vez (escenario revelado + misma fecha de corte)",
@@ -76,7 +76,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-re317",
+   "id": "14-reproducible-up-down-re502",
    "type": "rectangle",
    "x": 40,
    "y": 160,
@@ -95,17 +95,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 737736221,
+   "seed": 580274477,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833432,
+   "updated": 1795946537916,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li318",
+   "id": "14-reproducible-up-down-li503",
    "type": "line",
    "x": 79.2,
    "y": 172.8,
@@ -122,12 +122,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1691272755,
+   "seed": 800058403,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833432,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "points": [
@@ -171,7 +171,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te319",
+   "id": "14-reproducible-up-down-te504",
    "type": "text",
    "x": 106,
    "y": 176,
@@ -188,12 +188,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 688794237,
+   "seed": 1420729229,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833432,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "text": "up",
@@ -207,7 +207,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "14-reproducible-up-down-te320",
+   "id": "14-reproducible-up-down-te505",
    "type": "text",
    "x": 106,
    "y": 210,
@@ -224,12 +224,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1444775891,
+   "seed": 130314179,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "text": "≈ 60-90 minutos, sin intervención",
@@ -243,7 +243,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-card321",
+   "id": "14-reproducible-up-down-card506",
    "type": "rectangle",
    "x": 70,
    "y": 250,
@@ -262,22 +262,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1245565661,
+   "seed": 416129517,
    "version": 2,
-   "versionNonce": 720097555,
+   "versionNonce": 579345667,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar411",
+     "id": "14-reproducible-up-down-ar596",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el323",
+   "id": "14-reproducible-up-down-el508",
    "type": "ellipse",
    "x": 88.8,
    "y": 298.48,
@@ -294,17 +294,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1600329075,
+   "seed": 1573355363,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re324",
+   "id": "14-reproducible-up-down-re509",
    "type": "rectangle",
    "x": 88.8,
    "y": 269.76,
@@ -321,17 +321,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 202993469,
+   "seed": 1677515853,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li325",
+   "id": "14-reproducible-up-down-li510",
    "type": "line",
    "x": 88.8,
    "y": 269.76,
@@ -348,12 +348,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1877339923,
+   "seed": 201825027,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "points": [
@@ -373,7 +373,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li326",
+   "id": "14-reproducible-up-down-li511",
    "type": "line",
    "x": 127.2,
    "y": 269.76,
@@ -390,12 +390,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1560444829,
+   "seed": 1310050989,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "points": [
@@ -415,7 +415,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li327",
+   "id": "14-reproducible-up-down-li512",
    "type": "line",
    "x": 88.8,
    "y": 282.24,
@@ -434,12 +434,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1243387059,
+   "seed": 520307363,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "points": [
@@ -471,7 +471,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li328",
+   "id": "14-reproducible-up-down-li513",
    "type": "line",
    "x": 88.8,
    "y": 293.76,
@@ -490,12 +490,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1663730685,
+   "seed": 935456013,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "points": [
@@ -527,7 +527,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-el329",
+   "id": "14-reproducible-up-down-el514",
    "type": "ellipse",
    "x": 88.8,
    "y": 264,
@@ -544,17 +544,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 497911379,
+   "seed": 258537027,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te330",
+   "id": "14-reproducible-up-down-te515",
    "type": "text",
    "x": 144,
    "y": 264,
@@ -571,12 +571,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 43187293,
+   "seed": 813351789,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537916,
    "link": null,
    "locked": false,
    "text": "Neon",
@@ -590,7 +590,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te331",
+   "id": "14-reproducible-up-down-te516",
    "type": "text",
    "x": 144,
    "y": 300.4,
@@ -607,12 +607,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1634681843,
+   "seed": 1008154083,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "text": "crea el proyecto del core\n(API de Neon)",
@@ -626,7 +626,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el332",
+   "id": "14-reproducible-up-down-el517",
    "type": "ellipse",
    "x": 52,
    "y": 232,
@@ -643,22 +643,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 588081341,
+   "seed": 478793165,
    "version": 2,
-   "versionNonce": 969546749,
+   "versionNonce": 904987917,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "DIunNXvt6SLg4fhmECQnt"
+     "id": "8aY1HGynLBRQAYdjNxYWZ"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card333",
+   "id": "14-reproducible-up-down-card518",
    "type": "rectangle",
    "x": 536,
    "y": 250,
@@ -677,26 +677,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1835552147,
+   "seed": 605847939,
    "version": 3,
-   "versionNonce": 1445128275,
+   "versionNonce": 1026619459,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar411",
+     "id": "14-reproducible-up-down-ar596",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar412",
+     "id": "14-reproducible-up-down-ar597",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re335",
+   "id": "14-reproducible-up-down-re520",
    "type": "rectangle",
    "x": 550.96,
    "y": 268.8,
@@ -715,17 +715,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 909855005,
+   "seed": 453545005,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el336",
+   "id": "14-reproducible-up-down-el521",
    "type": "ellipse",
    "x": 554.8,
    "y": 271.68,
@@ -742,17 +742,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1422861107,
+   "seed": 1622628643,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el337",
+   "id": "14-reproducible-up-down-el522",
    "type": "ellipse",
    "x": 559.6,
    "y": 271.68,
@@ -769,17 +769,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2106465661,
+   "seed": 736132749,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el338",
+   "id": "14-reproducible-up-down-el523",
    "type": "ellipse",
    "x": 564.4,
    "y": 271.68,
@@ -796,17 +796,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 672979,
+   "seed": 1599487171,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te339",
+   "id": "14-reproducible-up-down-te524",
    "type": "text",
    "x": 555.76,
    "y": 280.32,
@@ -823,12 +823,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 273114589,
+   "seed": 365634797,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "text": ">_",
@@ -842,7 +842,7 @@
    "lineHeight": 1.2
   },
   {
-   "id": "14-reproducible-up-down-te340",
+   "id": "14-reproducible-up-down-te525",
    "type": "text",
    "x": 610,
    "y": 264,
@@ -859,12 +859,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 112210547,
+   "seed": 1536666723,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "text": "Core",
@@ -878,7 +878,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te341",
+   "id": "14-reproducible-up-down-te526",
    "type": "text",
    "x": 610,
    "y": 300.4,
@@ -895,12 +895,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 561553981,
+   "seed": 206700365,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "text": "16 meses de historia\nmisma semilla → mismos datos",
@@ -914,7 +914,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el342",
+   "id": "14-reproducible-up-down-el527",
    "type": "ellipse",
    "x": 518,
    "y": 232,
@@ -931,22 +931,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1233611795,
+   "seed": 424290307,
    "version": 2,
-   "versionNonce": 2000169971,
+   "versionNonce": 1408802275,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "JajV86Jl7EfixI9vzUP20"
+     "id": "fFqZ4OgV1dVzrxBMEQHMA"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card343",
+   "id": "14-reproducible-up-down-card528",
    "type": "rectangle",
    "x": 1002,
    "y": 250,
@@ -965,26 +965,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 100881053,
+   "seed": 365858221,
    "version": 3,
-   "versionNonce": 762130323,
+   "versionNonce": 1565262723,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar412",
+     "id": "14-reproducible-up-down-ar597",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar413",
+     "id": "14-reproducible-up-down-ar598",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li345",
+   "id": "14-reproducible-up-down-li530",
    "type": "line",
    "x": 1021.76,
    "y": 301.44,
@@ -1003,12 +1003,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1283879347,
+   "seed": 1584148387,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "points": [
@@ -1072,7 +1072,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te346",
+   "id": "14-reproducible-up-down-te531",
    "type": "text",
    "x": 1076,
    "y": 264,
@@ -1089,12 +1089,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2056845053,
+   "seed": 829050893,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "text": "Terraform",
@@ -1108,11 +1108,11 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te347",
+   "id": "14-reproducible-up-down-te532",
    "type": "text",
    "x": 1076,
    "y": 300.4,
-   "width": 242.103515625,
+   "width": 269.1298828125,
    "height": 41.4,
    "angle": 0,
    "strokeColor": "#495057",
@@ -1125,26 +1125,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1356055379,
+   "seed": 757875523,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833433,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
-   "text": "RG, Event Hubs, App Service,\nKey Vault, storage, Databricks",
+   "text": "RG, Event Hubs, Container Apps,\nKey Vault, storage, Databricks",
    "fontSize": 18,
    "fontFamily": 2,
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 37,
    "containerId": null,
-   "originalText": "RG, Event Hubs, App Service,\nKey Vault, storage, Databricks",
+   "originalText": "RG, Event Hubs, Container Apps,\nKey Vault, storage, Databricks",
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el348",
+   "id": "14-reproducible-up-down-el533",
    "type": "ellipse",
    "x": 984,
    "y": 232,
@@ -1161,22 +1161,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 700125021,
+   "seed": 1025427053,
    "version": 2,
-   "versionNonce": 887218461,
+   "versionNonce": 1634640941,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "S-WtlcN4Yj-OZbx3XxrqV"
+     "id": "Su6LRGpjF774jPX1rgSA8"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card349",
+   "id": "14-reproducible-up-down-card534",
    "type": "rectangle",
    "x": 1468,
    "y": 250,
@@ -1195,26 +1195,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 784720115,
+   "seed": 1038672611,
    "version": 3,
-   "versionNonce": 1237231315,
+   "versionNonce": 269303491,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar413",
+     "id": "14-reproducible-up-down-ar598",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar414",
+     "id": "14-reproducible-up-down-ar599",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re351",
+   "id": "14-reproducible-up-down-re536",
    "type": "rectangle",
    "x": 1483.92,
    "y": 270.72,
@@ -1233,17 +1233,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1908087741,
+   "seed": 464875725,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537917,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te352",
+   "id": "14-reproducible-up-down-te537",
    "type": "text",
    "x": 1487.76,
    "y": 278.4,
@@ -1260,12 +1260,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1877166739,
+   "seed": 959483523,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537917,
    "link": null,
    "locked": false,
    "text": "{ }",
@@ -1279,7 +1279,7 @@
    "lineHeight": 1.2
   },
   {
-   "id": "14-reproducible-up-down-li353",
+   "id": "14-reproducible-up-down-li538",
    "type": "line",
    "x": 1483.92,
    "y": 278.4,
@@ -1296,12 +1296,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1790614557,
+   "seed": 449302317,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1321,7 +1321,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te354",
+   "id": "14-reproducible-up-down-te539",
    "type": "text",
    "x": 1542,
    "y": 264,
@@ -1338,12 +1338,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 685932595,
+   "seed": 834782755,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "text": "API",
@@ -1357,11 +1357,11 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te355",
+   "id": "14-reproducible-up-down-te540",
    "type": "text",
    "x": 1542,
    "y": 300.4,
-   "width": 202.11328125,
+   "width": 245.654296875,
    "height": 41.4,
    "angle": 0,
    "strokeColor": "#495057",
@@ -1374,26 +1374,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 749408381,
+   "seed": 415195533,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
-   "text": "zip deploy al App Service\n+ health check",
+   "text": "imagen Docker en ACR →\nContainer Apps + health check",
    "fontSize": 18,
    "fontFamily": 2,
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 37,
    "containerId": null,
-   "originalText": "zip deploy al App Service\n+ health check",
+   "originalText": "imagen Docker en ACR →\nContainer Apps + health check",
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el356",
+   "id": "14-reproducible-up-down-el541",
    "type": "ellipse",
    "x": 1450,
    "y": 232,
@@ -1410,22 +1410,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 329908691,
+   "seed": 1586170307,
    "version": 2,
-   "versionNonce": 815541459,
+   "versionNonce": 1926276291,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "4hWtLtJh43j05Zgp4QXWR"
+     "id": "Fw9jDoeLrxArhLcm-32WJ"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card357",
+   "id": "14-reproducible-up-down-card542",
    "type": "rectangle",
    "x": 1934,
    "y": 250,
@@ -1444,26 +1444,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1431173341,
+   "seed": 1792387053,
    "version": 3,
-   "versionNonce": 386616851,
+   "versionNonce": 631810563,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar414",
+     "id": "14-reproducible-up-down-ar599",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar415",
+     "id": "14-reproducible-up-down-ar600",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li359",
+   "id": "14-reproducible-up-down-li544",
    "type": "line",
    "x": 1972,
    "y": 269.76,
@@ -1480,12 +1480,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1766870899,
+   "seed": 346741091,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1517,7 +1517,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li360",
+   "id": "14-reproducible-up-down-li545",
    "type": "line",
    "x": 1972,
    "y": 281.28,
@@ -1534,12 +1534,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1312085309,
+   "seed": 51651149,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1571,7 +1571,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li361",
+   "id": "14-reproducible-up-down-li546",
    "type": "line",
    "x": 1972,
    "y": 292.8,
@@ -1588,12 +1588,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2082203923,
+   "seed": 24098051,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1625,7 +1625,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te362",
+   "id": "14-reproducible-up-down-te547",
    "type": "text",
    "x": 2008,
    "y": 264,
@@ -1642,12 +1642,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1388389789,
+   "seed": 1448366253,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "text": "Databricks",
@@ -1661,7 +1661,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te363",
+   "id": "14-reproducible-up-down-te548",
    "type": "text",
    "x": 2008,
    "y": 300.4,
@@ -1678,12 +1678,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 293818035,
+   "seed": 609754275,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "text": "warehouse, storage credential,\ncatálogo, secretos, grupos",
@@ -1697,7 +1697,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el364",
+   "id": "14-reproducible-up-down-el549",
    "type": "ellipse",
    "x": 1916,
    "y": 232,
@@ -1714,22 +1714,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 908356093,
+   "seed": 37729037,
    "version": 2,
-   "versionNonce": 1367751229,
+   "versionNonce": 1380915021,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "wIw_oAnoWxS7Oej88qlbj"
+     "id": "g-NjKAL8feKAU7iaWh5dc"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card365",
+   "id": "14-reproducible-up-down-card550",
    "type": "rectangle",
    "x": 70,
    "y": 480,
@@ -1748,26 +1748,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2083323987,
+   "seed": 152211523,
    "version": 3,
-   "versionNonce": 340206931,
+   "versionNonce": 1901217091,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar415",
+     "id": "14-reproducible-up-down-ar600",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar416",
+     "id": "14-reproducible-up-down-ar601",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li367",
+   "id": "14-reproducible-up-down-li552",
    "type": "line",
    "x": 108,
    "y": 497.84,
@@ -1784,12 +1784,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1767907933,
+   "seed": 860866925,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1821,7 +1821,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li368",
+   "id": "14-reproducible-up-down-li553",
    "type": "line",
    "x": 108,
    "y": 510.32,
@@ -1838,12 +1838,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1978629619,
+   "seed": 1098747875,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1875,7 +1875,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li369",
+   "id": "14-reproducible-up-down-li554",
    "type": "line",
    "x": 108,
    "y": 522.8,
@@ -1892,12 +1892,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1095093949,
+   "seed": 1255019469,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -1929,7 +1929,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te370",
+   "id": "14-reproducible-up-down-te555",
    "type": "text",
    "x": 144,
    "y": 494,
@@ -1946,12 +1946,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 970016659,
+   "seed": 531078019,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "text": "Bundle",
@@ -1965,7 +1965,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te371",
+   "id": "14-reproducible-up-down-te556",
    "type": "text",
    "x": 144,
    "y": 530.4,
@@ -1982,12 +1982,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2088169245,
+   "seed": 1154748973,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "text": "pipeline, jobs, dashboard,\nalertas + backfill al Volume",
@@ -2001,7 +2001,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el372",
+   "id": "14-reproducible-up-down-el557",
    "type": "ellipse",
    "x": 52,
    "y": 462,
@@ -2018,22 +2018,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1577639219,
+   "seed": 802108195,
    "version": 2,
-   "versionNonce": 1082218931,
+   "versionNonce": 136288163,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "OG1St_MiRD3K4KbPphpYr"
+     "id": "evmVZSn63Dk9y62n0ghSA"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card373",
+   "id": "14-reproducible-up-down-card558",
    "type": "rectangle",
    "x": 536,
    "y": 480,
@@ -2052,26 +2052,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 157614973,
+   "seed": 1581991053,
    "version": 3,
-   "versionNonce": 325463187,
+   "versionNonce": 155062403,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar416",
+     "id": "14-reproducible-up-down-ar601",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar417",
+     "id": "14-reproducible-up-down-ar602",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li375",
+   "id": "14-reproducible-up-down-li560",
    "type": "line",
    "x": 594.1394365808628,
    "y": 514.7499085850694,
@@ -2088,12 +2088,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1845280467,
+   "seed": 1919080131,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "points": [
@@ -2237,7 +2237,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-el376",
+   "id": "14-reproducible-up-down-el561",
    "type": "ellipse",
    "x": 567.1456,
    "y": 511.1456,
@@ -2254,17 +2254,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 206670813,
+   "seed": 2062363373,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te377",
+   "id": "14-reproducible-up-down-te562",
    "type": "text",
    "x": 610,
    "y": 494,
@@ -2281,12 +2281,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1145269363,
+   "seed": 1442907747,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833434,
+   "updated": 1795946537918,
    "link": null,
    "locked": false,
    "text": "Bootstrap",
@@ -2300,7 +2300,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te378",
+   "id": "14-reproducible-up-down-te563",
    "type": "text",
    "x": 610,
    "y": 530.4,
@@ -2317,12 +2317,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 625870909,
+   "seed": 1262699853,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "text": "carga completa → pipeline →\nsnapshot → vistas",
@@ -2336,7 +2336,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el379",
+   "id": "14-reproducible-up-down-el564",
    "type": "ellipse",
    "x": 518,
    "y": 462,
@@ -2353,22 +2353,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 614688275,
+   "seed": 1903706627,
    "version": 2,
-   "versionNonce": 277849949,
+   "versionNonce": 1980948077,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "qckdRERR9vuwHoREoKcbO"
+     "id": "TFv4tqh2LLNs7B_zooAot"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card380",
+   "id": "14-reproducible-up-down-card565",
    "type": "rectangle",
    "x": 1002,
    "y": 480,
@@ -2387,26 +2387,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1983641757,
+   "seed": 849810349,
    "version": 3,
-   "versionNonce": 2036098003,
+   "versionNonce": 111152067,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar417",
+     "id": "14-reproducible-up-down-ar602",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar418",
+     "id": "14-reproducible-up-down-ar603",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re382",
+   "id": "14-reproducible-up-down-re567",
    "type": "rectangle",
    "x": 1016.96,
    "y": 508.4,
@@ -2425,17 +2425,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 370355123,
+   "seed": 2110196131,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re383",
+   "id": "14-reproducible-up-down-re568",
    "type": "rectangle",
    "x": 1026.56,
    "y": 508.4,
@@ -2454,17 +2454,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1758256381,
+   "seed": 1833047565,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re384",
+   "id": "14-reproducible-up-down-re569",
    "type": "rectangle",
    "x": 1036.16,
    "y": 508.4,
@@ -2483,17 +2483,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2092514643,
+   "seed": 270261571,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re385",
+   "id": "14-reproducible-up-down-re570",
    "type": "rectangle",
    "x": 1045.76,
    "y": 508.4,
@@ -2512,17 +2512,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 880948573,
+   "seed": 1980615789,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-ar386",
+   "id": "14-reproducible-up-down-ar571",
    "type": "arrow",
    "x": 1016,
    "y": 535.28,
@@ -2539,12 +2539,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1944853235,
+   "seed": 332741859,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "points": [
@@ -2564,7 +2564,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-te387",
+   "id": "14-reproducible-up-down-te572",
    "type": "text",
    "x": 1076,
    "y": 494,
@@ -2581,12 +2581,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 615350717,
+   "seed": 752072397,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "text": "En vivo",
@@ -2600,7 +2600,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te388",
+   "id": "14-reproducible-up-down-te573",
    "type": "text",
    "x": 1076,
    "y": 530.4,
@@ -2617,12 +2617,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1748124819,
+   "seed": 75606147,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "text": "webhooks → API → Event Hubs\n→ corrida horaria",
@@ -2636,7 +2636,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el389",
+   "id": "14-reproducible-up-down-el574",
    "type": "ellipse",
    "x": 984,
    "y": 462,
@@ -2653,22 +2653,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 510673437,
+   "seed": 1009603885,
    "version": 2,
-   "versionNonce": 333918867,
+   "versionNonce": 398259843,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "kjew70P0UkAeD-kFKXvAY"
+     "id": "IWtH9x9ciVvz_FYp_MyRU"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card390",
+   "id": "14-reproducible-up-down-card575",
    "type": "rectangle",
    "x": 1468,
    "y": 480,
@@ -2687,26 +2687,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1900165683,
+   "seed": 1742708771,
    "version": 3,
-   "versionNonce": 2115881747,
+   "versionNonce": 1168914179,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar418",
+     "id": "14-reproducible-up-down-ar603",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar419",
+     "id": "14-reproducible-up-down-ar604",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li392",
+   "id": "14-reproducible-up-down-li577",
    "type": "line",
    "x": 1506,
    "y": 503.6,
@@ -2723,12 +2723,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1723594365,
+   "seed": 1065625485,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "points": [
@@ -2748,7 +2748,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-el393",
+   "id": "14-reproducible-up-down-el578",
    "type": "ellipse",
    "x": 1503.12,
    "y": 494,
@@ -2765,17 +2765,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1812102099,
+   "seed": 131965891,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re394",
+   "id": "14-reproducible-up-down-re579",
    "type": "rectangle",
    "x": 1482.96,
    "y": 511.28,
@@ -2794,17 +2794,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 676470493,
+   "seed": 689024493,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re395",
+   "id": "14-reproducible-up-down-re580",
    "type": "rectangle",
    "x": 1524.24,
    "y": 511.28,
@@ -2823,17 +2823,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1418299763,
+   "seed": 1822045027,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re396",
+   "id": "14-reproducible-up-down-re581",
    "type": "rectangle",
    "x": 1487.76,
    "y": 503.6,
@@ -2852,17 +2852,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 969161533,
+   "seed": 1742694477,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el397",
+   "id": "14-reproducible-up-down-el582",
    "type": "ellipse",
    "x": 1494.96,
    "y": 511.28,
@@ -2879,17 +2879,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1612571411,
+   "seed": 375639811,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el398",
+   "id": "14-reproducible-up-down-el583",
    "type": "ellipse",
    "x": 1510.32,
    "y": 511.28,
@@ -2906,17 +2906,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 594791325,
+   "seed": 1304876717,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li399",
+   "id": "14-reproducible-up-down-li584",
    "type": "line",
    "x": 1497.36,
    "y": 525.68,
@@ -2935,12 +2935,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1463158963,
+   "seed": 2008610467,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "points": [
@@ -2964,7 +2964,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-re400",
+   "id": "14-reproducible-up-down-re585",
    "type": "rectangle",
    "x": 1496.4,
    "y": 534.32,
@@ -2983,17 +2983,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1704087549,
+   "seed": 896629005,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te401",
+   "id": "14-reproducible-up-down-te586",
    "type": "text",
    "x": 1542,
    "y": 494,
@@ -3010,12 +3010,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 796424787,
+   "seed": 793258563,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "text": "Genie",
@@ -3029,7 +3029,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te402",
+   "id": "14-reproducible-up-down-te587",
    "type": "text",
    "x": 1542,
    "y": 530.4,
@@ -3046,12 +3046,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2116110429,
+   "seed": 1750650733,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "text": "deploy + evaluación +\npreguntas ambiguas",
@@ -3065,7 +3065,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el403",
+   "id": "14-reproducible-up-down-el588",
    "type": "ellipse",
    "x": 1450,
    "y": 462,
@@ -3082,22 +3082,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1706801139,
+   "seed": 32500195,
    "version": 2,
-   "versionNonce": 1269213309,
+   "versionNonce": 1946843533,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "5XyWZO0ko7oistC9o41tM"
+     "id": "p648YUtfUGESkqLiEeTNQ"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-card404",
+   "id": "14-reproducible-up-down-card589",
    "type": "rectangle",
    "x": 1934,
    "y": 480,
@@ -3116,22 +3116,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 787625149,
+   "seed": 1153849805,
    "version": 2,
-   "versionNonce": 2096689331,
+   "versionNonce": 1907646115,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar419",
+     "id": "14-reproducible-up-down-ar604",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li406",
+   "id": "14-reproducible-up-down-li591",
    "type": "line",
    "x": 1948.96,
    "y": 518,
@@ -3150,12 +3150,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 403063187,
+   "seed": 348042627,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "points": [
@@ -3187,7 +3187,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-el407",
+   "id": "14-reproducible-up-down-el592",
    "type": "ellipse",
    "x": 1965.28,
    "y": 511.28,
@@ -3204,17 +3204,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 61248797,
+   "seed": 601069613,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te408",
+   "id": "14-reproducible-up-down-te593",
    "type": "text",
    "x": 2008,
    "y": 494,
@@ -3231,12 +3231,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1603180339,
+   "seed": 1727204643,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537919,
    "link": null,
    "locked": false,
    "text": "Capturas",
@@ -3250,7 +3250,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te409",
+   "id": "14-reproducible-up-down-te594",
    "type": "text",
    "x": 2008,
    "y": 530.4,
@@ -3267,12 +3267,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 397404541,
+   "seed": 2137655949,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "text": "UI con Playwright + API\n→ commit al repo",
@@ -3286,7 +3286,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-el410",
+   "id": "14-reproducible-up-down-el595",
    "type": "ellipse",
    "x": 1916,
    "y": 462,
@@ -3303,22 +3303,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1790654675,
+   "seed": 201027779,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "cUJwmtUc6EQHU02bjHyKQ"
+     "id": "fSJO39-KDVkXRH6nafcpD"
     }
    ],
-   "updated": 1795945833435,
+   "updated": 1795946537920,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-ar411",
+   "id": "14-reproducible-up-down-ar596",
    "type": "arrow",
    "x": 498,
    "y": 340,
@@ -3335,12 +3335,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 474984925,
+   "seed": 1480798445,
    "version": 3,
-   "versionNonce": 658750877,
+   "versionNonce": 1062627501,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "points": [
@@ -3355,12 +3355,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card321",
+    "elementId": "14-reproducible-up-down-card506",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card333",
+    "elementId": "14-reproducible-up-down-card518",
     "focus": 0,
     "gap": 8
    },
@@ -3368,7 +3368,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar412",
+   "id": "14-reproducible-up-down-ar597",
    "type": "arrow",
    "x": 964,
    "y": 340,
@@ -3385,12 +3385,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1461888627,
+   "seed": 628514915,
    "version": 3,
-   "versionNonce": 1075624541,
+   "versionNonce": 615244141,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "points": [
@@ -3405,12 +3405,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card333",
+    "elementId": "14-reproducible-up-down-card518",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card343",
+    "elementId": "14-reproducible-up-down-card528",
     "focus": 0,
     "gap": 8
    },
@@ -3418,7 +3418,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar413",
+   "id": "14-reproducible-up-down-ar598",
    "type": "arrow",
    "x": 1430,
    "y": 340,
@@ -3435,12 +3435,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 513240637,
+   "seed": 1541966669,
    "version": 3,
-   "versionNonce": 250447645,
+   "versionNonce": 1879714349,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "points": [
@@ -3455,12 +3455,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card343",
+    "elementId": "14-reproducible-up-down-card528",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card349",
+    "elementId": "14-reproducible-up-down-card534",
     "focus": 0,
     "gap": 8
    },
@@ -3468,7 +3468,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar414",
+   "id": "14-reproducible-up-down-ar599",
    "type": "arrow",
    "x": 1896,
    "y": 340,
@@ -3485,12 +3485,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1267425299,
+   "seed": 489839619,
    "version": 3,
-   "versionNonce": 872555485,
+   "versionNonce": 830292717,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "points": [
@@ -3505,12 +3505,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card349",
+    "elementId": "14-reproducible-up-down-card534",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card357",
+    "elementId": "14-reproducible-up-down-card542",
     "focus": 0,
     "gap": 8
    },
@@ -3518,7 +3518,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar415",
+   "id": "14-reproducible-up-down-ar600",
    "type": "arrow",
    "x": 2144,
    "y": 438,
@@ -3535,12 +3535,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 224960157,
+   "seed": 1253284269,
    "version": 3,
-   "versionNonce": 749113501,
+   "versionNonce": 1712401325,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "points": [
@@ -3563,12 +3563,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card357",
+    "elementId": "14-reproducible-up-down-card542",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card365",
+    "elementId": "14-reproducible-up-down-card550",
     "focus": 0,
     "gap": 8
    },
@@ -3576,7 +3576,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar416",
+   "id": "14-reproducible-up-down-ar601",
    "type": "arrow",
    "x": 498,
    "y": 570,
@@ -3593,12 +3593,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1374414259,
+   "seed": 523101091,
    "version": 3,
-   "versionNonce": 321310045,
+   "versionNonce": 936502381,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -3613,12 +3613,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card365",
+    "elementId": "14-reproducible-up-down-card550",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card373",
+    "elementId": "14-reproducible-up-down-card558",
     "focus": 0,
     "gap": 8
    },
@@ -3626,7 +3626,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar417",
+   "id": "14-reproducible-up-down-ar602",
    "type": "arrow",
    "x": 964,
    "y": 570,
@@ -3643,12 +3643,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2138358525,
+   "seed": 500030477,
    "version": 3,
-   "versionNonce": 1590614557,
+   "versionNonce": 1036741933,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -3663,12 +3663,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card373",
+    "elementId": "14-reproducible-up-down-card558",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card380",
+    "elementId": "14-reproducible-up-down-card565",
     "focus": 0,
     "gap": 8
    },
@@ -3676,7 +3676,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar418",
+   "id": "14-reproducible-up-down-ar603",
    "type": "arrow",
    "x": 1430,
    "y": 570,
@@ -3693,12 +3693,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1902819155,
+   "seed": 1402435395,
    "version": 3,
-   "versionNonce": 602584797,
+   "versionNonce": 1007273453,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -3713,12 +3713,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card380",
+    "elementId": "14-reproducible-up-down-card565",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card390",
+    "elementId": "14-reproducible-up-down-card575",
     "focus": 0,
     "gap": 8
    },
@@ -3726,7 +3726,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-ar419",
+   "id": "14-reproducible-up-down-ar604",
    "type": "arrow",
    "x": 1896,
    "y": 570,
@@ -3743,12 +3743,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 960322397,
+   "seed": 1831916141,
    "version": 3,
-   "versionNonce": 1405510557,
+   "versionNonce": 1670966957,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -3763,12 +3763,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card390",
+    "elementId": "14-reproducible-up-down-card575",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card404",
+    "elementId": "14-reproducible-up-down-card589",
     "focus": 0,
     "gap": 8
    },
@@ -3776,7 +3776,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-re420",
+   "id": "14-reproducible-up-down-re605",
    "type": "rectangle",
    "x": 40,
    "y": 760,
@@ -3795,17 +3795,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 140399859,
+   "seed": 1489868515,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537920,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li421",
+   "id": "14-reproducible-up-down-li606",
    "type": "line",
    "x": 76,
    "y": 774,
@@ -3822,12 +3822,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1930684349,
+   "seed": 363199693,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "points": [
@@ -3855,7 +3855,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te422",
+   "id": "14-reproducible-up-down-te607",
    "type": "text",
    "x": 73.2,
    "y": 784,
@@ -3872,12 +3872,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1716338323,
+   "seed": 2103362179,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "text": "!",
@@ -3891,7 +3891,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te423",
+   "id": "14-reproducible-up-down-te608",
    "type": "text",
    "x": 106,
    "y": 776,
@@ -3908,12 +3908,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1595533341,
+   "seed": 516348717,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833435,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "text": "down",
@@ -3927,7 +3927,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "14-reproducible-up-down-te424",
+   "id": "14-reproducible-up-down-te609",
    "type": "text",
    "x": 106,
    "y": 810,
@@ -3944,12 +3944,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 636351539,
+   "seed": 973699619,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "text": "≈ 15 minutos · el orden importa",
@@ -3963,7 +3963,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-card425",
+   "id": "14-reproducible-up-down-card610",
    "type": "rectangle",
    "x": 70,
    "y": 850,
@@ -3982,22 +3982,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1866521725,
+   "seed": 1627188621,
    "version": 2,
-   "versionNonce": 1822319187,
+   "versionNonce": 630624835,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar438",
+     "id": "14-reproducible-up-down-ar623",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li427",
+   "id": "14-reproducible-up-down-li612",
    "type": "line",
    "x": 104,
    "y": 867.2,
@@ -4014,12 +4014,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1193735635,
+   "seed": 1807498691,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "points": [
@@ -4051,7 +4051,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li428",
+   "id": "14-reproducible-up-down-li613",
    "type": "line",
    "x": 104,
    "y": 877.6,
@@ -4068,12 +4068,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1531593949,
+   "seed": 1803662317,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "points": [
@@ -4105,7 +4105,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li429",
+   "id": "14-reproducible-up-down-li614",
    "type": "line",
    "x": 104,
    "y": 888,
@@ -4122,12 +4122,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 151962483,
+   "seed": 1301646691,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "points": [
@@ -4159,7 +4159,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te430",
+   "id": "14-reproducible-up-down-te615",
    "type": "text",
    "x": 136,
    "y": 864,
@@ -4176,12 +4176,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1724358973,
+   "seed": 710848077,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "text": "Unity Catalog",
@@ -4195,7 +4195,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te431",
+   "id": "14-reproducible-up-down-te616",
    "type": "text",
    "x": 136,
    "y": 896.35,
@@ -4212,12 +4212,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 65789203,
+   "seed": 853797123,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "text": "DROP CATALOG, external location y\ncredencial (viven en la cuenta)",
@@ -4231,7 +4231,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-card432",
+   "id": "14-reproducible-up-down-card617",
    "type": "rectangle",
    "x": 630,
    "y": 850,
@@ -4250,26 +4250,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1729786269,
+   "seed": 1282235565,
    "version": 3,
-   "versionNonce": 1657940371,
+   "versionNonce": 1217600899,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar438",
+     "id": "14-reproducible-up-down-ar623",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar444",
+     "id": "14-reproducible-up-down-ar629",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el434",
+   "id": "14-reproducible-up-down-el619",
    "type": "ellipse",
    "x": 656.8,
    "y": 865.6,
@@ -4286,17 +4286,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 53789363,
+   "seed": 19255459,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li435",
+   "id": "14-reproducible-up-down-li620",
    "type": "line",
    "x": 648,
    "y": 902.4,
@@ -4315,12 +4315,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 158610941,
+   "seed": 1767325453,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537920,
    "link": null,
    "locked": false,
    "points": [
@@ -4356,7 +4356,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te436",
+   "id": "14-reproducible-up-down-te621",
    "type": "text",
    "x": 696,
    "y": 864,
@@ -4373,12 +4373,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 529527891,
+   "seed": 1779024963,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537921,
    "link": null,
    "locked": false,
    "text": "Usuario de capturas",
@@ -4392,7 +4392,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te437",
+   "id": "14-reproducible-up-down-te622",
    "type": "text",
    "x": 696,
    "y": 896.35,
@@ -4409,12 +4409,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1490447965,
+   "seed": 1737872749,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537921,
    "link": null,
    "locked": false,
    "text": "se borra de Entra ID",
@@ -4428,7 +4428,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-ar438",
+   "id": "14-reproducible-up-down-ar623",
    "type": "arrow",
    "x": 598,
    "y": 905,
@@ -4445,12 +4445,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 416543219,
+   "seed": 1701725155,
    "version": 3,
-   "versionNonce": 2091769949,
+   "versionNonce": 310699885,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -4465,12 +4465,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card425",
+    "elementId": "14-reproducible-up-down-card610",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card432",
+    "elementId": "14-reproducible-up-down-card617",
     "focus": 0,
     "gap": 8
    },
@@ -4478,7 +4478,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-card439",
+   "id": "14-reproducible-up-down-card624",
    "type": "rectangle",
    "x": 70,
    "y": 990,
@@ -4497,26 +4497,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 68328125,
+   "seed": 577937357,
    "version": 3,
-   "versionNonce": 296558803,
+   "versionNonce": 1406523587,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar444",
+     "id": "14-reproducible-up-down-ar629",
      "type": "arrow"
     },
     {
-     "id": "14-reproducible-up-down-ar456",
+     "id": "14-reproducible-up-down-ar641",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li441",
+   "id": "14-reproducible-up-down-li626",
    "type": "line",
    "x": 88.8,
    "y": 1035.2,
@@ -4535,12 +4535,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1879522195,
+   "seed": 1801572227,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537922,
    "link": null,
    "locked": false,
    "points": [
@@ -4604,7 +4604,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-te442",
+   "id": "14-reproducible-up-down-te627",
    "type": "text",
    "x": 136,
    "y": 1004,
@@ -4621,12 +4621,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1674197789,
+   "seed": 1342643757,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537922,
    "link": null,
    "locked": false,
    "text": "terraform destroy",
@@ -4640,7 +4640,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te443",
+   "id": "14-reproducible-up-down-te628",
    "type": "text",
    "x": 136,
    "y": 1036.35,
@@ -4657,12 +4657,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1096831283,
+   "seed": 1847781155,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537922,
    "link": null,
    "locked": false,
    "text": "borra todo Azure, purga Key Vault\ny el storage del estado",
@@ -4676,7 +4676,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-ar444",
+   "id": "14-reproducible-up-down-ar629",
    "type": "arrow",
    "x": 638,
    "y": 968,
@@ -4693,12 +4693,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1081003901,
+   "seed": 658296973,
    "version": 3,
-   "versionNonce": 166538525,
+   "versionNonce": 333033517,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -4713,12 +4713,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card432",
+    "elementId": "14-reproducible-up-down-card617",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card439",
+    "elementId": "14-reproducible-up-down-card624",
     "focus": 0,
     "gap": 8
    },
@@ -4726,7 +4726,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-card445",
+   "id": "14-reproducible-up-down-card630",
    "type": "rectangle",
    "x": 630,
    "y": 990,
@@ -4745,22 +4745,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1581626067,
+   "seed": 337644227,
    "version": 2,
-   "versionNonce": 395808371,
+   "versionNonce": 1438894179,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "14-reproducible-up-down-ar456",
+     "id": "14-reproducible-up-down-ar641",
      "type": "arrow"
     }
    ],
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el447",
+   "id": "14-reproducible-up-down-el632",
    "type": "ellipse",
    "x": 648,
    "y": 1032.4,
@@ -4777,17 +4777,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1480710109,
+   "seed": 1171076845,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re448",
+   "id": "14-reproducible-up-down-re633",
    "type": "rectangle",
    "x": 648,
    "y": 1008.8,
@@ -4804,17 +4804,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 659415155,
+   "seed": 838318691,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li449",
+   "id": "14-reproducible-up-down-li634",
    "type": "line",
    "x": 648,
    "y": 1008.8,
@@ -4831,12 +4831,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 626316349,
+   "seed": 1447153997,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "points": [
@@ -4856,7 +4856,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li450",
+   "id": "14-reproducible-up-down-li635",
    "type": "line",
    "x": 680,
    "y": 1008.8,
@@ -4873,12 +4873,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 641686035,
+   "seed": 75003395,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "points": [
@@ -4898,7 +4898,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li451",
+   "id": "14-reproducible-up-down-li636",
    "type": "line",
    "x": 648,
    "y": 1019.2,
@@ -4917,12 +4917,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1669940381,
+   "seed": 1978933165,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "points": [
@@ -4954,7 +4954,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li452",
+   "id": "14-reproducible-up-down-li637",
    "type": "line",
    "x": 648,
    "y": 1028.8,
@@ -4973,12 +4973,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1745919923,
+   "seed": 715177379,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "points": [
@@ -5010,7 +5010,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-el453",
+   "id": "14-reproducible-up-down-el638",
    "type": "ellipse",
    "x": 648,
    "y": 1004,
@@ -5027,17 +5027,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1452321021,
+   "seed": 1527620109,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te454",
+   "id": "14-reproducible-up-down-te639",
    "type": "text",
    "x": 696,
    "y": 1004,
@@ -5054,12 +5054,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 384315731,
+   "seed": 1604260163,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "text": "Neon",
@@ -5073,7 +5073,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-te455",
+   "id": "14-reproducible-up-down-te640",
    "type": "text",
    "x": 696,
    "y": 1036.35,
@@ -5090,12 +5090,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1340899677,
+   "seed": 981981293,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "text": "borra el proyecto y los datos",
@@ -5109,7 +5109,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-ar456",
+   "id": "14-reproducible-up-down-ar641",
    "type": "arrow",
    "x": 598,
    "y": 1045,
@@ -5126,12 +5126,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1411157747,
+   "seed": 1959915747,
    "version": 3,
-   "versionNonce": 63982045,
+   "versionNonce": 1604536557,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "points": [
@@ -5146,12 +5146,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "14-reproducible-up-down-card439",
+    "elementId": "14-reproducible-up-down-card624",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "14-reproducible-up-down-card445",
+    "elementId": "14-reproducible-up-down-card630",
     "focus": 0,
     "gap": 8
    },
@@ -5159,7 +5159,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "14-reproducible-up-down-re457",
+   "id": "14-reproducible-up-down-re642",
    "type": "rectangle",
    "x": 1240,
    "y": 760,
@@ -5178,17 +5178,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1961774525,
+   "seed": 1848394445,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-li458",
+   "id": "14-reproducible-up-down-li643",
    "type": "line",
    "x": 1268,
    "y": 778,
@@ -5205,12 +5205,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1379154067,
+   "seed": 197647491,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "points": [
@@ -5230,7 +5230,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-li459",
+   "id": "14-reproducible-up-down-li644",
    "type": "line",
    "x": 1268,
    "y": 796.8,
@@ -5249,12 +5249,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1152880157,
+   "seed": 1519673645,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "points": [
@@ -5278,7 +5278,7 @@
    "endArrowhead": null
   },
   {
-   "id": "14-reproducible-up-down-el460",
+   "id": "14-reproducible-up-down-el645",
    "type": "ellipse",
    "x": 1264,
    "y": 774,
@@ -5295,17 +5295,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 786804275,
+   "seed": 272585763,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el461",
+   "id": "14-reproducible-up-down-el646",
    "type": "ellipse",
    "x": 1264,
    "y": 802,
@@ -5322,17 +5322,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1580843645,
+   "seed": 355054477,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-el462",
+   "id": "14-reproducible-up-down-el647",
    "type": "ellipse",
    "x": 1280,
    "y": 779.2,
@@ -5349,17 +5349,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 219639763,
+   "seed": 1915148227,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833436,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te463",
+   "id": "14-reproducible-up-down-te648",
    "type": "text",
    "x": 1306,
    "y": 776,
@@ -5376,12 +5376,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 104229597,
+   "seed": 1243986413,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "text": "Qué queda después de 'down'",
@@ -5395,7 +5395,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "14-reproducible-up-down-te464",
+   "id": "14-reproducible-up-down-te649",
    "type": "text",
    "x": 1306,
    "y": 810,
@@ -5412,12 +5412,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1860173171,
+   "seed": 530376547,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "text": "la evidencia vive en el repo",
@@ -5431,7 +5431,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "14-reproducible-up-down-re465",
+   "id": "14-reproducible-up-down-re650",
    "type": "rectangle",
    "x": 1270,
    "y": 850,
@@ -5448,22 +5448,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1832847165,
+   "seed": 1653732429,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Uo4q62SnZ2Em-gSCbIDQ8"
+     "id": "KRd06SZdxFaGE8NjSl_g2"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-re466",
+   "id": "14-reproducible-up-down-re651",
    "type": "rectangle",
    "x": 1820,
    "y": 850,
@@ -5480,22 +5480,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1334171411,
+   "seed": 1055916803,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "hEWrqoWSfWUpTc4b-gTdO"
+     "id": "ZVCagQK1jTtQqUsEwiJ9q"
     }
    ],
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false
   },
   {
-   "id": "14-reproducible-up-down-te467",
+   "id": "14-reproducible-up-down-te652",
    "type": "text",
    "x": 40,
    "y": 1170,
@@ -5512,12 +5512,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 901060509,
+   "seed": 1783095981,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "text": "AndesCrédito · Mauricio Nahuel García · github.com/MauricioGarcia98/Andes-credito",
@@ -5531,7 +5531,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "DIunNXvt6SLg4fhmECQnt",
+   "id": "8aY1HGynLBRQAYdjNxYWZ",
    "type": "text",
    "x": 67.82597503264596,
    "y": 244.81877707974303,
@@ -5548,12 +5548,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2105506995,
+   "seed": 681487011,
    "version": 2,
-   "versionNonce": 879980115,
+   "versionNonce": 559373891,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537923,
    "link": null,
    "locked": false,
    "text": "1",
@@ -5562,12 +5562,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el332",
+   "containerId": "14-reproducible-up-down-el517",
    "originalText": "1",
    "lineHeight": 1.15
   },
   {
-   "id": "JajV86Jl7EfixI9vzUP20",
+   "id": "fFqZ4OgV1dVzrxBMEQHMA",
    "type": "text",
    "x": 533.8259750326459,
    "y": 244.81877707974303,
@@ -5584,12 +5584,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 293573725,
+   "seed": 1225186157,
    "version": 2,
-   "versionNonce": 1487339709,
+   "versionNonce": 2077418957,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "2",
@@ -5598,12 +5598,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el342",
+   "containerId": "14-reproducible-up-down-el527",
    "originalText": "2",
    "lineHeight": 1.15
   },
   {
-   "id": "S-WtlcN4Yj-OZbx3XxrqV",
+   "id": "Su6LRGpjF774jPX1rgSA8",
    "type": "text",
    "x": 999.8259750326459,
    "y": 244.81877707974303,
@@ -5620,12 +5620,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 701773203,
+   "seed": 194046339,
    "version": 2,
-   "versionNonce": 1803422515,
+   "versionNonce": 761184547,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "3",
@@ -5634,12 +5634,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el348",
+   "containerId": "14-reproducible-up-down-el533",
    "originalText": "3",
    "lineHeight": 1.15
   },
   {
-   "id": "4hWtLtJh43j05Zgp4QXWR",
+   "id": "Fw9jDoeLrxArhLcm-32WJ",
    "type": "text",
    "x": 1465.825975032646,
    "y": 244.81877707974303,
@@ -5656,12 +5656,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 463582589,
+   "seed": 1841534605,
    "version": 2,
-   "versionNonce": 1479015901,
+   "versionNonce": 1535851757,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "4",
@@ -5670,12 +5670,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el356",
+   "containerId": "14-reproducible-up-down-el541",
    "originalText": "4",
    "lineHeight": 1.15
   },
   {
-   "id": "wIw_oAnoWxS7Oej88qlbj",
+   "id": "g-NjKAL8feKAU7iaWh5dc",
    "type": "text",
    "x": 1931.825975032646,
    "y": 244.81877707974303,
@@ -5692,12 +5692,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 482679411,
+   "seed": 1669665891,
    "version": 2,
-   "versionNonce": 482300947,
+   "versionNonce": 256544771,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "5",
@@ -5706,12 +5706,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el364",
+   "containerId": "14-reproducible-up-down-el549",
    "originalText": "5",
    "lineHeight": 1.15
   },
   {
-   "id": "OG1St_MiRD3K4KbPphpYr",
+   "id": "evmVZSn63Dk9y62n0ghSA",
    "type": "text",
    "x": 67.82597503264596,
    "y": 474.8187770797431,
@@ -5728,12 +5728,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 278784669,
+   "seed": 1281926573,
    "version": 2,
-   "versionNonce": 102797053,
+   "versionNonce": 1023502349,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833437,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "6",
@@ -5742,12 +5742,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el372",
+   "containerId": "14-reproducible-up-down-el557",
    "originalText": "6",
    "lineHeight": 1.15
   },
   {
-   "id": "qckdRERR9vuwHoREoKcbO",
+   "id": "TFv4tqh2LLNs7B_zooAot",
    "type": "text",
    "x": 533.8259750326459,
    "y": 474.8187770797431,
@@ -5764,12 +5764,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1429318483,
+   "seed": 473082691,
    "version": 2,
-   "versionNonce": 1059506419,
+   "versionNonce": 1340230371,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "7",
@@ -5778,12 +5778,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el379",
+   "containerId": "14-reproducible-up-down-el564",
    "originalText": "7",
    "lineHeight": 1.15
   },
   {
-   "id": "kjew70P0UkAeD-kFKXvAY",
+   "id": "IWtH9x9ciVvz_FYp_MyRU",
    "type": "text",
    "x": 999.8259750326459,
    "y": 474.8187770797431,
@@ -5800,12 +5800,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1111274429,
+   "seed": 1315342541,
    "version": 2,
-   "versionNonce": 1732850717,
+   "versionNonce": 127264557,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "8",
@@ -5814,12 +5814,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el389",
+   "containerId": "14-reproducible-up-down-el574",
    "originalText": "8",
    "lineHeight": 1.15
   },
   {
-   "id": "5XyWZO0ko7oistC9o41tM",
+   "id": "p648YUtfUGESkqLiEeTNQ",
    "type": "text",
    "x": 1465.825975032646,
    "y": 474.8187770797431,
@@ -5836,12 +5836,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1948870707,
+   "seed": 1384197667,
    "version": 2,
-   "versionNonce": 634644947,
+   "versionNonce": 52261315,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "9",
@@ -5850,12 +5850,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 20,
-   "containerId": "14-reproducible-up-down-el403",
+   "containerId": "14-reproducible-up-down-el588",
    "originalText": "9",
    "lineHeight": 1.15
   },
   {
-   "id": "cUJwmtUc6EQHU02bjHyKQ",
+   "id": "fSJO39-KDVkXRH6nafcpD",
    "type": "text",
    "x": 1930.157518001396,
    "y": 475.89365081389593,
@@ -5872,12 +5872,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1091997917,
+   "seed": 1560133613,
    "version": 2,
-   "versionNonce": 1845311347,
+   "versionNonce": 1253065059,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833438,
+   "updated": 1795946537924,
    "link": null,
    "locked": false,
    "text": "10",
@@ -5886,12 +5886,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "14-reproducible-up-down-el410",
+   "containerId": "14-reproducible-up-down-el595",
    "originalText": "10",
    "lineHeight": 1.15
   },
   {
-   "id": "Uo4q62SnZ2Em-gSCbIDQ8",
+   "id": "KRd06SZdxFaGE8NjSl_g2",
    "type": "text",
    "x": 1275,
    "y": 855,
@@ -5908,12 +5908,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2051343933,
+   "seed": 797287245,
    "version": 2,
-   "versionNonce": 2099464211,
+   "versionNonce": 798147587,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833439,
+   "updated": 1795946537925,
    "link": null,
    "locked": false,
    "text": "En el repo:\n• código, SQL, bundle, agentes Genie\n• tests y CI\n• capturas de la UI y de la API\n  (docs/capturas/azure)\n• respuestas reales de Genie\n• postmortems y casos",
@@ -5922,12 +5922,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 147,
-   "containerId": "14-reproducible-up-down-re465",
+   "containerId": "14-reproducible-up-down-re650",
    "originalText": "En el repo:\n• código, SQL, bundle, agentes Genie\n• tests y CI\n• capturas de la UI y de la API\n  (docs/capturas/azure)\n• respuestas reales de Genie\n• postmortems y casos",
    "lineHeight": 1.15
   },
   {
-   "id": "hEWrqoWSfWUpTc4b-gTdO",
+   "id": "ZVCagQK1jTtQqUsEwiJ9q",
    "type": "text",
    "x": 1825,
    "y": 855,
@@ -5944,12 +5944,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1336096413,
+   "seed": 1525526957,
    "version": 2,
-   "versionNonce": 1481035187,
+   "versionNonce": 1497451427,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795945833439,
+   "updated": 1795946537926,
    "link": null,
    "locked": false,
    "text": "Para volver a levantarlo:\n1. Actions → plataforma → Run → up\n   (o accion: up en infra/estado.yml)\n2. esperar ~1 hora\n\nRequisito único (una vez):\nbootstrap_github_oidc.sh en Cloud Shell\n+ NEON_API_KEY en GitHub",
@@ -5958,7 +5958,7 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 169,
-   "containerId": "14-reproducible-up-down-re466",
+   "containerId": "14-reproducible-up-down-re651",
    "originalText": "Para volver a levantarlo:\n1. Actions → plataforma → Run → up\n   (o accion: up en infra/estado.yml)\n2. esperar ~1 hora\n\nRequisito único (una vez):\nbootstrap_github_oidc.sh en Cloud Shell\n+ NEON_API_KEY en GitHub",
    "lineHeight": 1.15
   }

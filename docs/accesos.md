@@ -53,7 +53,7 @@ Crearlos en *Settings → Identity and access → Groups*: `data_engineers`, `ri
 - Desde GitHub Actions (`plataforma.yml`) o desde tu máquina con `az login` y `bash infra/terraform/tf.sh apply`.
   Crea todo en **un solo resource group** que se borra con `bash infra/terraform/tf.sh destroy`.
 - Antes: alerta de presupuesto (el script la crea, por ejemplo USD 20).
-- **Qué me pasás después:** el nombre del App Service, el namespace de Event Hubs y la URL del workspace
+- **Qué me pasás después:** el nombre de la API en Container Apps, el namespace de Event Hubs y la URL del workspace
   (no son secretos). Los secretos quedan en Key Vault.
 
 ### 6. Secret scope
@@ -98,5 +98,5 @@ Shell) y la API key de Neon como secret de GitHub.
 |---|---|
 | 1 + 2 + 3 | `bundle validate/deploy`, bootstrap, corrijo los errores de la primera corrida, despliego Genie y lo evalúo, saco las capturas con Playwright |
 | 4 | creo el core en Neon y cargo la historia |
-| 5 + 6 | conecto pagos en vivo por Event Hubs y la API en App Service |
+| 5 + 6 | conecto pagos en vivo por Event Hubs y la API en Container Apps |
 | 7 + 8 | dejo funcionando el CI/CD con aprobación a prod |

@@ -44,7 +44,7 @@ def general():
     # Zona 2: sistemas operacionales
     d.zone(420, 180, 400, 960, "Sistemas de la empresa", "blue", "server", "Neon + Azure")
     core = d.card(440, 260, 360, 120, "Core de préstamos", "Postgres en Neon\nclientes · préstamos · cuotas", "blue", "db")
-    api = d.card(440, 440, 360, 150, "API de la empresa", "FastAPI en Azure App Service\n/oauth · /cobranzas\n/buro · /webhooks/pagos",
+    api = d.card(440, 440, 360, 150, "API de la empresa", "FastAPI en Azure Container Apps\n/oauth · /cobranzas\n/buro · /webhooks/pagos",
                  "cyan", "api")
     eh = d.card(440, 650, 360, 110, "Azure Event Hubs", "hub 'pagos' (protocolo Kafka)\nentrega al menos una vez", "blue",
                 "stream")
@@ -805,7 +805,7 @@ def plataforma_azure():
     entra = d.card(500, 260, 360, 130, "Entra ID", "app gh-andes-credito (OIDC)\n+ usuario temporal de capturas\n(se borra con down)", "violet", "person")
     d.rect(880, 250, 760, 970, C["blue"], "#ffffff", sw=2, dashed=True, rough=0)
     d.text(900, 262, "rg-andescredito", 22, C["blue"], HAND)
-    app = d.card(900, 310, 350, 130, "App Service (F1 gratis)", "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth", "cyan", "api")
+    app = d.card(900, 310, 350, 130, "Container Apps (API)", "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth", "cyan", "api")
     eh = d.card(1270, 310, 350, 130, "Event Hubs (Basic)", "hub 'pagos', 2 particiones\nprotocolo Kafka", "blue", "stream")
     kv = d.card(900, 470, 350, 130, "Key Vault", "DSN de Neon, claves de la API,\nconexión de Event Hubs\n(única fuente de secretos)", "yellow", "key")
     st = d.card(1270, 470, 350, 130, "Storage ADLS Gen2", "contenedor 'lakehouse'\ntablas Delta del catálogo", "teal", "db")
@@ -817,7 +817,7 @@ def plataforma_azure():
            "• Storage propio + Access Connector: los datos quedan en NUESTRA cuenta y Databricks entra con\n  identidad administrada, sin claves.\n"
            "• Key Vault es la fuente de secretos; el job los copia a un secret scope (Databricks no deja\n  crear scopes de Key Vault con un service principal).\n"
            "• Event Hubs habla Kafka: el pipeline lo lee con el conector Kafka, sin librerías extra.\n"
-           "• App Service F1: gratis, con HTTPS y dominio propio (B1 si hay cuota).", "blue", 14)
+           "• Container Apps: la API como contenedor, HTTPS incluido y pago por uso\n  (App Service tenía cuota 0 en la suscripción).", "blue", 14)
 
     # Databricks / Unity Catalog
     d.zone(1700, 180, 360, 1060, "Unity Catalog", "red", "layers", "nivel cuenta (metastore)")
@@ -910,8 +910,8 @@ def up_down():
                 ".github/workflows/plataforma.yml · los mismos datos cada vez (escenario revelado + misma fecha de corte)")
     pasos = [("1", "Neon", "crea el proyecto del core\n(API de Neon)", "green", "db"),
              ("2", "Core", "16 meses de historia\nmisma semilla → mismos datos", "green", "terminal"),
-             ("3", "Terraform", "RG, Event Hubs, App Service,\nKey Vault, storage, Databricks", "blue", "cloud"),
-             ("4", "API", "zip deploy al App Service\n+ health check", "cyan", "api"),
+             ("3", "Terraform", "RG, Event Hubs, Container Apps,\nKey Vault, storage, Databricks", "blue", "cloud"),
+             ("4", "API", "imagen Docker en ACR →\nContainer Apps + health check", "cyan", "api"),
              ("5", "Databricks", "warehouse, storage credential,\ncatálogo, secretos, grupos", "red", "databricks"),
              ("6", "Bundle", "pipeline, jobs, dashboard,\nalertas + backfill al Volume", "red", "layers"),
              ("7", "Bootstrap", "carga completa → pipeline →\nsnapshot → vistas", "red", "gear"),
@@ -963,7 +963,7 @@ def por_que():
     rows = [
         ("Neon (Postgres)", "green", "el core transaccional de la empresa", "Postgres real, gratis, se crea por API y se\napaga solo. Branching para probar migraciones.",
          "Azure Database for PostgreSQL: cuesta\naunque no se use y tarda ~10 min en crearse.", "Azure PostgreSQL Flexible + réplica de\nlectura para la extracción."),
-        ("App Service + FastAPI", "cyan", "la API de la empresa (webhooks,\nburó, cobranzas)", "HTTPS y dominio en 1 comando; FastAPI da\nOpenAPI, validación y async.",
+        ("Container Apps + FastAPI", "cyan", "la API de la empresa (webhooks,\nburó, cobranzas)", "HTTPS incluido, pago por uso; FastAPI da\nOpenAPI, validación y async.",
          "Functions: arranque en frío y límites\nde tiempo para los webhooks.", "Container Apps con autoescalado."),
         ("Event Hubs", "blue", "pagos en tiempo real", "Habla Kafka: Databricks lo lee nativo.\nBasic = centavos por día.",
          "Kafka propio (Confluent): más caro\ny más operación para 1 tópico.", "Standard con más particiones y\ncaptura a ADLS."),

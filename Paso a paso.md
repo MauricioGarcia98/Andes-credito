@@ -14,7 +14,7 @@ Tiempo total estimado: 2-3 horas la primera vez (sin contar la grabación).
 |---|---|---|
 | GitHub (con Codespaces) | repo, CI/CD, entorno de trabajo | gratis |
 | Neon | Postgres del core | gratis (plan free) |
-| Azure (pay-as-you-go con alerta de presupuesto) | Event Hubs, App Service, Key Vault, Databricks | ~USD 1-3/día con todo prendido |
+| Azure (pay-as-you-go con alerta de presupuesto) | Event Hubs, Container Apps, Key Vault, Databricks | ~USD 1-3/día con todo prendido |
 | Azure Databricks (trial Premium 14 días) | lakehouse, Unity Catalog, Genie | DBUs gratis durante el trial |
 
 ---
@@ -69,16 +69,15 @@ python scripts/casos/contrafactual.py            # cuánto aportó realmente cad
    python -m generators.run_all seed --reset
    ```
 
-## 4. Azure (Event Hubs, App Service, Key Vault, Databricks, presupuesto)
+## 4. Azure (Event Hubs, Container Apps, Key Vault, Databricks, presupuesto)
 
 ```bash
 az login
 export PG_DSN="postgresql://...neon.tech/neondb?sslmode=require"
 export BUDGET_EMAIL="tu-mail"
-bash infra/terraform/tf.sh apply     # Terraform: crea todo Azure e imprime API_URL, DATABRICKS_HOST, etc.
-export APP=app-andescredito-xxxxx    # el nombre que imprimió
-bash infra/azure/deploy_api.sh
-curl https://$APP.azurewebsites.net/health
+bash infra/terraform/tf.sh apply     # Terraform: crea todo Azure, construye y publica la API (Container Apps)
+set -a && . infra/azure/.outputs.env && set +a   # API_URL, DATABRICKS_HOST, KEY_VAULT, etc.
+curl "$API_URL/health"
 ```
 
 Actualizá `.env`: `API_URL`, `WEBHOOK_SECRET`, `ADMIN_TOKEN`, `COBRANZAS_CLIENT_SECRET`, `BUREAU_API_KEY`,

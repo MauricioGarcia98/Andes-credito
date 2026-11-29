@@ -132,7 +132,7 @@ Con una tabla *outbox* (`core.deleted_records`) que registra cada borrado. Si no
 Change Data Capture: capturar inserts, updates y deletes de una fuente y aplicarlos en orden en el destino.
 
 **24. ¿Cómo llegan los pagos?**
-El procesador manda webhooks firmados con HMAC a la API (FastAPI en App Service), que los publica en Event Hubs. El pipeline los lee con el conector Kafka.
+El procesador manda webhooks firmados con HMAC a la API (FastAPI en Container Apps), que los publica en Event Hubs. El pipeline los lee con el conector Kafka.
 
 **25. ¿Por qué HMAC en los webhooks?**
 Para que nadie pueda inventar un pago: la API verifica la firma con un secreto compartido y rechaza lo que no coincide.
@@ -347,7 +347,7 @@ Genie solo ve tablas gold, que no tienen PII, y respeta los permisos de Unity Ca
 ### J. Cloud, infraestructura y CI/CD (10)
 
 **91. ¿Qué recursos de Azure usás?**
-App Service (API), Event Hubs (pagos), Key Vault (secretos), ADLS Gen2 + Access Connector (storage), Azure Databricks. Todo en un resource group.
+Container Apps (API), Event Hubs (pagos), Key Vault (secretos), ADLS Gen2 + Access Connector (storage), Azure Databricks. Todo en un resource group.
 
 **92. ¿Por qué un solo resource group?**
 Para borrar todo con un comando y no dejar restos que cuesten plata.
@@ -377,7 +377,7 @@ Con Playwright, logueado con un usuario temporal de Entra ID con clave aleatoria
 Entre 1 y 3 dólares por día en Azure (más los DBUs de Databricks). Por eso se levanta, se capturan las evidencias y se borra.
 
 **100b. ¿Qué crea Terraform y qué no?**
-Terraform crea todo Azure: resource group, Event Hubs, App Service, Key Vault con sus secretos, storage, Access Connector y el workspace de Databricks. Lo de adentro de Databricks (jobs, pipeline, dashboard) lo despliegan los bundles. Es la división habitual: Terraform para la nube, la herramienta nativa para la plataforma.
+Terraform crea todo Azure: resource group, Event Hubs, registro de imágenes y Container Apps, Key Vault con sus secretos, storage, Access Connector y el workspace de Databricks. Lo de adentro de Databricks (jobs, pipeline, dashboard) lo despliegan los bundles. Es la división habitual: Terraform para la nube, la herramienta nativa para la plataforma.
 
 **100c. ¿Dónde guarda Terraform el estado y por qué importa?**
 En un blob de un storage de Azure aparte. Cada corrida de GitHub arranca en una máquina nueva: sin un estado compartido, Terraform no sabría qué creó antes y no podría borrarlo. `down` destruye todo y al final borra también ese storage.
