@@ -805,7 +805,7 @@ def plataforma_azure():
     entra = d.card(500, 260, 360, 130, "Entra ID", "app gh-andes-credito (OIDC)\n+ usuario temporal de capturas\n(se borra con down)", "violet", "person")
     d.rect(880, 250, 760, 970, C["blue"], "#ffffff", sw=2, dashed=True, rough=0)
     d.text(900, 262, "rg-andescredito", 22, C["blue"], HAND)
-    app = d.card(900, 310, 350, 130, "App Service (B1)", "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth", "cyan", "api")
+    app = d.card(900, 310, 350, 130, "App Service (F1 gratis)", "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth", "cyan", "api")
     eh = d.card(1270, 310, 350, 130, "Event Hubs (Basic)", "hub 'pagos', 2 particiones\nprotocolo Kafka", "blue", "stream")
     kv = d.card(900, 470, 350, 130, "Key Vault", "DSN de Neon, claves de la API,\nconexión de Event Hubs\n(única fuente de secretos)", "yellow", "key")
     st = d.card(1270, 470, 350, 130, "Storage ADLS Gen2", "contenedor 'lakehouse'\ntablas Delta del catálogo", "teal", "db")
@@ -817,7 +817,7 @@ def plataforma_azure():
            "• Storage propio + Access Connector: los datos quedan en NUESTRA cuenta y Databricks entra con\n  identidad administrada, sin claves.\n"
            "• Key Vault es la fuente de secretos; el job los copia a un secret scope (Databricks no deja\n  crear scopes de Key Vault con un service principal).\n"
            "• Event Hubs habla Kafka: el pipeline lo lee con el conector Kafka, sin librerías extra.\n"
-           "• App Service B1: la API más barata que tiene HTTPS y dominio propio.", "blue", 14)
+           "• App Service F1: gratis, con HTTPS y dominio propio (B1 si hay cuota).", "blue", 14)
 
     # Databricks / Unity Catalog
     d.zone(1700, 180, 360, 1060, "Unity Catalog", "red", "layers", "nivel cuenta (metastore)")

@@ -92,7 +92,7 @@ En tu máquina: `az login`, `export PG_DSN=...` y `bash infra/terraform/tf.sh pl
 
 | Recurso | Costo aproximado prendido |
 |---|---|
-| App Service B1 | USD 0,45/día |
+| App Service F1 (gratis; B1 si la suscripción tiene cuota: USD 0,45/día) | USD 0 |
 | Event Hubs Basic | USD 0,35/día |
 | Storage, Key Vault | centavos |
 | Azure Databricks (trial) | DBUs gratis 14 días; serverless se cobra aparte del trial según la región |

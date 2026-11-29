@@ -66,7 +66,7 @@ resource "azurerm_service_plan" "main" {
   location            = azurerm_resource_group.main.location
   resource_group_name = azurerm_resource_group.main.name
   os_type             = "Linux"
-  sku_name            = "B1" # el plan más barato con HTTPS y dominio propio
+  sku_name            = var.app_service_sku # F1 gratis por defecto; B1 si la suscripción tiene cuota
   tags                = local.tags
 }
 

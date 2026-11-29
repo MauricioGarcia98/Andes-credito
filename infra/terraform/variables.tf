@@ -33,3 +33,9 @@ variable "budget_usd" {
   type        = number
   default     = 30
 }
+
+variable "app_service_sku" {
+  description = "Plan del App Service. F1 = gratis (60 min de CPU por día, alcanza para la demo). Las suscripciones nuevas suelen tener cuota 0 para B1; con cuota, B1 es lo recomendado"
+  type        = string
+  default     = "F1"
+}
