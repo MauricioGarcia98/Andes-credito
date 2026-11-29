@@ -35,7 +35,7 @@ jobs:
       AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID || 'c65147a8-f540-4152-badb-6ee658e6f897' }}
       AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID || 'a81df133-c577-453c-b037-c7503a161f06' }}
       AZURE_DOMAIN: ${{ vars.AZURE_DOMAIN || 'nahu98garciagmail.onmicrosoft.com' }}
-      NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+      NEON_API_KEY: ${{ secrets.NEON_API_KEY || secrets.NEON }}
       BUDGET_EMAIL: ${{ vars.BUDGET_EMAIL }}
       NOTIFICATION_EMAIL: ${{ vars.BUDGET_EMAIL }}
       DATABRICKS_AUTH_TYPE: azure-cli
