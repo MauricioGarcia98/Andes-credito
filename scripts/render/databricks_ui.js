@@ -31,22 +31,27 @@ async function login(page) {
       continue;                                       // pantalla de login de Databricks
     }
     // Primero la contraseña: en la pantalla nueva de Microsoft el campo del mail sigue en el DOM.
-    const pass = page.locator('input[type=password]:visible');
+    const REAL = ':not([aria-hidden=true]):not(.moveOffScreen):not([tabindex="-1"]):visible';
+    const pass = page.locator('input[type=password]' + REAL);
     if (await pass.count()) {
       if (!process.env.CAP_PASS) throw new Error('CAP_PASS vacío: el usuario de capturas no tiene clave en este paso');
       console.log('login: pantalla de contraseña');
-      await pass.first().click();
-      await pass.first().fill('');
-      await pass.first().pressSequentially(process.env.CAP_PASS, { delay: 30 });
-      await page.keyboard.press('Enter');
+      try {
+        await pass.first().click({ timeout: 5000 });
+        await pass.first().fill('');
+        await pass.first().pressSequentially(process.env.CAP_PASS, { delay: 30 });
+        await page.keyboard.press('Enter');
+      } catch (e) { console.log('login: no se pudo escribir la contraseña:', String(e).slice(0, 120)); }
       await page.waitForTimeout(4000);
       continue;
     }
-    const mail = page.locator('input[name=loginfmt]:visible, input[type=email]:visible');
+    const mail = page.locator('input[name=loginfmt]' + REAL + ', input[type=email]' + REAL);
     if (await mail.count() && !(await mail.first().inputValue().catch(() => ''))) {
       console.log('login: pantalla de usuario');
-      await mail.first().fill(process.env.CAP_USER);
-      await page.keyboard.press('Enter');
+      try {
+        await mail.first().fill(process.env.CAP_USER, { timeout: 5000 });
+        await page.keyboard.press('Enter');
+      } catch (e) { console.log('login: no se pudo escribir el usuario:', String(e).slice(0, 120)); }
       continue;
     }
     const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
