@@ -11,7 +11,7 @@
 🎯 [Qué quiero lograr (para cualquier lector)](docs/objetivo.md) · 🧩 [8 casos de negocio ambiguos](docs/casos/) ·
 🕵️ [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) · 📐 [15 diagramas](docs/arquitectura/) ·
 📸 [Capturas](docs/capturas/) · 🔑 [Accesos necesarios](docs/accesos.md) · 🧭 [Paso a paso](Paso%20a%20paso.md) ·
-🧯 [Postmortems](docs/postmortems/) · 🎤 [Guía de entrevista](docs/entrevista.md)
+🧯 [Postmortems](docs/postmortems/) · 🎤 [Guía de entrevista](docs/entrevista.md) · ❓ [120 preguntas de entrevista](docs/entrevista-100-preguntas.md)
 
 ---
 

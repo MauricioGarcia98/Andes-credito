@@ -1,5 +1,7 @@
 # Cómo defender AndesCrédito en una entrevista
 
+> Versión extendida: [cómo explicarlo paso a paso y 120 preguntas con respuesta](entrevista-100-preguntas.md).
+
 Respuestas cortas, con referencias al código para mostrar en pantalla. Contalas con tus palabras.
 
 ## 1. ¿Qué problema de negocio resuelve y cuánto vale?
