@@ -148,15 +148,33 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
     alphabet = string.ascii_letters + string.digits
     password = "Aa1!" + "".join(secrets.choice(alphabet) for _ in range(28))
     profile = {"forceChangePasswordNextSignIn": False, "password": password}
+    kv = os.environ.get("KEY_VAULT")
+    # Cambiarle la clave a un usuario existente requiere un rol de directorio que el service principal no tiene
+    # (403). Por eso: la clave se guarda en Key Vault al crear el usuario y se reusa; si el usuario existe pero
+    # la clave no está, se borra y se recrea (User.ReadWrite.All sí permite crear y borrar).
+    saved = ""
+    if kv:
+        try:
+            saved = az("keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-pass", "--query", "value",
+                       "-o", "tsv")
+        except subprocess.CalledProcessError:
+            saved = ""
     try:
         u = graph("GET", f"/users/{upn}")
-        graph("PATCH", f"/users/{u['id']}", {"passwordProfile": profile, "accountEnabled": True})
+        if saved:
+            password = saved
+        else:
+            graph("DELETE", f"/users/{u['id']}")
+            time.sleep(10)
+            raise urllib.error.HTTPError(upn, 404, "recrear", None, None)
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
         graph("POST", "/users", {"accountEnabled": True, "displayName": "Capturas AndesCrédito (temporal)",
                                  "mailNickname": CAP_NICK, "userPrincipalName": upn, "passwordProfile": profile,
                                  "usageLocation": "AR"})
+        if kv:
+            az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-pass", "--value", password, "-o", "none")
     # En el workspace: usuario + grupo admins (ve jobs, pipelines y dashboards del service principal)
     users = list(w.users.list(filter=f'userName eq "{upn}"'))
     uid = users[0].id if users else w.users.create(user_name=upn, display_name="Capturas AndesCrédito").id
@@ -221,10 +239,14 @@ def setup() -> None:
     system_tables(w, wh)
     secret_scope(w)
     groups(w)
+    # Mail para notificaciones de jobs/pipeline: tiene que ser una dirección válida (el default del bundle es el
+    # application id del service principal, que la API rechaza).
+    fallback = f"{CAP_NICK}@{os.environ['AZURE_DOMAIN']}" if os.getenv("AZURE_DOMAIN") else ""
+    if os.getenv("NOTIFICATION_EMAIL") or fallback:
+        gh_env("BUNDLE_VAR_notification_email", os.getenv("NOTIFICATION_EMAIL") or fallback)
     if os.getenv("AZURE_DOMAIN"):
         try:
-            upn = demo_user(w)
-            gh_env("BUNDLE_VAR_notification_email", os.getenv("NOTIFICATION_EMAIL") or upn)
+            demo_user(w)
         except Exception as exc:  # noqa: BLE001  (las capturas son opcionales: no frenan el deploy)
             print(f"::warning::usuario de capturas no creado: {exc}")
 
