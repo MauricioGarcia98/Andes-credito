@@ -31,12 +31,13 @@ async function login(page) {
       continue;                                       // pantalla de login de Databricks
     }
     if (await page.locator('input[name=loginfmt]:visible').count()) {
-      await page.fill('input[name=loginfmt]', process.env.CAP_USER);
+      await page.locator('input[name=loginfmt]:visible').first().fill(process.env.CAP_USER);
       await clickIf(page, 'input[type=submit]');
       continue;
     }
     if (await page.locator('input[name=passwd]:visible').count()) {
-      await page.fill('input[name=passwd]', process.env.CAP_PASS);
+      await page.locator('input[name=passwd]:visible').first().fill(process.env.CAP_PASS || '');
+      if (!process.env.CAP_PASS) throw new Error('CAP_PASS vacío: el usuario de capturas no tiene clave en este paso');
       await clickIf(page, 'input[type=submit]');
       continue;
     }
