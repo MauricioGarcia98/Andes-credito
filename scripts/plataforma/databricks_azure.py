@@ -184,7 +184,18 @@ def teardown() -> None:
 
 def setup() -> None:
     w = WorkspaceClient()
-    print("identidad:", w.current_user.me().user_name)
+    # Un workspace recién creado tarda en quedar registrado en la cuenta de Databricks: hasta entonces la API
+    # responde "Did not find workspace with specified org ID". Se espera hasta ~20 minutos.
+    for intento in range(40):
+        try:
+            print("identidad:", w.current_user.me().user_name)
+            break
+        except Exception as exc:  # noqa: BLE001
+            if intento == 39:
+                raise
+            print(f"   workspace todavía no disponible ({str(exc).splitlines()[-1][:120]}); reintento en 30 s")
+            time.sleep(30)
+            w = WorkspaceClient()
     wh = warehouse(w)
     gh_env("DATABRICKS_WAREHOUSE_ID", wh)
     gh_env("BUNDLE_VAR_warehouse_id", wh)
