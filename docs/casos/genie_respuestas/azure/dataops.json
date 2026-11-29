@@ -1,0 +1,124 @@
+{
+ "agente": "AndesCrédito · DataOps",
+ "fecha": "2026-11-29T22:32:34.123290+00:00",
+ "respuestas": [
+  {
+   "pregunta": "¿Qué falló en las últimas 24 horas?",
+   "texto": [
+    "Entiendo que quieres ver todos los controles de calidad que fallaron en las últimas 24 horas.",
+    "En las últimas **24 horas**, lo visible en los datos muestra **2 alertas** en **bronze.payment_events** por **entregas_duplicadas_24h** con estado **WARN**. La causa probable es un nivel muy alto de duplicados en eventos de pago, muy por encima del umbral esperado (**< 0.10**): **75.20%** a las **2026-11-29 22:12 UTC** y **66.91%** a las **2026-11-29 21:30 UTC**; como siguiente paso, conviene revisar el runbook del control de duplicados y la ingesta reciente de **payment_events**. En ambos casos, el problema fue el mismo y además empeoró entre una ejecución y la siguiente."
+   ],
+   "sql": "SELECT `run_ts`, `check_name`, `target`, `status`, `observed`, `expected`, `details` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE `run_ts` >= current_timestamp() - INTERVAL 24 HOURS AND `status` <> 'OK' ORDER BY `run_ts` DESC",
+   "columnas": [
+    "run_ts",
+    "check_name",
+    "target",
+    "status",
+    "observed",
+    "expected",
+    "details"
+   ],
+   "filas": [
+    [
+     "2026-11-29T22:12:14.092Z",
+     "entregas_duplicadas_24h",
+     "bronze.payment_events",
+     "WARN",
+     "0.7520",
+     "< 0.10",
+     "{\"eventos\": 1006832, \"duplicados\": 757095}"
+    ],
+    [
+     "2026-11-29T21:30:43.494Z",
+     "entregas_duplicadas_24h",
+     "bronze.payment_events",
+     "WARN",
+     "0.6691",
+     "< 0.10",
+     "{\"eventos\": 754572, \"duplicados\": 504850}"
+    ]
+   ],
+   "estado": "MessageStatus.COMPLETED"
+  },
+  {
+   "pregunta": "¿Qué tablas no se actualizaron hoy?",
+   "texto": [
+    "Quieres saber qué tablas no se actualizaron correctamente hoy, es decir, aquellas que fallaron en los controles de frescura más recientes.",
+    "No aparece **ninguna tabla** con problemas de actualización en los últimos controles de frescura: la consulta devolvió **0 resultados**. Con lo visible, la causa probable es que **no hubo alertas de frescura activas** y el siguiente paso, si querés validar el estado de hoy puntualmente, es revisar el runbook de frescura en **docs/runbooks/**."
+   ],
+   "sql": "WITH `freshness_checks` AS ( SELECT `target`, `status`, `check_name`, `observed`, `expected`, `details`, `run_ts`, ROW_NUMBER() OVER (PARTITION BY `target` ORDER BY `run_ts` DESC) AS `rn` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE lower(`check_name`) LIKE '%fresc%' OR lower(`check_name`) LIKE '%fresh%' ) SELECT `target`, `status`, `check_name`, `run_ts`, `observed`, `expected`, `details` FROM `freshness_checks` WHERE `rn` = 1 AND `status` <> 'OK' ORDER BY `run_ts` DESC, `target`",
+   "columnas": [
+    "target",
+    "status",
+    "check_name",
+    "run_ts",
+    "observed",
+    "expected",
+    "details"
+   ],
+   "filas": [],
+   "estado": "MessageStatus.COMPLETED"
+  },
+  {
+   "pregunta": "¿Cómo dio la conciliación entre el core y el lakehouse?",
+   "texto": [
+    "Quieres ver cómo fue la conciliación entre el core y el lakehouse en la última extracción disponible, mostrando para cada tabla la cantidad de filas y suma de valores reportados por ambos sistemas, junto con las diferencias entre ellos.",
+    "La conciliación entre **core** y **lakehouse** dio **sin diferencias** en la última extracción del **2026-11-29 22:06:36 UTC**: las 4 tablas/devueltas coinciden en filas y/o montos según lo disponible. Como insight, en este corte no hay desvíos ni outliers: **loans** y **installments** empatan en filas y montos, **clients** empata en filas, y **installments_paid_vs_payments** empata en montos."
+   ],
+   "sql": "WITH `ultima_extraccion` AS (\n  SELECT MAX(`extracted_at`) AS `max_extracted_at`\n  FROM `andes_credito_dev`.`ops`.`conciliacion_core`\n  WHERE `extracted_at` IS NOT NULL\n)\nSELECT\n  `c`.`extracted_at`,\n  `c`.`tabla`,\n  `c`.`core_filas`,\n  `c`.`silver_filas`,\n  (`c`.`silver_filas` - `c`.`core_filas`) AS `diff_filas`,\n  `c`.`core_suma`,\n  `c`.`silver_suma`,\n  (`c`.`silver_suma` - `c`.`core_suma`) AS `diff_suma`\nFROM `andes_credito_dev`.`ops`.`conciliacion_core` AS `c`\nCROSS JOIN `ultima_extraccion` AS `u`\nWHERE `c`.`extracted_at` = `u`.`max_extracted_at`\n  AND `c`.`tabla` IS NOT NULL\n  AND `c`.`extracted_at` IS NOT NULL\n  AND (`c`.`core_filas` IS NOT NULL OR `c`.`silver_filas` IS NOT NULL OR `c`.`core_suma` IS NOT NULL OR `c`.`silver_suma` IS NOT NULL)\nORDER BY ABS(`silver_filas` - `core_filas`) DESC, ABS(`silver_suma` - `core_suma`) DESC",
+   "columnas": [
+    "extracted_at",
+    "tabla",
+    "core_filas",
+    "silver_filas",
+    "diff_filas",
+    "core_suma",
+    "silver_suma",
+    "diff_suma"
+   ],
+   "filas": [
+    [
+     "2026-11-29T22:06:36.011Z",
+     "loans",
+     "45700",
+     "45700",
+     "0",
+     "19323363000.00",
+     "19323363000.00",
+     "0.00"
+    ],
+    [
+     "2026-11-29T22:06:36.011Z",
+     "installments",
+     "507348",
+     "507348",
+     "0",
+     "28468281185.00",
+     "28468281185.00",
+     "0.00"
+    ],
+    [
+     "2026-11-29T22:06:36.011Z",
+     "clients",
+     "47492",
+     "47492",
+     "0",
+     null,
+     null,
+     null
+    ],
+    [
+     "2026-11-29T22:06:36.011Z",
+     "installments_paid_vs_payments",
+     null,
+     null,
+     null,
+     "13803132649.00",
+     "13803132649.00",
+     "0.00"
+    ]
+   ],
+   "estado": "MessageStatus.COMPLETED"
+  }
+ ]
+}

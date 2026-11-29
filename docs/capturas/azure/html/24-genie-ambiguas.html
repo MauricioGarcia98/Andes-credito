@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Genie · preguntas ambiguas (respuestas reales)</title><style>
+body{margin:0;background:#eef1f5;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:28px;color:#1b1f24}
+.win{max-width:1180px;margin:auto;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.18);background:#fff}
+.top{background:#1b3139;color:#fff;padding:14px 22px;display:flex;align-items:center;gap:14px}
+.logo{width:26px;height:26px;border-radius:6px;background:#ff3621;display:grid;place-items:center;font-weight:800;font-size:15px}
+.top h1{font-size:17px;margin:0;font-weight:600}.top .sub{opacity:.7;font-size:12.5px;margin-left:auto}
+.body{padding:20px 24px 26px}
+.note{font-size:12px;color:#5b6470;background:#f6f8fa;border:1px solid #e3e7ec;border-radius:8px;padding:8px 12px;margin-bottom:16px}
+table{border-collapse:collapse;width:100%;font-size:13px}th{text-align:left;color:#5b6470;font-weight:600;border-bottom:2px solid #e3e7ec;padding:7px 8px}
+td{border-bottom:1px solid #eef1f5;padding:6px 8px;vertical-align:top}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;border-radius:20px;padding:1px 9px;font-size:11.5px;font-weight:600}
+.ok{background:#e3f6ea;color:#1a7f37}.bad{background:#ffe7e5;color:#c4291c}.mid{background:#fff4d6;color:#9a6700}.gray{background:#eef1f5;color:#5b6470}
+.gantt{position:relative;height:22px;background:#f6f8fa;border-radius:4px}.bar{position:absolute;top:3px;height:16px;border-radius:3px;background:#2f81f7}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{border:1px solid #e3e7ec;border-radius:10px;padding:12px 14px}.kpi .v{font-size:24px;font-weight:700}.kpi .l{font-size:12px;color:#5b6470}
+h2{font-size:15px;margin:18px 0 8px}
+.chat{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border:1px solid #e3e7ec;border-radius:10px;padding:14px}.card h3{margin:0 0 8px;font-size:14px}
+.q{background:#2f81f7;color:#fff;border-radius:14px 14px 2px 14px;padding:8px 12px;display:inline-block;font-size:13.5px;margin-bottom:10px}
+.a{background:#f6f8fa;border-radius:2px 14px 14px 14px;padding:10px 12px;font-size:13px;line-height:1.45;white-space:pre-wrap}
+pre{background:#0d1117;color:#c9d1d9;border-radius:8px;padding:10px 12px;font:11.5px/1.45 Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;margin:8px 0 0}
+.why{font-size:12.5px;margin-top:8px;color:#30363d}
+.qa{border:1px solid #e3e7ec;border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.qa .h{display:flex;gap:10px;align-items:center;margin-bottom:6px}.qa .h b{font-size:13.5px}
+.qa .t{font-size:12.5px;color:#30363d;line-height:1.45}
+</style></head><body><div class='win'><div class='top'><div class='logo'>◆</div><h1>Genie · preguntas ambiguas (respuestas reales)</h1><span class='sub'>Conversation API</span></div><div class='body'><div class='note'>Generado con datos reales leídos de la API de Databricks (SDK + SQL warehouse) del workspace Azure Databricks, catálogo <code>andes_credito_dev</code>. No es una captura de la interfaz web.</div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Cuánto vamos a perder?</b><span class='pill gray'>riesgo</span></div><div class='t'>Supuesto: el horizonte es de 6 meses sobre la cartera actual al 2026-11-29. Con esa proyección, la pérdida esperada a 6 meses es de $0,0, equivalente a 0,0% de la cartera actual; además, el saldo esperado severo o en castigo a 6 meses es de $1.874.498.365,1 sobre un saldo total proyectado de $9.953.801.700,6.</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Subieron las tasas de los préstamos nuevos?</b><span class='pill gray'>riesgo</span></div><div class='t'>No se ve una suba general de tasas para los préstamos nuevos: en los últimos 12 meses, la TNA promedio se mantuvo prácticamente estable dentro de cada banda de score. Ejemplos incluyen:
+- 540-599: de 90,3% en 2025-11 a 92,2% en 2026-11
+- 600-659: de 86,6% a 86,7%
+- 660-719: de 81,6% a 81,5%
+- 720+: de 73,9% a 73,9%
+- &lt;540: entre 2026-04 y 2026-11 se movió de 96,8% a 96,6%
+En las 65 filas mostradas, las variaciones po…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Nos conviene aprobar clientes con score bajo?</b><span class='pill gray'>riesgo</span></div><div class='t'>Sí, no conviene aprobar el tramo de score más bajo observado: &lt;540 tiene un margen esperado de -1,0%, mientras que desde 540-599 en adelante el margen esperado ya es positivo. Bajo los supuestos del análisis (PD de vida estimada, pérdida esperada y costo de fondeo), los mejores márgenes están en los scores medios/altos y la pérdida esperada cae a medida que sube el score.
+
+- &lt;540: margen esperado -1,0% con 803 présta…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Cuál es la mora de cobranzas?</b><span class='pill gray'>riesgo</span></div><div class='t'>Al 2026-11-29, la mora de Cobranzas es 13,1% (`mora_cobranzas_1_dia = 0.1311146812`). En la misma fecha, la mora oficial de Riesgo es 9,2% (`oficial_saldo_30 = 0.0923970146`), por lo que la medición de Cobranzas está 3,9 puntos porcentuales por encima.</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿La mora sube por la inflación?</b><span class='pill gray'>riesgo</span></div><div class='t'>No se puede sostener con estos datos que la mora suba por la inflación: la consulta compara el cambio de mora de los últimos 4 meses por rubro contra la actividad real promedio de cada rubro, y los resultados no muestran un patrón consistente entre peor actividad y mayor suba de mora. Ejemplos incluyen:
+- TRANSPORTE: mora +3,5 p.p. con actividad real promedio +0,8%
+- COMERCIO: mora +2,8 p.p. con actividad real promed…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Por qué subió la mora en los últimos cuatro meses?</b><span class='pill gray'>riesgo</span></div><div class='t'>La suba de mora se concentró en segmentos donde empeoró la tasa dentro del propio grupo y, en algunos casos, también creció su peso en la cartera. Algunos de los mayores aportes observados fueron:
+- política: v2 con un aporte total de 3,9 p.p., por suba de mora de 1,9% a 5,9% y mayor participación de 65,8% a 87,0%.
+- canal_originacion: APP con un aporte total de 2,5 p.p., por suba de mora de 5,9% a 9,4%.
+- antigüedad…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Los clientes nuevos son peores?</b><span class='pill gray'>riesgo</span></div><div class='t'>¿Te referís a “nuevos” como préstamos de la política v2 versus v1, o como préstamos con poca antigüedad/MOB?</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿El banco nos está fallando con los débitos?</b><span class='pill gray'>cobranzas</span></div><div class='t'>No se ve una falla del banco en el último mes disponible (2026-11-01): en los 5 bancos mostrados, la tasa de error del banco es 0.0% en todos los casos. Lo que sí aparece son rechazos por fondos insuficientes de entre 6.77% y 7.31%, así que el problema visible en esta muestra parece venir más del lado del cliente que del banco.
+
+- Banco Cuyo: error banco 0.0%; sin fondos 7.31%
+- Banco del Plata: error banco 0.0%; sin…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿Las promesas de pago hacen que los clientes paguen?</b><span class='pill gray'>cobranzas</span></div><div class='t'>No se puede afirmar que las promesas hagan que paguen: estos datos muestran una correlación, comparando el pago dentro de 15 días entre gestiones con el mismo atraso. Ejemplos incluyen:
+- En 01-15 días de atraso, PROMESA tuvo 72,4% de pago en 15 días, versus 38,1% en NO_CONTESTA y 38,2% en RECHAZA.
+- En 16-30 días, PROMESA tuvo 59,0%, versus 45,8% en NO_CONTESTA y 45,8% en RECHAZA.
+- En 31-60 días, PROMESA tuvo 34,6%…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿La lista de cobranza funciona?</b><span class='pill gray'>cobranzas</span></div><div class='t'>Sí, la lista de cobranza parece funcionar: los deciles priorizados más arriba concentran mucho más recupero esperado y también más cobro real a 30 días que los deciles bajos.
+
+Ejemplos incluyen:
+- Decil 1: cobró 126,4M en 30 días, con 103,8 mil por préstamo en promedio y tasa de pago de 54,4%.
+- Decil 2: cobró 95,8M en 30 días, con 78,9 mil por préstamo y tasa de pago de 56,2%.
+- Decil 3: cobró 81,3M en 30 días, con …</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div><div class='qa'><div class='h'><span class='pill gray'>Genie</span><b>¿A qué 10 clientes llamo primero hoy?</b><span class='pill gray'>cobranzas</span></div><div class='t'>Hoy, los 10 primeros clientes a llamar según la prioridad de la lista son estos; la prioridad está ordenada de 1 a 10 y el recupero esperado va de $181.623,07 a $148.837,27.
+
+- 1. Benjamin Moreno — +54 9 11 4758-1611 — 9 días de atraso — recupero esperado $181.623,07
+- 2. Camila Gomez — +54 9 11 2466-5289 — 50 días de atraso — recupero esperado $176.518,88
+- 3. Alejo Lopez — +54 9 11 2608-3207 — 4 días de atraso — re…</div><div class='why'><b>Nota:</b> respuesta de esta corrida (ver la calificación en docs/casos/)</div></div></div></div></body></html>
