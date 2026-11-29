@@ -30,17 +30,27 @@ async function login(page) {
     if (await clickIf(page, 'button:has-text("Microsoft Entra ID"), a:has-text("Microsoft Entra ID")', 1500)) {
       continue;                                       // pantalla de login de Databricks
     }
-    if (await page.locator('input[name=loginfmt]:visible').count()) {
-      await page.locator('input[name=loginfmt]:visible').first().fill(process.env.CAP_USER);
-      await clickIf(page, 'input[type=submit]');
-      continue;
-    }
-    if (await page.locator('input[name=passwd]:visible').count()) {
-      await page.locator('input[name=passwd]:visible').first().fill(process.env.CAP_PASS || '');
+    // Primero la contraseña: en la pantalla nueva de Microsoft el campo del mail sigue en el DOM.
+    const pass = page.locator('input[type=password]:visible');
+    if (await pass.count()) {
       if (!process.env.CAP_PASS) throw new Error('CAP_PASS vacío: el usuario de capturas no tiene clave en este paso');
-      await clickIf(page, 'input[type=submit]');
+      console.log('login: pantalla de contraseña');
+      await pass.first().click();
+      await pass.first().fill('');
+      await pass.first().pressSequentially(process.env.CAP_PASS, { delay: 30 });
+      await page.keyboard.press('Enter');
+      await page.waitForTimeout(4000);
       continue;
     }
+    const mail = page.locator('input[name=loginfmt]:visible, input[type=email]:visible');
+    if (await mail.count() && !(await mail.first().inputValue().catch(() => ''))) {
+      console.log('login: pantalla de usuario');
+      await mail.first().fill(process.env.CAP_USER);
+      await page.keyboard.press('Enter');
+      continue;
+    }
+    const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
+    if (err) console.log('login: aviso de Microsoft:', err.trim().slice(0, 200));
     if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later"), a:has-text("Skip for now")', 1000)) {
       continue;                                       // "Más información requerida" (MFA posponible)
     }
