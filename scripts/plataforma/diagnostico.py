@@ -28,7 +28,7 @@ def main() -> None:
                     if out.error:
                         print(f"    error: {out.error[:1500]}")
                     if out.error_trace:
-                        print(f"    trace: {out.error_trace[-2500:]}")
+                        print(f"    trace (final): {out.error_trace[-1200:]}")
                 except Exception as exc:  # noqa: BLE001
                     print(f"    (sin salida: {str(exc)[:200]})")
 
@@ -36,9 +36,17 @@ def main() -> None:
         if "andes_credito" not in (p.name or ""):
             continue
         print(f"\n=== pipeline {p.name} ({p.pipeline_id}) · estado {p.state}")
+        # Solo la última actualización del pipeline (las anteriores ya se diagnosticaron)
+        ultima = None
         n = 0
         for ev in w.pipelines.list_pipeline_events(p.pipeline_id, max_results=250,
                                                    order_by=["timestamp desc"]):
+            upd = ev.origin.update_id if ev.origin else None
+            if ultima is None:
+                ultima = upd
+                print(f"  última actualización: {ultima}")
+            if upd != ultima:
+                break
             nivel = ev.level.value if ev.level else ""
             if nivel not in ("ERROR", "WARN"):
                 continue
@@ -46,9 +54,9 @@ def main() -> None:
             print(f"  [{nivel}] {ev.timestamp} {origen}: {(ev.message or '')[:400]}")
             if ev.error and ev.error.exceptions:
                 for exc in ev.error.exceptions[:2]:
-                    print(f"      {exc.class_name}: {(exc.message or '')[:1200]}")
+                    print(f"      {exc.class_name}: {(exc.message or '').splitlines()[0][:600]}")
             n += 1
-            if n >= 25:
+            if n >= 12:
                 break
 
 
