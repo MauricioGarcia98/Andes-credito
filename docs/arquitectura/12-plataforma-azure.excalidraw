@@ -4,7 +4,7 @@
  "source": "null",
  "elements": [
   {
-   "id": "12-plataforma-azure-te300",
+   "id": "12-plataforma-azure-te183",
    "type": "text",
    "x": 40,
    "y": 20,
@@ -21,12 +21,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1273547693,
+   "seed": 344653478,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536745,
+   "updated": 1795986385283,
    "link": null,
    "locked": false,
    "text": "Dónde corre cada cosa: GitHub → Azure → Databricks → Neon",
@@ -40,7 +40,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "12-plataforma-azure-te301",
+   "id": "12-plataforma-azure-te184",
    "type": "text",
    "x": 42,
    "y": 76,
@@ -57,12 +57,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1553781155,
+   "seed": 212215482,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false,
    "text": "Vista de despliegue. Todo se crea y se borra desde GitHub Actions, sin contraseñas (OIDC).",
@@ -76,7 +76,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-re302",
+   "id": "12-plataforma-azure-re185",
    "type": "rectangle",
    "x": 42,
    "y": 112,
@@ -95,22 +95,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1703726605,
+   "seed": 356530662,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "1QTgewjV6Rxn7f8AlSZe3"
+     "id": "dB1_tB5zSHnuWvWyXez9P"
     }
    ],
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re303",
+   "id": "12-plataforma-azure-re186",
    "type": "rectangle",
    "x": 375,
    "y": 112,
@@ -129,22 +129,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 553166147,
+   "seed": 157630330,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "obg1e96S6xJaKoDr6i30l"
+     "id": "Fo_Ss6c6pWH_jsAC6x3Sv"
     }
    ],
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re304",
+   "id": "12-plataforma-azure-re187",
    "type": "rectangle",
    "x": 583,
    "y": 112,
@@ -163,22 +163,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 71402605,
+   "seed": 439094566,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "14jdlXh4l9XhsW0uss3jx"
+     "id": "W_w3T1fNpAaK9jOWwjRrf"
     }
    ],
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re305",
+   "id": "12-plataforma-azure-re188",
    "type": "rectangle",
    "x": 988,
    "y": 112,
@@ -197,22 +197,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2111374563,
+   "seed": 2017673274,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "F_-5sbsIcAwVcqPqxf8NG"
+     "id": "0w17WrU6NWkjBg4q1_Nmz"
     }
    ],
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re306",
+   "id": "12-plataforma-azure-re189",
    "type": "rectangle",
    "x": 1384,
    "y": 112,
@@ -231,22 +231,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 735080141,
+   "seed": 280721510,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "rBpqegcEk3rF4nC1OvLPq"
+     "id": "2e-xUzGo_kItVDsGSIf8L"
     }
    ],
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re307",
+   "id": "12-plataforma-azure-re190",
    "type": "rectangle",
    "x": 40,
    "y": 180,
@@ -265,17 +265,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 181170307,
+   "seed": 86190330,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li308",
+   "id": "12-plataforma-azure-li191",
    "type": "line",
    "x": 68,
    "y": 198,
@@ -292,12 +292,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 718474541,
+   "seed": 817593254,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false,
    "points": [
@@ -317,7 +317,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li309",
+   "id": "12-plataforma-azure-li192",
    "type": "line",
    "x": 68,
    "y": 216.8,
@@ -336,12 +336,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1771137059,
+   "seed": 1736964538,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false,
    "points": [
@@ -365,7 +365,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el310",
+   "id": "12-plataforma-azure-el193",
    "type": "ellipse",
    "x": 64,
    "y": 194,
@@ -382,17 +382,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1085464461,
+   "seed": 811144934,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el311",
+   "id": "12-plataforma-azure-el194",
    "type": "ellipse",
    "x": 64,
    "y": 222,
@@ -409,17 +409,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1469379,
+   "seed": 1855238778,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el312",
+   "id": "12-plataforma-azure-el195",
    "type": "ellipse",
    "x": 80,
    "y": 199.2,
@@ -436,17 +436,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 61433325,
+   "seed": 2015447590,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te313",
+   "id": "12-plataforma-azure-te196",
    "type": "text",
    "x": 106,
    "y": 196,
@@ -463,12 +463,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1920596835,
+   "seed": 218911546,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385283,
    "link": null,
    "locked": false,
    "text": "GitHub",
@@ -482,7 +482,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "12-plataforma-azure-te314",
+   "id": "12-plataforma-azure-te197",
    "type": "text",
    "x": 106,
    "y": 230,
@@ -499,12 +499,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 113254477,
+   "seed": 1459688806,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "el repo es la única fuente de verdad",
@@ -518,7 +518,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card315",
+   "id": "12-plataforma-azure-card198",
    "type": "rectangle",
    "x": 60,
    "y": 260,
@@ -537,22 +537,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1560975107,
+   "seed": 1699863546,
    "version": 2,
-   "versionNonce": 783434051,
+   "versionNonce": 838469498,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar350",
+     "id": "12-plataforma-azure-ar233",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536757,
+   "updated": 1795986385290,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li317",
+   "id": "12-plataforma-azure-li200",
    "type": "line",
    "x": 88.4,
    "y": 281.2,
@@ -569,12 +569,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1070632621,
+   "seed": 910522534,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -594,7 +594,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li318",
+   "id": "12-plataforma-azure-li201",
    "type": "line",
    "x": 88.4,
    "y": 303.76,
@@ -613,12 +613,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1313259171,
+   "seed": 1432898746,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -642,7 +642,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el319",
+   "id": "12-plataforma-azure-el202",
    "type": "ellipse",
    "x": 83.6,
    "y": 276.4,
@@ -659,17 +659,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 763638029,
+   "seed": 1302033382,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el320",
+   "id": "12-plataforma-azure-el203",
    "type": "ellipse",
    "x": 83.6,
    "y": 310,
@@ -686,17 +686,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 14479939,
+   "seed": 49456506,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el321",
+   "id": "12-plataforma-azure-el204",
    "type": "ellipse",
    "x": 102.8,
    "y": 282.64,
@@ -713,17 +713,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1028949869,
+   "seed": 1460668198,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536746,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te322",
+   "id": "12-plataforma-azure-te205",
    "type": "text",
    "x": 134,
    "y": 274,
@@ -740,12 +740,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1437315555,
+   "seed": 1731454522,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "Repositorio",
@@ -759,7 +759,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te323",
+   "id": "12-plataforma-azure-te206",
    "type": "text",
    "x": 134,
    "y": 305,
@@ -776,12 +776,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1904939469,
+   "seed": 1125134950,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "código · SQL · bundle · Genie\ninfra · docs · capturas",
@@ -795,7 +795,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card324",
+   "id": "12-plataforma-azure-card207",
    "type": "rectangle",
    "x": 60,
    "y": 420,
@@ -814,22 +814,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 230784387,
+   "seed": 1527713530,
    "version": 2,
-   "versionNonce": 1509892323,
+   "versionNonce": 1124010042,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar350",
+     "id": "12-plataforma-azure-ar233",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536757,
+   "updated": 1795986385290,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el326",
+   "id": "12-plataforma-azure-el209",
    "type": "ellipse",
    "x": 75.92,
    "y": 435.92,
@@ -846,17 +846,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1195462701,
+   "seed": 1818817958,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li327",
+   "id": "12-plataforma-azure-li210",
    "type": "line",
    "x": 87.44,
    "y": 458.96,
@@ -873,12 +873,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1146934563,
+   "seed": 587669434,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -902,7 +902,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te328",
+   "id": "12-plataforma-azure-te211",
    "type": "text",
    "x": 134,
    "y": 434,
@@ -919,12 +919,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1549845133,
+   "seed": 1279742182,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "ci.yml",
@@ -938,7 +938,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te329",
+   "id": "12-plataforma-azure-te212",
    "type": "text",
    "x": 134,
    "y": 465,
@@ -955,12 +955,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 686569667,
+   "seed": 2067732602,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "en cada PR: lint, 60 tests,\nbundle validate, sin secretos",
@@ -974,7 +974,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card330",
+   "id": "12-plataforma-azure-card213",
    "type": "rectangle",
    "x": 60,
    "y": 570,
@@ -993,17 +993,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1436739821,
+   "seed": 775439398,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li332",
+   "id": "12-plataforma-azure-li215",
    "type": "line",
    "x": 118.13943658086279,
    "y": 604.7499085850694,
@@ -1020,12 +1020,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2030970979,
+   "seed": 595196218,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -1169,7 +1169,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el333",
+   "id": "12-plataforma-azure-el216",
    "type": "ellipse",
    "x": 91.1456,
    "y": 601.1456,
@@ -1186,17 +1186,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 76628813,
+   "seed": 1680396134,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te334",
+   "id": "12-plataforma-azure-te217",
    "type": "text",
    "x": 134,
    "y": 584,
@@ -1213,12 +1213,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 982590467,
+   "seed": 1796915706,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "deploy.yml",
@@ -1232,7 +1232,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te335",
+   "id": "12-plataforma-azure-te218",
    "type": "text",
    "x": 134,
    "y": 615,
@@ -1249,12 +1249,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1300582829,
+   "seed": 2053501606,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "merge a main → dev\nprod con aprobación + eval Genie",
@@ -1268,7 +1268,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card336",
+   "id": "12-plataforma-azure-card219",
    "type": "rectangle",
    "x": 60,
    "y": 720,
@@ -1287,22 +1287,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 896773027,
+   "seed": 1025798842,
    "version": 2,
-   "versionNonce": 1373582083,
+   "versionNonce": 431006714,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar490",
+     "id": "12-plataforma-azure-ar373",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li338",
+   "id": "12-plataforma-azure-li221",
    "type": "line",
    "x": 101.84,
    "y": 734.96,
@@ -1319,12 +1319,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1302893581,
+   "seed": 1805430246,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536747,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -1368,7 +1368,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te339",
+   "id": "12-plataforma-azure-te222",
    "type": "text",
    "x": 134,
    "y": 734,
@@ -1385,12 +1385,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 769933123,
+   "seed": 742001530,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "plataforma.yml",
@@ -1404,7 +1404,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te340",
+   "id": "12-plataforma-azure-te223",
    "type": "text",
    "x": 134,
    "y": 765,
@@ -1421,12 +1421,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1089768045,
+   "seed": 1423573286,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "up · capturas · down\n(botón o infra/estado.yml)",
@@ -1440,7 +1440,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card341",
+   "id": "12-plataforma-azure-card224",
    "type": "rectangle",
    "x": 60,
    "y": 890,
@@ -1459,17 +1459,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1581342435,
+   "seed": 2124319802,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li343",
+   "id": "12-plataforma-azure-li226",
    "type": "line",
    "x": 87.44,
    "y": 927.04,
@@ -1488,12 +1488,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 674411725,
+   "seed": 696970342,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -1525,7 +1525,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-re344",
+   "id": "12-plataforma-azure-re227",
    "type": "rectangle",
    "x": 80.72,
    "y": 925.12,
@@ -1544,17 +1544,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 823757443,
+   "seed": 976549114,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el345",
+   "id": "12-plataforma-azure-el228",
    "type": "ellipse",
    "x": 95.12,
    "y": 931.84,
@@ -1571,17 +1571,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 788304685,
+   "seed": 1736208294,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li346",
+   "id": "12-plataforma-azure-li229",
    "type": "line",
    "x": 98,
    "y": 936.64,
@@ -1598,12 +1598,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 992690723,
+   "seed": 813712826,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "points": [
@@ -1623,7 +1623,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te347",
+   "id": "12-plataforma-azure-te230",
    "type": "text",
    "x": 134,
    "y": 904,
@@ -1640,12 +1640,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1371252109,
+   "seed": 1255901926,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385284,
    "link": null,
    "locked": false,
    "text": "Environment 'azure'",
@@ -1659,7 +1659,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te348",
+   "id": "12-plataforma-azure-te231",
    "type": "text",
    "x": 134,
    "y": 935,
@@ -1676,12 +1676,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1969554883,
+   "seed": 178486906,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "solo este environment puede\npedir el token OIDC",
@@ -1695,7 +1695,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-re349",
+   "id": "12-plataforma-azure-re232",
    "type": "rectangle",
    "x": 60,
    "y": 1040,
@@ -1712,22 +1712,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1135176685,
+   "seed": 37043750,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "SCa1SFdnSP5aelCRQS0FJ"
+     "id": "vRH_7vBc8Jeo7I9J6d70s"
     }
    ],
-   "updated": 1795946536748,
+   "updated": 1795986385285,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-ar350",
+   "id": "12-plataforma-azure-ar233",
    "type": "arrow",
    "x": 240,
    "y": 388,
@@ -1744,12 +1744,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 920999267,
+   "seed": 1432461114,
    "version": 3,
-   "versionNonce": 2105518189,
+   "versionNonce": 136824102,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536757,
+   "updated": 1795986385290,
    "link": null,
    "locked": false,
    "points": [
@@ -1764,12 +1764,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card315",
+    "elementId": "12-plataforma-azure-card198",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card324",
+    "elementId": "12-plataforma-azure-card207",
     "focus": 0,
     "gap": 8
    },
@@ -1777,7 +1777,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-re351",
+   "id": "12-plataforma-azure-re234",
    "type": "rectangle",
    "x": 480,
    "y": 180,
@@ -1796,17 +1796,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 349136461,
+   "seed": 1651935590,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385285,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li352",
+   "id": "12-plataforma-azure-li235",
    "type": "line",
    "x": 500.8,
    "y": 223.2,
@@ -1825,12 +1825,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1861923075,
+   "seed": 220047354,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "points": [
@@ -1894,7 +1894,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te353",
+   "id": "12-plataforma-azure-te236",
    "type": "text",
    "x": 546,
    "y": 196,
@@ -1911,12 +1911,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 403117229,
+   "seed": 451701926,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536748,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "Azure · suscripción",
@@ -1930,7 +1930,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "12-plataforma-azure-te354",
+   "id": "12-plataforma-azure-te237",
    "type": "text",
    "x": 546,
    "y": 230,
@@ -1947,12 +1947,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 522426531,
+   "seed": 702191802,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "todo lo crea Terraform (infra/terraform) · estado en un storage aparte",
@@ -1966,7 +1966,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card355",
+   "id": "12-plataforma-azure-card238",
    "type": "rectangle",
    "x": 500,
    "y": 260,
@@ -1985,26 +1985,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 150599437,
+   "seed": 1766057958,
    "version": 3,
-   "versionNonce": 1178242627,
+   "versionNonce": 876572026,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar490",
+     "id": "12-plataforma-azure-ar373",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar491",
+     "id": "12-plataforma-azure-ar374",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el357",
+   "id": "12-plataforma-azure-el240",
    "type": "ellipse",
    "x": 529.36,
    "y": 275.92,
@@ -2021,17 +2021,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 353274947,
+   "seed": 725315962,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li358",
+   "id": "12-plataforma-azure-li241",
    "type": "line",
    "x": 518.8,
    "y": 320.08,
@@ -2050,12 +2050,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1914801517,
+   "seed": 1300888358,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "points": [
@@ -2091,7 +2091,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te359",
+   "id": "12-plataforma-azure-te242",
    "type": "text",
    "x": 574,
    "y": 274,
@@ -2108,12 +2108,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1687817187,
+   "seed": 612577850,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "Entra ID",
@@ -2127,7 +2127,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te360",
+   "id": "12-plataforma-azure-te243",
    "type": "text",
    "x": 574,
    "y": 305,
@@ -2144,12 +2144,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1388795853,
+   "seed": 1043048038,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "app gh-andes-credito (OIDC)\n+ usuario temporal de capturas\n(se borra con down)",
@@ -2163,7 +2163,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-re361",
+   "id": "12-plataforma-azure-re244",
    "type": "rectangle",
    "x": 880,
    "y": 250,
@@ -2182,17 +2182,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 567580547,
+   "seed": 1217714938,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te362",
+   "id": "12-plataforma-azure-te245",
    "type": "text",
    "x": 900,
    "y": 262,
@@ -2209,12 +2209,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 84203053,
+   "seed": 1542842790,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "rg-andescredito",
@@ -2228,7 +2228,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "12-plataforma-azure-card363",
+   "id": "12-plataforma-azure-card246",
    "type": "rectangle",
    "x": 900,
    "y": 310,
@@ -2247,30 +2247,30 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1526509347,
+   "seed": 1978887098,
    "version": 4,
-   "versionNonce": 862201475,
+   "versionNonce": 128433402,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar491",
+     "id": "12-plataforma-azure-ar374",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar492",
+     "id": "12-plataforma-azure-ar375",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar495",
+     "id": "12-plataforma-azure-ar378",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re365",
+   "id": "12-plataforma-azure-re248",
    "type": "rectangle",
    "x": 915.92,
    "y": 330.72,
@@ -2289,17 +2289,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1673758861,
+   "seed": 638960870,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536749,
+   "updated": 1795986385285,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te366",
+   "id": "12-plataforma-azure-te249",
    "type": "text",
    "x": 919.76,
    "y": 338.4,
@@ -2316,12 +2316,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1384174275,
+   "seed": 1120003194,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "text": "{ }",
@@ -2335,7 +2335,7 @@
    "lineHeight": 1.2
   },
   {
-   "id": "12-plataforma-azure-li367",
+   "id": "12-plataforma-azure-li250",
    "type": "line",
    "x": 915.92,
    "y": 338.4,
@@ -2352,12 +2352,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 817688301,
+   "seed": 773339174,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385285,
    "link": null,
    "locked": false,
    "points": [
@@ -2377,7 +2377,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te368",
+   "id": "12-plataforma-azure-te251",
    "type": "text",
    "x": 974,
    "y": 324,
@@ -2394,12 +2394,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2030010979,
+   "seed": 147014970,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "Container Apps (API)",
@@ -2413,7 +2413,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te369",
+   "id": "12-plataforma-azure-te252",
    "type": "text",
    "x": 974,
    "y": 355,
@@ -2430,12 +2430,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 981109069,
+   "seed": 1273643878,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth",
@@ -2449,7 +2449,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card370",
+   "id": "12-plataforma-azure-card253",
    "type": "rectangle",
    "x": 1270,
    "y": 310,
@@ -2468,26 +2468,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 658980355,
+   "seed": 1901759994,
    "version": 3,
-   "versionNonce": 610944099,
+   "versionNonce": 63553850,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar492",
+     "id": "12-plataforma-azure-ar375",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar493",
+     "id": "12-plataforma-azure-ar376",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re372",
+   "id": "12-plataforma-azure-re255",
    "type": "rectangle",
    "x": 1284.96,
    "y": 338.4,
@@ -2506,17 +2506,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1112922029,
+   "seed": 1373169318,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re373",
+   "id": "12-plataforma-azure-re256",
    "type": "rectangle",
    "x": 1294.56,
    "y": 338.4,
@@ -2535,17 +2535,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 408323491,
+   "seed": 25870010,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re374",
+   "id": "12-plataforma-azure-re257",
    "type": "rectangle",
    "x": 1304.16,
    "y": 338.4,
@@ -2564,17 +2564,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 578312717,
+   "seed": 1083253222,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re375",
+   "id": "12-plataforma-azure-re258",
    "type": "rectangle",
    "x": 1313.76,
    "y": 338.4,
@@ -2593,17 +2593,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 593221955,
+   "seed": 636934010,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-ar376",
+   "id": "12-plataforma-azure-ar259",
    "type": "arrow",
    "x": 1284,
    "y": 365.28,
@@ -2620,12 +2620,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 870027373,
+   "seed": 2065691942,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -2645,11 +2645,11 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-te377",
+   "id": "12-plataforma-azure-te260",
    "type": "text",
    "x": 1344,
    "y": 324,
-   "width": 171.171875,
+   "width": 203.4375,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2662,26 +2662,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 901101795,
+   "seed": 1054988346,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
-   "text": "Event Hubs (Basic)",
+   "text": "Event Hubs (Standard)",
    "fontSize": 20,
    "fontFamily": 2,
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 17,
    "containerId": null,
-   "originalText": "Event Hubs (Basic)",
+   "originalText": "Event Hubs (Standard)",
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te378",
+   "id": "12-plataforma-azure-te261",
    "type": "text",
    "x": 1344,
    "y": 355,
@@ -2698,12 +2698,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1950939853,
+   "seed": 2062704742,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "hub 'pagos', 2 particiones\nprotocolo Kafka",
@@ -2717,7 +2717,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card379",
+   "id": "12-plataforma-azure-card262",
    "type": "rectangle",
    "x": 900,
    "y": 470,
@@ -2736,22 +2736,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 217228419,
+   "seed": 741261562,
    "version": 2,
-   "versionNonce": 498346051,
+   "versionNonce": 1173895546,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar497",
+     "id": "12-plataforma-azure-ar380",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el381",
+   "id": "12-plataforma-azure-el264",
    "type": "ellipse",
    "x": 915.92,
    "y": 498.4,
@@ -2768,17 +2768,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1817844013,
+   "seed": 64316326,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el382",
+   "id": "12-plataforma-azure-el265",
    "type": "ellipse",
    "x": 920.72,
    "y": 504.16,
@@ -2795,17 +2795,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 819010595,
+   "seed": 1499500986,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li383",
+   "id": "12-plataforma-azure-li266",
    "type": "line",
    "x": 935.12,
    "y": 508,
@@ -2822,12 +2822,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1433955213,
+   "seed": 1475739366,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -2847,7 +2847,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li384",
+   "id": "12-plataforma-azure-li267",
    "type": "line",
    "x": 952.4,
    "y": 508,
@@ -2864,12 +2864,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 759144387,
+   "seed": 1234848378,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -2889,7 +2889,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li385",
+   "id": "12-plataforma-azure-li268",
    "type": "line",
    "x": 946.64,
    "y": 508,
@@ -2906,12 +2906,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2145219053,
+   "seed": 1809920550,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536750,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -2931,7 +2931,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te386",
+   "id": "12-plataforma-azure-te269",
    "type": "text",
    "x": 974,
    "y": 484,
@@ -2948,12 +2948,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 207400803,
+   "seed": 597617466,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "Key Vault",
@@ -2967,7 +2967,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te387",
+   "id": "12-plataforma-azure-te270",
    "type": "text",
    "x": 974,
    "y": 515,
@@ -2984,12 +2984,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2022878285,
+   "seed": 444857702,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "DSN de Neon, claves de la API,\nconexión de Event Hubs\n(única fuente de secretos)",
@@ -3003,7 +3003,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card388",
+   "id": "12-plataforma-azure-card271",
    "type": "rectangle",
    "x": 1270,
    "y": 470,
@@ -3022,22 +3022,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 276220675,
+   "seed": 1037136890,
    "version": 2,
-   "versionNonce": 1404554019,
+   "versionNonce": 1300575162,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar498",
+     "id": "12-plataforma-azure-ar381",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536761,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el390",
+   "id": "12-plataforma-azure-el273",
    "type": "ellipse",
    "x": 1288.8,
    "y": 518.48,
@@ -3054,17 +3054,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1869716141,
+   "seed": 1496015014,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re391",
+   "id": "12-plataforma-azure-re274",
    "type": "rectangle",
    "x": 1288.8,
    "y": 489.76,
@@ -3081,17 +3081,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 772567715,
+   "seed": 708109498,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li392",
+   "id": "12-plataforma-azure-li275",
    "type": "line",
    "x": 1288.8,
    "y": 489.76,
@@ -3108,12 +3108,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1562623245,
+   "seed": 1803836390,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -3133,7 +3133,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li393",
+   "id": "12-plataforma-azure-li276",
    "type": "line",
    "x": 1327.2,
    "y": 489.76,
@@ -3150,12 +3150,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1171007043,
+   "seed": 1114389882,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -3175,7 +3175,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li394",
+   "id": "12-plataforma-azure-li277",
    "type": "line",
    "x": 1288.8,
    "y": 502.24,
@@ -3194,12 +3194,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1763873645,
+   "seed": 396095270,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -3231,7 +3231,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li395",
+   "id": "12-plataforma-azure-li278",
    "type": "line",
    "x": 1288.8,
    "y": 513.76,
@@ -3250,12 +3250,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 513041891,
+   "seed": 867860026,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -3287,7 +3287,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el396",
+   "id": "12-plataforma-azure-el279",
    "type": "ellipse",
    "x": 1288.8,
    "y": 484,
@@ -3304,17 +3304,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 263691725,
+   "seed": 1507793510,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te397",
+   "id": "12-plataforma-azure-te280",
    "type": "text",
    "x": 1344,
    "y": 484,
@@ -3331,12 +3331,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 527675779,
+   "seed": 184723194,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "Storage ADLS Gen2",
@@ -3350,7 +3350,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te398",
+   "id": "12-plataforma-azure-te281",
    "type": "text",
    "x": 1344,
    "y": 515,
@@ -3367,12 +3367,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 133979181,
+   "seed": 421191078,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "text": "contenedor 'lakehouse'\ntablas Delta del catálogo",
@@ -3386,7 +3386,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card399",
+   "id": "12-plataforma-azure-card282",
    "type": "rectangle",
    "x": 1270,
    "y": 630,
@@ -3405,26 +3405,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1235781923,
+   "seed": 1086830522,
    "version": 3,
-   "versionNonce": 1031302851,
+   "versionNonce": 1423617146,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar494",
+     "id": "12-plataforma-azure-ar377",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar498",
+     "id": "12-plataforma-azure-ar381",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536761,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li401",
+   "id": "12-plataforma-azure-li284",
    "type": "line",
    "x": 1308,
    "y": 645.44,
@@ -3441,12 +3441,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1775914637,
+   "seed": 1518090470,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -3486,7 +3486,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li402",
+   "id": "12-plataforma-azure-li285",
    "type": "line",
    "x": 1298.4,
    "y": 668,
@@ -3503,12 +3503,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1923181763,
+   "seed": 1160556666,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385286,
    "link": null,
    "locked": false,
    "points": [
@@ -3532,7 +3532,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te403",
+   "id": "12-plataforma-azure-te286",
    "type": "text",
    "x": 1344,
    "y": 644,
@@ -3549,12 +3549,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 336262381,
+   "seed": 1972382758,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "Access Connector",
@@ -3568,7 +3568,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te404",
+   "id": "12-plataforma-azure-te287",
    "type": "text",
    "x": 1344,
    "y": 675,
@@ -3585,12 +3585,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1039981667,
+   "seed": 200577338,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "identidad administrada de\nDatabricks sobre el storage",
@@ -3604,7 +3604,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card405",
+   "id": "12-plataforma-azure-card288",
    "type": "rectangle",
    "x": 900,
    "y": 630,
@@ -3623,22 +3623,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1377292109,
+   "seed": 1212397414,
    "version": 2,
-   "versionNonce": 2116823011,
+   "versionNonce": 1550252602,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar497",
+     "id": "12-plataforma-azure-ar380",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li407",
+   "id": "12-plataforma-azure-li290",
    "type": "line",
    "x": 938,
    "y": 649.76,
@@ -3655,12 +3655,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1468618755,
+   "seed": 411195898,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -3692,7 +3692,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li408",
+   "id": "12-plataforma-azure-li291",
    "type": "line",
    "x": 938,
    "y": 661.28,
@@ -3709,12 +3709,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1113218477,
+   "seed": 1793317542,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -3746,7 +3746,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li409",
+   "id": "12-plataforma-azure-li292",
    "type": "line",
    "x": 938,
    "y": 672.8,
@@ -3763,12 +3763,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1833263011,
+   "seed": 165219002,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536751,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -3800,7 +3800,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te410",
+   "id": "12-plataforma-azure-te293",
    "type": "text",
    "x": 974,
    "y": 644,
@@ -3817,12 +3817,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2080120845,
+   "seed": 1679660518,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "Azure Databricks",
@@ -3836,7 +3836,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te411",
+   "id": "12-plataforma-azure-te294",
    "type": "text",
    "x": 974,
    "y": 675,
@@ -3853,12 +3853,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1767863107,
+   "seed": 647734138,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "workspace (trial / Premium)\n\nplano de control: Azure\ncómputo: serverless\n(jobs, pipeline, SQL)\n\nresource group administrado:\ndatabricks-rg-… (lo maneja Azure)",
@@ -3872,7 +3872,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card412",
+   "id": "12-plataforma-azure-card295",
    "type": "rectangle",
    "x": 1270,
    "y": 770,
@@ -3891,17 +3891,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1962317421,
+   "seed": 1560144166,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el414",
+   "id": "12-plataforma-azure-el297",
    "type": "ellipse",
    "x": 1286.88,
    "y": 786.88,
@@ -3918,17 +3918,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1815483107,
+   "seed": 1762468922,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te415",
+   "id": "12-plataforma-azure-te298",
    "type": "text",
    "x": 1300.32,
    "y": 792.64,
@@ -3945,12 +3945,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 672350413,
+   "seed": 1425134694,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "$",
@@ -3964,7 +3964,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te416",
+   "id": "12-plataforma-azure-te299",
    "type": "text",
    "x": 1344,
    "y": 784,
@@ -3981,12 +3981,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 106413699,
+   "seed": 185634042,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "Presupuesto",
@@ -4000,7 +4000,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te417",
+   "id": "12-plataforma-azure-te300",
    "type": "text",
    "x": 1344,
    "y": 815,
@@ -4017,12 +4017,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2062262061,
+   "seed": 1439061926,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "alerta al 80 % de USD 30/mes",
@@ -4036,7 +4036,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-re418",
+   "id": "12-plataforma-azure-re301",
    "type": "rectangle",
    "x": 900,
    "y": 930,
@@ -4053,22 +4053,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 847443491,
+   "seed": 304668090,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "GkEKiw186fO8R25njKo7-"
+     "id": "gttPNn3ZRqBxQwAlbXrQL"
     }
    ],
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re419",
+   "id": "12-plataforma-azure-re302",
    "type": "rectangle",
    "x": 1700,
    "y": 180,
@@ -4087,17 +4087,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1676226957,
+   "seed": 665350886,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li420",
+   "id": "12-plataforma-azure-li303",
    "type": "line",
    "x": 1736,
    "y": 195.2,
@@ -4114,12 +4114,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 262552003,
+   "seed": 1534662266,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4151,7 +4151,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li421",
+   "id": "12-plataforma-azure-li304",
    "type": "line",
    "x": 1736,
    "y": 205.6,
@@ -4168,12 +4168,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1346729965,
+   "seed": 86320678,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4205,7 +4205,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li422",
+   "id": "12-plataforma-azure-li305",
    "type": "line",
    "x": 1736,
    "y": 216,
@@ -4222,12 +4222,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1524631907,
+   "seed": 667170618,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536752,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4259,7 +4259,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te423",
+   "id": "12-plataforma-azure-te306",
    "type": "text",
    "x": 1766,
    "y": 196,
@@ -4276,12 +4276,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1242165837,
+   "seed": 1328116070,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "Unity Catalog",
@@ -4295,7 +4295,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "12-plataforma-azure-te424",
+   "id": "12-plataforma-azure-te307",
    "type": "text",
    "x": 1766,
    "y": 230,
@@ -4312,12 +4312,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 696182019,
+   "seed": 661471226,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "nivel cuenta (metastore)",
@@ -4331,7 +4331,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card425",
+   "id": "12-plataforma-azure-card308",
    "type": "rectangle",
    "x": 1720,
    "y": 260,
@@ -4350,22 +4350,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1578115245,
+   "seed": 1090671782,
    "version": 2,
-   "versionNonce": 1189468995,
+   "versionNonce": 775869306,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar494",
+     "id": "12-plataforma-azure-ar377",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385291,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re427",
+   "id": "12-plataforma-azure-re310",
    "type": "rectangle",
    "x": 1735.92,
    "y": 278.8,
@@ -4384,17 +4384,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1661029539,
+   "seed": 108474554,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re428",
+   "id": "12-plataforma-azure-re311",
    "type": "rectangle",
    "x": 1735.92,
    "y": 278.8,
@@ -4411,17 +4411,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1107395341,
+   "seed": 610062310,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li429",
+   "id": "12-plataforma-azure-li312",
    "type": "line",
    "x": 1735.92,
    "y": 298,
@@ -4438,12 +4438,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2065023043,
+   "seed": 2021984634,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4463,7 +4463,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li430",
+   "id": "12-plataforma-azure-li313",
    "type": "line",
    "x": 1735.92,
    "y": 307.6,
@@ -4480,12 +4480,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 978819437,
+   "seed": 88466214,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4505,7 +4505,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li431",
+   "id": "12-plataforma-azure-li314",
    "type": "line",
    "x": 1750.8,
    "y": 278.8,
@@ -4522,12 +4522,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1805303779,
+   "seed": 1155123770,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4547,7 +4547,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li432",
+   "id": "12-plataforma-azure-li315",
    "type": "line",
    "x": 1765.2,
    "y": 278.8,
@@ -4564,12 +4564,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1079763917,
+   "seed": 1714064998,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "points": [
@@ -4589,7 +4589,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te433",
+   "id": "12-plataforma-azure-te316",
    "type": "text",
    "x": 1794,
    "y": 274,
@@ -4606,12 +4606,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1855900547,
+   "seed": 1381528314,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385287,
    "link": null,
    "locked": false,
    "text": "andes_credito_dev",
@@ -4625,7 +4625,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te434",
+   "id": "12-plataforma-azure-te317",
    "type": "text",
    "x": 1794,
    "y": 305,
@@ -4642,12 +4642,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1747444269,
+   "seed": 1943523750,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "bronze · silver · gold · ops\nraw (volume landing)",
@@ -4661,7 +4661,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card435",
+   "id": "12-plataforma-azure-card318",
    "type": "rectangle",
    "x": 1720,
    "y": 420,
@@ -4680,17 +4680,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2019582755,
+   "seed": 864289722,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re437",
+   "id": "12-plataforma-azure-re320",
    "type": "rectangle",
    "x": 1737.84,
    "y": 436.88,
@@ -4709,17 +4709,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 111481997,
+   "seed": 964340966,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el438",
+   "id": "12-plataforma-azure-el321",
    "type": "ellipse",
    "x": 1741.68,
    "y": 441.0272,
@@ -4736,17 +4736,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1900938947,
+   "seed": 847215738,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li439",
+   "id": "12-plataforma-azure-li322",
    "type": "line",
    "x": 1755.6,
    "y": 443.36,
@@ -4763,12 +4763,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 395115245,
+   "seed": 1419780134,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -4788,7 +4788,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-re440",
+   "id": "12-plataforma-azure-re323",
    "type": "rectangle",
    "x": 1737.84,
    "y": 451.76,
@@ -4807,17 +4807,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 805713507,
+   "seed": 1561189690,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el441",
+   "id": "12-plataforma-azure-el324",
    "type": "ellipse",
    "x": 1741.68,
    "y": 455.9072,
@@ -4834,17 +4834,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1667831117,
+   "seed": 691350374,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li442",
+   "id": "12-plataforma-azure-li325",
    "type": "line",
    "x": 1755.6,
    "y": 458.24,
@@ -4861,12 +4861,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 861368835,
+   "seed": 278013434,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -4886,7 +4886,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-re443",
+   "id": "12-plataforma-azure-re326",
    "type": "rectangle",
    "x": 1737.84,
    "y": 466.64,
@@ -4905,17 +4905,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1704125357,
+   "seed": 361156262,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el444",
+   "id": "12-plataforma-azure-el327",
    "type": "ellipse",
    "x": 1741.68,
    "y": 470.7872,
@@ -4932,17 +4932,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 473971107,
+   "seed": 101668538,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li445",
+   "id": "12-plataforma-azure-li328",
    "type": "line",
    "x": 1755.6,
    "y": 473.12,
@@ -4959,12 +4959,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1916003853,
+   "seed": 641862118,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -4984,7 +4984,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-te446",
+   "id": "12-plataforma-azure-te329",
    "type": "text",
    "x": 1794,
    "y": 434,
@@ -5001,12 +5001,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1743719747,
+   "seed": 1579708282,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "SQL warehouse",
@@ -5020,7 +5020,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te447",
+   "id": "12-plataforma-azure-te330",
    "type": "text",
    "x": 1794,
    "y": 465,
@@ -5037,12 +5037,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 474324077,
+   "seed": 1249107238,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "serverless 2X-Small\nauto-stop 10 min",
@@ -5056,7 +5056,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card448",
+   "id": "12-plataforma-azure-card331",
    "type": "rectangle",
    "x": 1720,
    "y": 560,
@@ -5075,26 +5075,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1774349539,
+   "seed": 757100602,
    "version": 3,
-   "versionNonce": 1868919139,
+   "versionNonce": 325674810,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar493",
+     "id": "12-plataforma-azure-ar376",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar496",
+     "id": "12-plataforma-azure-ar379",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li450",
+   "id": "12-plataforma-azure-li333",
    "type": "line",
    "x": 1778.1394365808628,
    "y": 594.7499085850694,
@@ -5111,12 +5111,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1536263885,
+   "seed": 126437478,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -5260,7 +5260,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el451",
+   "id": "12-plataforma-azure-el334",
    "type": "ellipse",
    "x": 1751.1456,
    "y": 591.1456,
@@ -5277,17 +5277,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 88660099,
+   "seed": 114972922,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536753,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te452",
+   "id": "12-plataforma-azure-te335",
    "type": "text",
    "x": 1794,
    "y": 574,
@@ -5304,12 +5304,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1924212013,
+   "seed": 760171430,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "Jobs + Pipeline",
@@ -5323,7 +5323,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te453",
+   "id": "12-plataforma-azure-te336",
    "type": "text",
    "x": 1794,
    "y": 605,
@@ -5340,12 +5340,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 675336227,
+   "seed": 182004154,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "serverless\nextractores · Lakeflow",
@@ -5359,7 +5359,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card454",
+   "id": "12-plataforma-azure-card337",
    "type": "rectangle",
    "x": 1720,
    "y": 700,
@@ -5378,17 +5378,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 353236877,
+   "seed": 166913766,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li456",
+   "id": "12-plataforma-azure-li339",
    "type": "line",
    "x": 1758,
    "y": 723.6,
@@ -5405,12 +5405,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 77124547,
+   "seed": 1883234938,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -5430,7 +5430,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el457",
+   "id": "12-plataforma-azure-el340",
    "type": "ellipse",
    "x": 1755.12,
    "y": 714,
@@ -5447,17 +5447,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1289846253,
+   "seed": 503388710,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re458",
+   "id": "12-plataforma-azure-re341",
    "type": "rectangle",
    "x": 1734.96,
    "y": 731.28,
@@ -5476,17 +5476,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 175072099,
+   "seed": 298943290,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re459",
+   "id": "12-plataforma-azure-re342",
    "type": "rectangle",
    "x": 1776.24,
    "y": 731.28,
@@ -5505,17 +5505,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 557135949,
+   "seed": 1348920678,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re460",
+   "id": "12-plataforma-azure-re343",
    "type": "rectangle",
    "x": 1739.76,
    "y": 723.6,
@@ -5534,17 +5534,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 571670275,
+   "seed": 2045840378,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el461",
+   "id": "12-plataforma-azure-el344",
    "type": "ellipse",
    "x": 1746.96,
    "y": 731.28,
@@ -5561,17 +5561,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2078451373,
+   "seed": 577849510,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el462",
+   "id": "12-plataforma-azure-el345",
    "type": "ellipse",
    "x": 1762.32,
    "y": 731.28,
@@ -5588,17 +5588,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 637675171,
+   "seed": 1856076986,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li463",
+   "id": "12-plataforma-azure-li346",
    "type": "line",
    "x": 1749.36,
    "y": 745.68,
@@ -5617,12 +5617,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1335052557,
+   "seed": 1674396646,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -5646,7 +5646,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-re464",
+   "id": "12-plataforma-azure-re347",
    "type": "rectangle",
    "x": 1748.4,
    "y": 754.32,
@@ -5665,17 +5665,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 485186115,
+   "seed": 2105922938,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te465",
+   "id": "12-plataforma-azure-te348",
    "type": "text",
    "x": 1794,
    "y": 714,
@@ -5692,12 +5692,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2109775725,
+   "seed": 1720178470,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "Genie · Dashboard",
@@ -5711,7 +5711,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te466",
+   "id": "12-plataforma-azure-te349",
    "type": "text",
    "x": 1794,
    "y": 745,
@@ -5728,12 +5728,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 866982371,
+   "seed": 132191802,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "3 agentes · 1 dashboard\nalertas SQL",
@@ -5747,7 +5747,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-re467",
+   "id": "12-plataforma-azure-re350",
    "type": "rectangle",
    "x": 1720,
    "y": 850,
@@ -5764,22 +5764,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2092181965,
+   "seed": 856556134,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "021ntaOUPn2VdUH4veoKS"
+     "id": "h2APjszROqFk4A27R77Ms"
     }
    ],
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re468",
+   "id": "12-plataforma-azure-re351",
    "type": "rectangle",
    "x": 2100,
    "y": 180,
@@ -5798,17 +5798,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2002118019,
+   "seed": 1318469370,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el469",
+   "id": "12-plataforma-azure-el352",
    "type": "ellipse",
    "x": 2120,
    "y": 220.4,
@@ -5825,17 +5825,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1032284205,
+   "seed": 1009567142,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re470",
+   "id": "12-plataforma-azure-re353",
    "type": "rectangle",
    "x": 2120,
    "y": 196.8,
@@ -5852,17 +5852,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1327775011,
+   "seed": 2116571066,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li471",
+   "id": "12-plataforma-azure-li354",
    "type": "line",
    "x": 2120,
    "y": 196.8,
@@ -5879,12 +5879,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1378081421,
+   "seed": 319889638,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -5904,7 +5904,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li472",
+   "id": "12-plataforma-azure-li355",
    "type": "line",
    "x": 2152,
    "y": 196.8,
@@ -5921,12 +5921,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 914792643,
+   "seed": 985286778,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -5946,7 +5946,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li473",
+   "id": "12-plataforma-azure-li356",
    "type": "line",
    "x": 2120,
    "y": 207.2,
@@ -5965,12 +5965,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1396900077,
+   "seed": 457708582,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -6002,7 +6002,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li474",
+   "id": "12-plataforma-azure-li357",
    "type": "line",
    "x": 2120,
    "y": 216.8,
@@ -6021,12 +6021,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 924553315,
+   "seed": 739191098,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -6058,7 +6058,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el475",
+   "id": "12-plataforma-azure-el358",
    "type": "ellipse",
    "x": 2120,
    "y": 192,
@@ -6075,17 +6075,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 107895629,
+   "seed": 1052680038,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te476",
+   "id": "12-plataforma-azure-te359",
    "type": "text",
    "x": 2166,
    "y": 196,
@@ -6102,12 +6102,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 582061059,
+   "seed": 160035322,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536754,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "Neon",
@@ -6121,7 +6121,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "12-plataforma-azure-te477",
+   "id": "12-plataforma-azure-te360",
    "type": "text",
    "x": 2166,
    "y": 230,
@@ -6138,12 +6138,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1140812205,
+   "seed": 566346406,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "Postgres serverless",
@@ -6157,7 +6157,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-card478",
+   "id": "12-plataforma-azure-card361",
    "type": "rectangle",
    "x": 2120,
    "y": 260,
@@ -6176,26 +6176,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 222761891,
+   "seed": 640524986,
    "version": 3,
-   "versionNonce": 1494699267,
+   "versionNonce": 1189900282,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "12-plataforma-azure-ar495",
+     "id": "12-plataforma-azure-ar378",
      "type": "arrow"
     },
     {
-     "id": "12-plataforma-azure-ar496",
+     "id": "12-plataforma-azure-ar379",
      "type": "arrow"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-el480",
+   "id": "12-plataforma-azure-el363",
    "type": "ellipse",
    "x": 2138.8,
    "y": 308.48,
@@ -6212,17 +6212,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 488614925,
+   "seed": 1459518950,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-re481",
+   "id": "12-plataforma-azure-re364",
    "type": "rectangle",
    "x": 2138.8,
    "y": 279.76,
@@ -6239,17 +6239,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 118138691,
+   "seed": 2090679162,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-li482",
+   "id": "12-plataforma-azure-li365",
    "type": "line",
    "x": 2138.8,
    "y": 279.76,
@@ -6266,12 +6266,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1103667821,
+   "seed": 327274790,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -6291,7 +6291,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li483",
+   "id": "12-plataforma-azure-li366",
    "type": "line",
    "x": 2177.2000000000003,
    "y": 279.76,
@@ -6308,12 +6308,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 375047907,
+   "seed": 991673402,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -6333,7 +6333,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li484",
+   "id": "12-plataforma-azure-li367",
    "type": "line",
    "x": 2138.8,
    "y": 292.24,
@@ -6352,12 +6352,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 650366157,
+   "seed": 1656274022,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -6389,7 +6389,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-li485",
+   "id": "12-plataforma-azure-li368",
    "type": "line",
    "x": 2138.8,
    "y": 303.76,
@@ -6408,12 +6408,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1908798083,
+   "seed": 1334584570,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "points": [
@@ -6445,7 +6445,7 @@
    "endArrowhead": null
   },
   {
-   "id": "12-plataforma-azure-el486",
+   "id": "12-plataforma-azure-el369",
    "type": "ellipse",
    "x": 2138.8,
    "y": 274,
@@ -6462,17 +6462,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1806347053,
+   "seed": 1517305766,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-te487",
+   "id": "12-plataforma-azure-te370",
    "type": "text",
    "x": 2194,
    "y": 274,
@@ -6489,12 +6489,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2047519267,
+   "seed": 1936815546,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385288,
    "link": null,
    "locked": false,
    "text": "Core de préstamos",
@@ -6508,7 +6508,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-te488",
+   "id": "12-plataforma-azure-te371",
    "type": "text",
    "x": 2194,
    "y": 305,
@@ -6525,12 +6525,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 15121805,
+   "seed": 1322605286,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385289,
    "link": null,
    "locked": false,
    "text": "proyecto andes-credito\nregión aws-us-east-1\n(Virginia, junto a eastus2)\nclientes · préstamos ·\ncuotas · outbox",
@@ -6544,7 +6544,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "12-plataforma-azure-re489",
+   "id": "12-plataforma-azure-re372",
    "type": "rectangle",
    "x": 2120,
    "y": 470,
@@ -6561,22 +6561,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1947692483,
+   "seed": 938389114,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "nAjhduMxOqudFnIitEHvW"
+     "id": "hy8B-jf6Vy_OJqzP_Y-8G"
     }
    ],
-   "updated": 1795946536755,
+   "updated": 1795986385289,
    "link": null,
    "locked": false
   },
   {
-   "id": "12-plataforma-azure-ar490",
+   "id": "12-plataforma-azure-ar373",
    "type": "arrow",
    "x": 428,
    "y": 785,
@@ -6593,17 +6593,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 229737453,
+   "seed": 108334630,
    "version": 3,
-   "versionNonce": 623096493,
+   "versionNonce": 303509670,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "4ICCBoP1b0sdZFgekn0bS"
+     "id": "uTi9t6fHbJIM8CJZXFj0G"
     }
    ],
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "points": [
@@ -6626,12 +6626,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card336",
+    "elementId": "12-plataforma-azure-card219",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card355",
+    "elementId": "12-plataforma-azure-card238",
     "focus": 0,
     "gap": 8
    },
@@ -6639,7 +6639,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar491",
+   "id": "12-plataforma-azure-ar374",
    "type": "arrow",
    "x": 868,
    "y": 348.7974683544304,
@@ -6656,12 +6656,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 51035491,
+   "seed": 298241850,
    "version": 3,
-   "versionNonce": 992914285,
+   "versionNonce": 1137950502,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "points": [
@@ -6676,12 +6676,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card355",
+    "elementId": "12-plataforma-azure-card238",
     "focus": 1.2950627512628228e-15,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card363",
+    "elementId": "12-plataforma-azure-card246",
     "focus": 8.696451396763666e-16,
     "gap": 8
    },
@@ -6689,7 +6689,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar492",
+   "id": "12-plataforma-azure-ar375",
    "type": "arrow",
    "x": 1258,
    "y": 375,
@@ -6706,12 +6706,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 370441805,
+   "seed": 1849448806,
    "version": 3,
-   "versionNonce": 669152301,
+   "versionNonce": 1436462502,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "points": [
@@ -6726,12 +6726,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card363",
+    "elementId": "12-plataforma-azure-card246",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card370",
+    "elementId": "12-plataforma-azure-card253",
     "focus": 0,
     "gap": 8
    },
@@ -6739,7 +6739,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar493",
+   "id": "12-plataforma-azure-ar376",
    "type": "arrow",
    "x": 1628,
    "y": 375,
@@ -6756,17 +6756,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1647515907,
+   "seed": 1700583418,
    "version": 3,
-   "versionNonce": 1637148493,
+   "versionNonce": 1201244006,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "OLbgyskb2N-A5JTF3Enqe"
+     "id": "QVT0AcwKVn86TKltSwR2f"
     }
    ],
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "points": [
@@ -6789,12 +6789,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card370",
+    "elementId": "12-plataforma-azure-card253",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card448",
+    "elementId": "12-plataforma-azure-card331",
     "focus": 0.2727272727272727,
     "gap": 8
    },
@@ -6802,7 +6802,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar494",
+   "id": "12-plataforma-azure-ar377",
    "type": "arrow",
    "x": 1628,
    "y": 700,
@@ -6819,12 +6819,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1625894061,
+   "seed": 1299725478,
    "version": 3,
-   "versionNonce": 1897084941,
+   "versionNonce": 1145005542,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536760,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "points": [
@@ -6847,12 +6847,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card399",
+    "elementId": "12-plataforma-azure-card282",
     "focus": 0.2727272727272727,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card425",
+    "elementId": "12-plataforma-azure-card308",
     "focus": -0.23076923076923078,
     "gap": 8
    },
@@ -6860,7 +6860,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar495",
+   "id": "12-plataforma-azure-ar378",
    "type": "arrow",
    "x": 1075,
    "y": 302,
@@ -6877,17 +6877,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1594818723,
+   "seed": 313772218,
    "version": 3,
-   "versionNonce": 1094301485,
+   "versionNonce": 1970939814,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "KEGquLW3bl6LIxCPLHmqX"
+     "id": "INoObr66Raw_97fQOMGti"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "points": [
@@ -6910,12 +6910,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card363",
+    "elementId": "12-plataforma-azure-card246",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card478",
+    "elementId": "12-plataforma-azure-card361",
     "focus": 0,
     "gap": 8
    },
@@ -6923,7 +6923,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar496",
+   "id": "12-plataforma-azure-ar379",
    "type": "arrow",
    "x": 2048,
    "y": 615,
@@ -6940,17 +6940,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 500764429,
+   "seed": 2044049382,
    "version": 3,
-   "versionNonce": 955189837,
+   "versionNonce": 1068450150,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "q6lBw6voN8s3mcT32MQQQ"
+     "id": "yFIxXHVAtfgllAUxTPTOg"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "points": [
@@ -6973,12 +6973,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card448",
+    "elementId": "12-plataforma-azure-card331",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card478",
+    "elementId": "12-plataforma-azure-card361",
     "focus": -0.17647058823529413,
     "gap": 8
    },
@@ -6986,7 +6986,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar497",
+   "id": "12-plataforma-azure-ar380",
    "type": "arrow",
    "x": 1075,
    "y": 608,
@@ -7003,17 +7003,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 323810371,
+   "seed": 24027514,
    "version": 3,
-   "versionNonce": 1697886573,
+   "versionNonce": 1608364838,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "VujeXc-w8EE9GAETHqg07"
+     "id": "6OK9zV8Caq5-Q7FWJqo55"
     }
    ],
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "points": [
@@ -7028,12 +7028,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card379",
+    "elementId": "12-plataforma-azure-card262",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card405",
+    "elementId": "12-plataforma-azure-card288",
     "focus": 0,
     "gap": 8
    },
@@ -7041,7 +7041,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-ar498",
+   "id": "12-plataforma-azure-ar381",
    "type": "arrow",
    "x": 1445,
    "y": 608,
@@ -7058,17 +7058,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1264428397,
+   "seed": 190958374,
    "version": 3,
-   "versionNonce": 1020800141,
+   "versionNonce": 526679270,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "gPkyl0Pg38KcTyWmNL3hj"
+     "id": "rgoqQcSlff3c9A_NebkRm"
     }
    ],
-   "updated": 1795946536761,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "points": [
@@ -7083,12 +7083,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "12-plataforma-azure-card388",
+    "elementId": "12-plataforma-azure-card271",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "12-plataforma-azure-card399",
+    "elementId": "12-plataforma-azure-card282",
     "focus": 0,
     "gap": 8
    },
@@ -7096,7 +7096,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "12-plataforma-azure-te499",
+   "id": "12-plataforma-azure-te382",
    "type": "text",
    "x": 40,
    "y": 1270,
@@ -7113,12 +7113,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1590391779,
+   "seed": 751854138,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536755,
+   "updated": 1795986385289,
    "link": null,
    "locked": false,
    "text": "AndesCrédito · Mauricio Nahuel García · github.com/MauricioGarcia98/Andes-credito",
@@ -7132,7 +7132,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "1QTgewjV6Rxn7f8AlSZe3",
+   "id": "dB1_tB5zSHnuWvWyXez9P",
    "type": "text",
    "x": 82.3203125,
    "y": 119.8,
@@ -7149,12 +7149,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1556115405,
+   "seed": 277444198,
    "version": 2,
-   "versionNonce": 563675011,
+   "versionNonce": 800852730,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536756,
+   "updated": 1795986385289,
    "link": null,
    "locked": false,
    "text": "1 resource group: se borra entero",
@@ -7163,12 +7163,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-re302",
+   "containerId": "12-plataforma-azure-re185",
    "originalText": "1 resource group: se borra entero",
    "lineHeight": 1.15
   },
   {
-   "id": "obg1e96S6xJaKoDr6i30l",
+   "id": "Fo_Ss6c6pWH_jsAC6x3Sv",
    "type": "text",
    "x": 404.84765625,
    "y": 119.8,
@@ -7185,12 +7185,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 538635821,
+   "seed": 1108982182,
    "version": 2,
-   "versionNonce": 905189155,
+   "versionNonce": 1354013626,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536756,
+   "updated": 1795986385289,
    "link": null,
    "locked": false,
    "text": "0 claves en el repo",
@@ -7199,12 +7199,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-re303",
+   "containerId": "12-plataforma-azure-re186",
    "originalText": "0 claves en el repo",
    "lineHeight": 1.15
   },
   {
-   "id": "14jdlXh4l9XhsW0uss3jx",
+   "id": "W_w3T1fNpAaK9jOWwjRrf",
    "type": "text",
    "x": 632.9921875,
    "y": 119.8,
@@ -7221,12 +7221,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1683398797,
+   "seed": 926913766,
    "version": 2,
-   "versionNonce": 709573315,
+   "versionNonce": 232592506,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536756,
+   "updated": 1795986385289,
    "link": null,
    "locked": false,
    "text": "eastus2 + Neon en Virginia: baja latencia",
@@ -7235,12 +7235,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-re304",
+   "containerId": "12-plataforma-azure-re187",
    "originalText": "eastus2 + Neon en Virginia: baja latencia",
    "lineHeight": 1.15
   },
   {
-   "id": "F_-5sbsIcAwVcqPqxf8NG",
+   "id": "0w17WrU6NWkjBg4q1_Nmz",
    "type": "text",
    "x": 1039.3984375,
    "y": 119.8,
@@ -7257,12 +7257,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1596786413,
+   "seed": 428345382,
    "version": 2,
-   "versionNonce": 993847907,
+   "versionNonce": 687371578,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536756,
+   "updated": 1795986385290,
    "link": null,
    "locked": false,
    "text": "Databricks trial: Premium gratis 14 días",
@@ -7271,12 +7271,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-re305",
+   "containerId": "12-plataforma-azure-re188",
    "originalText": "Databricks trial: Premium gratis 14 días",
    "lineHeight": 1.15
   },
   {
-   "id": "rBpqegcEk3rF4nC1OvLPq",
+   "id": "2e-xUzGo_kItVDsGSIf8L",
    "type": "text",
    "x": 1407.94921875,
    "y": 119.8,
@@ -7293,12 +7293,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1395106125,
+   "seed": 1491080038,
    "version": 2,
-   "versionNonce": 228042243,
+   "versionNonce": 862567930,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536757,
+   "updated": 1795986385290,
    "link": null,
    "locked": false,
    "text": "~USD 1-3/día prendido",
@@ -7307,12 +7307,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-re306",
+   "containerId": "12-plataforma-azure-re189",
    "originalText": "~USD 1-3/día prendido",
    "lineHeight": 1.15
   },
   {
-   "id": "SCa1SFdnSP5aelCRQS0FJ",
+   "id": "vRH_7vBc8Jeo7I9J6d70s",
    "type": "text",
    "x": 65,
    "y": 1045,
@@ -7329,12 +7329,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1973415853,
+   "seed": 1603581606,
    "version": 2,
-   "versionNonce": 676982179,
+   "versionNonce": 439611066,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536757,
+   "updated": 1795986385290,
    "link": null,
    "locked": false,
    "text": "Secretos en GitHub: solo NEON_API_KEY.\nVariables (no secretas): AZURE_CLIENT_ID,\nTENANT_ID, SUBSCRIPTION_ID, DOMAIN.\n\nAzure no tiene contraseña: GitHub firma\nun token y Entra ID lo cambia por uno\nde Azure por 1 hora.",
@@ -7343,12 +7343,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 110,
-   "containerId": "12-plataforma-azure-re349",
+   "containerId": "12-plataforma-azure-re232",
    "originalText": "Secretos en GitHub: solo NEON_API_KEY.\nVariables (no secretas): AZURE_CLIENT_ID,\nTENANT_ID, SUBSCRIPTION_ID, DOMAIN.\n\nAzure no tiene contraseña: GitHub firma\nun token y Entra ID lo cambia por uno\nde Azure por 1 hora.",
    "lineHeight": 1.15
   },
   {
-   "id": "GkEKiw186fO8R25njKo7-",
+   "id": "gttPNn3ZRqBxQwAlbXrQL",
    "type": "text",
    "x": 905,
    "y": 935,
@@ -7365,12 +7365,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 564794061,
+   "seed": 914370662,
    "version": 2,
-   "versionNonce": 869207171,
+   "versionNonce": 354808058,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536758,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "text": "Por qué así:\n• Un solo resource group → 'down' es un comando y no quedan restos.\n• Storage propio + Access Connector: los datos quedan en NUESTRA cuenta y Databricks entra con\n  identidad administrada, sin claves.\n• Key Vault es la fuente de secretos; el job los copia a un secret scope (Databricks no deja\n  crear scopes de Key Vault con un service principal).\n• Event Hubs habla Kafka: el pipeline lo lee con el conector Kafka, sin librerías extra.\n• Container Apps: la API como contenedor, HTTPS incluido y pago por uso\n  (App Service tenía cuota 0 en la suscripción).",
@@ -7379,12 +7379,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 142,
-   "containerId": "12-plataforma-azure-re418",
+   "containerId": "12-plataforma-azure-re301",
    "originalText": "Por qué así:\n• Un solo resource group → 'down' es un comando y no quedan restos.\n• Storage propio + Access Connector: los datos quedan en NUESTRA cuenta y Databricks entra con\n  identidad administrada, sin claves.\n• Key Vault es la fuente de secretos; el job los copia a un secret scope (Databricks no deja\n  crear scopes de Key Vault con un service principal).\n• Event Hubs habla Kafka: el pipeline lo lee con el conector Kafka, sin librerías extra.\n• Container Apps: la API como contenedor, HTTPS incluido y pago por uso\n  (App Service tenía cuota 0 en la suscripción).",
    "lineHeight": 1.15
   },
   {
-   "id": "021ntaOUPn2VdUH4veoKS",
+   "id": "h2APjszROqFk4A27R77Ms",
    "type": "text",
    "x": 1725,
    "y": 855,
@@ -7401,12 +7401,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2111320365,
+   "seed": 757674918,
    "version": 2,
-   "versionNonce": 266372131,
+   "versionNonce": 2079441338,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536758,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "text": "Ojo: el metastore vive en la\ncuenta, no en el workspace.\n'down' borra catálogo, external\nlocation y credencial ANTES de\nborrar el resource group.",
@@ -7415,12 +7415,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 77,
-   "containerId": "12-plataforma-azure-re467",
+   "containerId": "12-plataforma-azure-re350",
    "originalText": "Ojo: el metastore vive en la\ncuenta, no en el workspace.\n'down' borra catálogo, external\nlocation y credencial ANTES de\nborrar el resource group.",
    "lineHeight": 1.15
   },
   {
-   "id": "nAjhduMxOqudFnIitEHvW",
+   "id": "hy8B-jf6Vy_OJqzP_Y-8G",
    "type": "text",
    "x": 2125,
    "y": 475,
@@ -7437,12 +7437,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1064534925,
+   "seed": 1179635430,
    "version": 2,
-   "versionNonce": 1176635331,
+   "versionNonce": 1652914810,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "text": "Por qué Neon y no Azure\nDatabase for PostgreSQL:\n• gratis y se crea por API\n  en 5 segundos\n• se apaga solo sin uso\n• branching para probar\n  migraciones",
@@ -7451,12 +7451,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 110,
-   "containerId": "12-plataforma-azure-re489",
+   "containerId": "12-plataforma-azure-re372",
    "originalText": "Por qué Neon y no Azure\nDatabase for PostgreSQL:\n• gratis y se crea por API\n  en 5 segundos\n• se apaga solo sin uso\n• branching para probar\n  migraciones",
    "lineHeight": 1.15
   },
   {
-   "id": "4ICCBoP1b0sdZFgekn0bS",
+   "id": "uTi9t6fHbJIM8CJZXFj0G",
    "type": "text",
    "x": 420.819091796875,
    "y": 546.375,
@@ -7473,12 +7473,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 716540397,
+   "seed": 243335718,
    "version": 2,
-   "versionNonce": 749868899,
+   "versionNonce": 1470372666,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "text": "token OIDC",
@@ -7487,12 +7487,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-ar490",
+   "containerId": "12-plataforma-azure-ar373",
    "originalText": "token OIDC",
    "lineHeight": 1.15
   },
   {
-   "id": "OLbgyskb2N-A5JTF3Enqe",
+   "id": "QVT0AcwKVn86TKltSwR2f",
    "type": "text",
    "x": 1665.821533203125,
    "y": 478.875,
@@ -7509,12 +7509,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1430087309,
+   "seed": 1980106982,
    "version": 2,
-   "versionNonce": 882627779,
+   "versionNonce": 1541922938,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536759,
+   "updated": 1795986385291,
    "link": null,
    "locked": false,
    "text": "Kafka",
@@ -7523,12 +7523,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-ar493",
+   "containerId": "12-plataforma-azure-ar376",
    "originalText": "Kafka",
    "lineHeight": 1.15
   },
   {
-   "id": "KEGquLW3bl6LIxCPLHmqX",
+   "id": "INoObr66Raw_97fQOMGti",
    "type": "text",
    "x": 1573.70849609375,
    "y": 151.375,
@@ -7545,12 +7545,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1735044717,
+   "seed": 2019932454,
    "version": 2,
-   "versionNonce": 481262307,
+   "versionNonce": 1959416890,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "text": "la API lee y escribe el core",
@@ -7559,12 +7559,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-ar495",
+   "containerId": "12-plataforma-azure-ar378",
    "originalText": "la API lee y escribe el core",
    "lineHeight": 1.15
   },
   {
-   "id": "q6lBw6voN8s3mcT32MQQQ",
+   "id": "yFIxXHVAtfgllAUxTPTOg",
    "type": "text",
    "x": 2046.224365234375,
    "y": 478.875,
@@ -7581,12 +7581,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1756645773,
+   "seed": 1080181478,
    "version": 2,
-   "versionNonce": 1656267203,
+   "versionNonce": 537151098,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "text": "SQL 5432",
@@ -7595,12 +7595,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-ar496",
+   "containerId": "12-plataforma-azure-ar379",
    "originalText": "SQL 5432",
    "lineHeight": 1.15
   },
   {
-   "id": "VujeXc-w8EE9GAETHqg07",
+   "id": "6OK9zV8Caq5-Q7FWJqo55",
    "type": "text",
    "x": 1032.479248046875,
    "y": 606.375,
@@ -7617,12 +7617,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1620195501,
+   "seed": 1078863014,
    "version": 2,
-   "versionNonce": 1397535907,
+   "versionNonce": 1318084794,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536760,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "text": "secret scope",
@@ -7631,12 +7631,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-ar497",
+   "containerId": "12-plataforma-azure-ar380",
    "originalText": "secret scope",
    "lineHeight": 1.15
   },
   {
-   "id": "gPkyl0Pg38KcTyWmNL3hj",
+   "id": "rgoqQcSlff3c9A_NebkRm",
    "type": "text",
    "x": 1414.556884765625,
    "y": 606.375,
@@ -7653,12 +7653,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1744108493,
+   "seed": 1028152934,
    "version": 2,
-   "versionNonce": 2059613059,
+   "versionNonce": 1623171834,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946536761,
+   "updated": 1795986385292,
    "link": null,
    "locked": false,
    "text": "identidad",
@@ -7667,7 +7667,7 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "12-plataforma-azure-ar498",
+   "containerId": "12-plataforma-azure-ar381",
    "originalText": "identidad",
    "lineHeight": 1.15
   }

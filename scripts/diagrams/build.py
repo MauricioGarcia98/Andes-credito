@@ -178,7 +178,7 @@ def ingesta():
     # Lane 2: pagos
     y = y0 + lh
     a = step(380, y + 30, "Webhook firmado", "POST /webhooks/pagos\nX-Andes-Signature (HMAC)", "cyan", "webhook", 330)
-    b = step(760, y + 30, "Event Hubs 'pagos'", "Basic · 2 particiones\nretiene 1 día", "blue", "stream", 320)
+    b = step(760, y + 30, "Event Hubs 'pagos'", "Standard (Kafka) · 2 particiones\nretiene 1 día", "blue", "stream", 320)
     c = step(1130, y + 30, "Export histórico", "16 meses de eventos\npayments/backfill/", "yellow", "folder", 300)
     chips(1480, y + 26, ["entrega AL MENOS UNA VEZ (event_id)", "reversos que llegan días después",
                          "2 append flows → 1 tabla (no UNION)", "la API no deduplica: lo hace silver"])
@@ -806,7 +806,7 @@ def plataforma_azure():
     d.rect(880, 250, 760, 970, C["blue"], "#ffffff", sw=2, dashed=True, rough=0)
     d.text(900, 262, "rg-andescredito", 22, C["blue"], HAND)
     app = d.card(900, 310, 350, 130, "Container Apps (API)", "API FastAPI de la empresa\n/webhooks/pagos · /cobranzas\n/buro · /oauth", "cyan", "api")
-    eh = d.card(1270, 310, 350, 130, "Event Hubs (Basic)", "hub 'pagos', 2 particiones\nprotocolo Kafka", "blue", "stream")
+    eh = d.card(1270, 310, 350, 130, "Event Hubs (Standard)", "hub 'pagos', 2 particiones\nprotocolo Kafka", "blue", "stream")
     kv = d.card(900, 470, 350, 130, "Key Vault", "DSN de Neon, claves de la API,\nconexión de Event Hubs\n(única fuente de secretos)", "yellow", "key")
     st = d.card(1270, 470, 350, 130, "Storage ADLS Gen2", "contenedor 'lakehouse'\ntablas Delta del catálogo", "teal", "db")
     ac = d.card(1270, 630, 350, 110, "Access Connector", "identidad administrada de\nDatabricks sobre el storage", "teal", "shield")
@@ -965,7 +965,7 @@ def por_que():
          "Azure Database for PostgreSQL: cuesta\naunque no se use y tarda ~10 min en crearse.", "Azure PostgreSQL Flexible + réplica de\nlectura para la extracción."),
         ("Container Apps + FastAPI", "cyan", "la API de la empresa (webhooks,\nburó, cobranzas)", "HTTPS incluido, pago por uso; FastAPI da\nOpenAPI, validación y async.",
          "Functions: arranque en frío y límites\nde tiempo para los webhooks.", "Container Apps con autoescalado."),
-        ("Event Hubs", "blue", "pagos en tiempo real", "Habla Kafka: Databricks lo lee nativo.\nBasic = centavos por día.",
+        ("Event Hubs", "blue", "pagos en tiempo real", "Habla Kafka: Databricks lo lee nativo.\nStandard: el plan más barato con Kafka.",
          "Kafka propio (Confluent): más caro\ny más operación para 1 tópico.", "Standard con más particiones y\ncaptura a ADLS."),
         ("Key Vault", "yellow", "secretos", "Una sola fuente de secretos; nadie los\nve, los jobs los leen.", "Variables de entorno: quedan en logs\ny en la configuración.",
          "Igual, con rotación automática."),

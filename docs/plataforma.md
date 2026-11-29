@@ -116,7 +116,7 @@ En tu máquina: `az login`, `export PG_DSN=...` y `bash infra/terraform/tf.sh pl
 | Recurso | Costo aproximado prendido |
 |---|---|
 | Container Apps (API, 0,5 vCPU) + ACR Basic | ~USD 0,2-0,5/día (Container Apps tiene un cupo gratis mensual) |
-| Event Hubs Basic | USD 0,35/día |
+| Event Hubs Standard (1 unidad; Basic no habla Kafka) | ~USD 0,75/día |
 | Storage, Key Vault | centavos |
 | Azure Databricks (trial) | DBUs gratis 14 días; serverless se cobra aparte del trial según la región |
 | Neon | gratis (plan free) |

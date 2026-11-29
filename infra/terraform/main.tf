@@ -32,8 +32,11 @@ resource "azurerm_eventhub_namespace" "main" {
   name                = "ehns-${var.prefix}-${local.suffix}"
   location            = azurerm_resource_group.main.location
   resource_group_name = azurerm_resource_group.main.name
-  sku                 = "Basic" # alcanza para 1 hub; habla protocolo Kafka, que Databricks lee nativo
-  tags                = local.tags
+  # Standard: es el plan más barato que habla el protocolo Kafka, que es como Databricks lee el hub
+  # (Basic no lo soporta: "Kafka protocol is supported for Standard, Premium and Dedicated SKU only").
+  sku      = "Standard"
+  capacity = 1
+  tags     = local.tags
 }
 
 resource "azurerm_eventhub" "pagos" {

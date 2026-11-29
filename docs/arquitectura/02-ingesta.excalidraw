@@ -4,7 +4,7 @@
  "source": "null",
  "elements": [
   {
-   "id": "02-ingesta-te300",
+   "id": "02-ingesta-te1",
    "type": "text",
    "x": 40,
    "y": 20,
@@ -21,12 +21,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2074754989,
+   "seed": 635442854,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379386,
    "link": null,
    "locked": false,
    "text": "Ingesta: cuatro fuentes, cuatro problemas distintos",
@@ -40,7 +40,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "02-ingesta-te301",
+   "id": "02-ingesta-te2",
    "type": "text",
    "x": 42,
    "y": 76,
@@ -57,12 +57,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 450665891,
+   "seed": 953061050,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "text": "Cada fuente llega como llega en la vida real. Los controles en verde son los que evitan perder o duplicar datos.",
@@ -76,7 +76,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-re302",
+   "id": "02-ingesta-re3",
    "type": "rectangle",
    "x": 40,
    "y": 140,
@@ -95,17 +95,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 83870221,
+   "seed": 1815237094,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-card303",
+   "id": "02-ingesta-card4",
    "type": "rectangle",
    "x": 60,
    "y": 170,
@@ -124,17 +124,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 492761411,
+   "seed": 1681958778,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el305",
+   "id": "02-ingesta-el6",
    "type": "ellipse",
    "x": 78.8,
    "y": 218.48,
@@ -151,17 +151,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 557185133,
+   "seed": 2065376550,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re306",
+   "id": "02-ingesta-re7",
    "type": "rectangle",
    "x": 78.8,
    "y": 189.76,
@@ -178,17 +178,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 798347491,
+   "seed": 863086650,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li307",
+   "id": "02-ingesta-li8",
    "type": "line",
    "x": 78.8,
    "y": 189.76,
@@ -205,12 +205,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 437674701,
+   "seed": 872910950,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "points": [
@@ -230,7 +230,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li308",
+   "id": "02-ingesta-li9",
    "type": "line",
    "x": 117.2,
    "y": 189.76,
@@ -247,12 +247,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 51362947,
+   "seed": 507810042,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "points": [
@@ -272,7 +272,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li309",
+   "id": "02-ingesta-li10",
    "type": "line",
    "x": 78.8,
    "y": 202.24,
@@ -291,12 +291,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1144684845,
+   "seed": 1120179110,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "points": [
@@ -328,7 +328,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li310",
+   "id": "02-ingesta-li11",
    "type": "line",
    "x": 78.8,
    "y": 213.76,
@@ -347,12 +347,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 327889955,
+   "seed": 675045818,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "points": [
@@ -384,7 +384,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-el311",
+   "id": "02-ingesta-el12",
    "type": "ellipse",
    "x": 78.8,
    "y": 184,
@@ -401,17 +401,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 621532045,
+   "seed": 1367289574,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-te312",
+   "id": "02-ingesta-te13",
    "type": "text",
    "x": 134,
    "y": 184,
@@ -428,12 +428,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1626781635,
+   "seed": 1820072570,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "text": "Core de préstamos",
@@ -447,7 +447,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te313",
+   "id": "02-ingesta-te14",
    "type": "text",
    "x": 134,
    "y": 215,
@@ -464,12 +464,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1489230317,
+   "seed": 1019503142,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "text": "Postgres (Neon)",
@@ -483,7 +483,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-ar314",
+   "id": "02-ingesta-ar15",
    "type": "arrow",
    "x": 328,
    "y": 225,
@@ -500,12 +500,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1768998755,
+   "seed": 700889914,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "points": [
@@ -525,7 +525,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-re315",
+   "id": "02-ingesta-re16",
    "type": "rectangle",
    "x": 40,
    "y": 410,
@@ -544,17 +544,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 946607181,
+   "seed": 1199648102,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-card316",
+   "id": "02-ingesta-card17",
    "type": "rectangle",
    "x": 60,
    "y": 440,
@@ -573,17 +573,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1665655555,
+   "seed": 1316963322,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re318",
+   "id": "02-ingesta-re19",
    "type": "rectangle",
    "x": 74.96,
    "y": 462.64,
@@ -602,17 +602,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1071514285,
+   "seed": 1325568166,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re319",
+   "id": "02-ingesta-re20",
    "type": "rectangle",
    "x": 74.96,
    "y": 468.4,
@@ -629,17 +629,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 922389155,
+   "seed": 78165178,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re320",
+   "id": "02-ingesta-re21",
    "type": "rectangle",
    "x": 79.76,
    "y": 478.96,
@@ -658,17 +658,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 868427021,
+   "seed": 2130021350,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530641,
+   "updated": 1795986379387,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-te321",
+   "id": "02-ingesta-te22",
    "type": "text",
    "x": 134,
    "y": 454,
@@ -685,12 +685,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 959921731,
+   "seed": 1038486906,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "text": "Pagos",
@@ -704,7 +704,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te322",
+   "id": "02-ingesta-te23",
    "type": "text",
    "x": 134,
    "y": 485,
@@ -721,12 +721,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 127204205,
+   "seed": 90644262,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379387,
    "link": null,
    "locked": false,
    "text": "procesador → webhooks",
@@ -740,7 +740,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-ar323",
+   "id": "02-ingesta-ar24",
    "type": "arrow",
    "x": 328,
    "y": 495,
@@ -757,12 +757,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 618429923,
+   "seed": 1064980026,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -782,7 +782,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-re324",
+   "id": "02-ingesta-re25",
    "type": "rectangle",
    "x": 40,
    "y": 680,
@@ -801,17 +801,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 60622285,
+   "seed": 1187269222,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-card325",
+   "id": "02-ingesta-card26",
    "type": "rectangle",
    "x": 60,
    "y": 710,
@@ -830,17 +830,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1425590659,
+   "seed": 776500986,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el327",
+   "id": "02-ingesta-el28",
    "type": "ellipse",
    "x": 90.7424,
    "y": 730.4128,
@@ -857,17 +857,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 720684077,
+   "seed": 299503014,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li328",
+   "id": "02-ingesta-li29",
    "type": "line",
    "x": 81.872,
    "y": 767.5072,
@@ -886,12 +886,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1053466915,
+   "seed": 450070458,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -927,7 +927,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li329",
+   "id": "02-ingesta-li30",
    "type": "line",
    "x": 87.44,
    "y": 738.4,
@@ -946,12 +946,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 1636152973,
+   "seed": 1406494950,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -983,7 +983,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li330",
+   "id": "02-ingesta-li31",
    "type": "line",
    "x": 108.56,
    "y": 738.4,
@@ -1002,12 +1002,12 @@
    "roundness": {
     "type": 2
    },
-   "seed": 734037187,
+   "seed": 222199930,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -1031,7 +1031,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te331",
+   "id": "02-ingesta-te32",
    "type": "text",
    "x": 134,
    "y": 724,
@@ -1048,12 +1048,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1376345325,
+   "seed": 1279482918,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "text": "Cobranzas",
@@ -1067,7 +1067,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te332",
+   "id": "02-ingesta-te33",
    "type": "text",
    "x": 134,
    "y": 755,
@@ -1084,12 +1084,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 863564899,
+   "seed": 290218298,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "text": "API del call center",
@@ -1103,7 +1103,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-ar333",
+   "id": "02-ingesta-ar34",
    "type": "arrow",
    "x": 328,
    "y": 765,
@@ -1120,12 +1120,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 336148301,
+   "seed": 1091626854,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -1145,7 +1145,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-re334",
+   "id": "02-ingesta-re35",
    "type": "rectangle",
    "x": 40,
    "y": 950,
@@ -1164,17 +1164,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1975676931,
+   "seed": 1113598458,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-card335",
+   "id": "02-ingesta-card36",
    "type": "rectangle",
    "x": 60,
    "y": 980,
@@ -1193,17 +1193,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 299812269,
+   "seed": 847973030,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li337",
+   "id": "02-ingesta-li38",
    "type": "line",
    "x": 76.4,
    "y": 1010.32,
@@ -1220,12 +1220,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 345733027,
+   "seed": 1467800250,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -1253,7 +1253,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-re338",
+   "id": "02-ingesta-re39",
    "type": "rectangle",
    "x": 82.16,
    "y": 1013.2,
@@ -1270,17 +1270,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 783517709,
+   "seed": 257869286,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re339",
+   "id": "02-ingesta-re40",
    "type": "rectangle",
    "x": 92.72,
    "y": 1013.2,
@@ -1297,17 +1297,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1848806211,
+   "seed": 793080698,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re340",
+   "id": "02-ingesta-re41",
    "type": "rectangle",
    "x": 103.28,
    "y": 1013.2,
@@ -1324,17 +1324,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 746651245,
+   "seed": 1754863910,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re341",
+   "id": "02-ingesta-re42",
    "type": "rectangle",
    "x": 113.84,
    "y": 1013.2,
@@ -1351,17 +1351,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 384183011,
+   "seed": 1543304250,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re342",
+   "id": "02-ingesta-re43",
    "type": "rectangle",
    "x": 76.4,
    "y": 1034.32,
@@ -1378,17 +1378,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1376823501,
+   "seed": 631702630,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-te343",
+   "id": "02-ingesta-te44",
    "type": "text",
    "x": 134,
    "y": 994,
@@ -1405,12 +1405,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 323278467,
+   "seed": 797334778,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "text": "Buró de crédito",
@@ -1424,7 +1424,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te344",
+   "id": "02-ingesta-te45",
    "type": "text",
    "x": 134,
    "y": 1025,
@@ -1441,12 +1441,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1358694189,
+   "seed": 945129382,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "text": "API externa paga",
@@ -1460,7 +1460,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-ar345",
+   "id": "02-ingesta-ar46",
    "type": "arrow",
    "x": 328,
    "y": 1035,
@@ -1477,12 +1477,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1376587299,
+   "seed": 1197780410,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -1502,7 +1502,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-re346",
+   "id": "02-ingesta-re47",
    "type": "rectangle",
    "x": 2200,
    "y": 140,
@@ -1521,17 +1521,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1806473613,
+   "seed": 1355916006,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li347",
+   "id": "02-ingesta-li48",
    "type": "line",
    "x": 2217.6,
    "y": 160,
@@ -1548,12 +1548,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1714246083,
+   "seed": 414901882,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530642,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "points": [
@@ -1593,7 +1593,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te348",
+   "id": "02-ingesta-te49",
    "type": "text",
    "x": 2266,
    "y": 156,
@@ -1610,12 +1610,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1532747757,
+   "seed": 296244774,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530643,
+   "updated": 1795986379388,
    "link": null,
    "locked": false,
    "text": "Volume raw.landing",
@@ -1629,7 +1629,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "02-ingesta-te349",
+   "id": "02-ingesta-te50",
    "type": "text",
    "x": 2266,
    "y": 190,
@@ -1646,12 +1646,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 12853603,
+   "seed": 2085357370,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530643,
+   "updated": 1795986379389,
    "link": null,
    "locked": false,
    "text": "/Volumes/<catálogo>/raw/landing",
@@ -1665,7 +1665,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-re350",
+   "id": "02-ingesta-re51",
    "type": "rectangle",
    "x": 2220,
    "y": 230,
@@ -1682,22 +1682,22 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1980979789,
+   "seed": 1137090918,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "Ls2BdRiyPEWsihgqS9PVd"
+     "id": "843JEhTFXZ1b6JfFcXBCx"
     }
    ],
-   "updated": 1795946530643,
+   "updated": 1795986379389,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-ar351",
+   "id": "02-ingesta-ar52",
    "type": "arrow",
    "x": 2410,
    "y": 668,
@@ -1714,17 +1714,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 723516675,
+   "seed": 981143546,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "l3RKY9Eb_I_Iq9xmpZwjA"
+     "id": "3CeBuLEtNnuZv0QcZeseP"
     }
    ],
-   "updated": 1795946530643,
+   "updated": 1795986379389,
    "link": null,
    "locked": false,
    "points": [
@@ -1744,7 +1744,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-te352",
+   "id": "02-ingesta-te53",
    "type": "text",
    "x": 2430,
    "y": 720,
@@ -1761,12 +1761,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 346851501,
+   "seed": 175735974,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "text": "Escritura atómica:\narchivo .tmp + rename\n→ Auto Loader nunca lee\nun archivo a medias",
@@ -1780,7 +1780,7 @@
    "lineHeight": 1.25
   },
   {
-   "id": "02-ingesta-card353",
+   "id": "02-ingesta-card54",
    "type": "rectangle",
    "x": 2220,
    "y": 960,
@@ -1799,17 +1799,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1086284963,
+   "seed": 390791354,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re355",
+   "id": "02-ingesta-re56",
    "type": "rectangle",
    "x": 2235.92,
    "y": 978.8,
@@ -1828,17 +1828,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 953215757,
+   "seed": 393084902,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re356",
+   "id": "02-ingesta-re57",
    "type": "rectangle",
    "x": 2235.92,
    "y": 978.8,
@@ -1855,17 +1855,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 693164099,
+   "seed": 1583274362,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li357",
+   "id": "02-ingesta-li58",
    "type": "line",
    "x": 2235.92,
    "y": 998,
@@ -1882,12 +1882,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1928986989,
+   "seed": 1588663078,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "points": [
@@ -1907,7 +1907,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li358",
+   "id": "02-ingesta-li59",
    "type": "line",
    "x": 2235.92,
    "y": 1007.6,
@@ -1924,12 +1924,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1387452387,
+   "seed": 1861851706,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "points": [
@@ -1949,7 +1949,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li359",
+   "id": "02-ingesta-li60",
    "type": "line",
    "x": 2250.8,
    "y": 978.8,
@@ -1966,12 +1966,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 141642701,
+   "seed": 1253031526,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "points": [
@@ -1991,7 +1991,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li360",
+   "id": "02-ingesta-li61",
    "type": "line",
    "x": 2265.2,
    "y": 978.8,
@@ -2008,12 +2008,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1794368387,
+   "seed": 1207845626,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530645,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "points": [
@@ -2033,7 +2033,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te361",
+   "id": "02-ingesta-te62",
    "type": "text",
    "x": 2294,
    "y": 974,
@@ -2050,12 +2050,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1498434093,
+   "seed": 1882653094,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "text": "Bronze (Auto Loader)",
@@ -2069,7 +2069,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te362",
+   "id": "02-ingesta-te63",
    "type": "text",
    "x": 2294,
    "y": 1005,
@@ -2086,12 +2086,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1515354915,
+   "seed": 334484410,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "text": "esquema explícito = contrato\n_rescued_data si algo no encaja",
@@ -2105,7 +2105,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card363",
+   "id": "02-ingesta-card64",
    "type": "rectangle",
    "x": 380,
    "y": 170,
@@ -2124,22 +2124,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 109083789,
+   "seed": 1114889446,
    "version": 2,
-   "versionNonce": 336593677,
+   "versionNonce": 1530908646,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar389",
+     "id": "02-ingesta-ar90",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530659,
+   "updated": 1795986379402,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li365",
+   "id": "02-ingesta-li66",
    "type": "line",
    "x": 432.62200700825497,
    "y": 202.1561700119357,
@@ -2156,12 +2156,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2101157571,
+   "seed": 888228986,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "points": [
@@ -2305,7 +2305,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-el366",
+   "id": "02-ingesta-el67",
    "type": "ellipse",
    "x": 409.0024,
    "y": 199.0024,
@@ -2322,17 +2322,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1471898349,
+   "seed": 1190350886,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379391,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-te367",
+   "id": "02-ingesta-te68",
    "type": "text",
    "x": 448,
    "y": 184,
@@ -2349,12 +2349,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 508710499,
+   "seed": 1355132218,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379391,
    "link": null,
    "locked": false,
    "text": "extract_core",
@@ -2368,7 +2368,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te368",
+   "id": "02-ingesta-te69",
    "type": "text",
    "x": 448,
    "y": 212.3,
@@ -2385,12 +2385,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1636465997,
+   "seed": 1235376998,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379392,
    "link": null,
    "locked": false,
    "text": "SELECT * WHERE\nupdated_at > watermark − 10 min",
@@ -2404,7 +2404,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card369",
+   "id": "02-ingesta-card70",
    "type": "rectangle",
    "x": 760,
    "y": 170,
@@ -2423,26 +2423,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 811633155,
+   "seed": 1557132794,
    "version": 3,
-   "versionNonce": 1087005645,
+   "versionNonce": 5082726,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar389",
+     "id": "02-ingesta-ar90",
      "type": "arrow"
     },
     {
-     "id": "02-ingesta-ar390",
+     "id": "02-ingesta-ar91",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530659,
+   "updated": 1795986379402,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li371",
+   "id": "02-ingesta-li72",
    "type": "line",
    "x": 795,
    "y": 186.1,
@@ -2459,12 +2459,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1799834541,
+   "seed": 281935526,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530646,
+   "updated": 1795986379392,
    "link": null,
    "locked": false,
    "points": [
@@ -2492,7 +2492,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te372",
+   "id": "02-ingesta-te73",
    "type": "text",
    "x": 792.06,
    "y": 196.6,
@@ -2509,12 +2509,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1214665123,
+   "seed": 705898170,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530647,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "text": "!",
@@ -2528,7 +2528,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te373",
+   "id": "02-ingesta-te74",
    "type": "text",
    "x": 828,
    "y": 184,
@@ -2545,12 +2545,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 354110989,
+   "seed": 287521254,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530647,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "text": "Outbox de borrados",
@@ -2564,7 +2564,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te374",
+   "id": "02-ingesta-te75",
    "type": "text",
    "x": 828,
    "y": 212.3,
@@ -2581,12 +2581,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1469195587,
+   "seed": 1899118458,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "text": "trigger AFTER DELETE →\ncore.deleted_records",
@@ -2600,7 +2600,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card375",
+   "id": "02-ingesta-card76",
    "type": "rectangle",
    "x": 1130,
    "y": 170,
@@ -2619,22 +2619,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1040188525,
+   "seed": 565120294,
    "version": 2,
-   "versionNonce": 1455841837,
+   "versionNonce": 1369100710,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar390",
+     "id": "02-ingesta-ar91",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530659,
+   "updated": 1795986379402,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li377",
+   "id": "02-ingesta-li78",
    "type": "line",
    "x": 1151.56,
    "y": 185.26,
@@ -2651,12 +2651,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 625116387,
+   "seed": 1584414778,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -2692,7 +2692,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li378",
+   "id": "02-ingesta-li79",
    "type": "line",
    "x": 1170.04,
    "y": 185.26,
@@ -2709,12 +2709,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 700378829,
+   "seed": 803108966,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -2738,7 +2738,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li379",
+   "id": "02-ingesta-li80",
    "type": "line",
    "x": 1156.6,
    "y": 200.8,
@@ -2755,12 +2755,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 151384195,
+   "seed": 498084090,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -2780,7 +2780,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li380",
+   "id": "02-ingesta-li81",
    "type": "line",
    "x": 1156.6,
    "y": 206.26,
@@ -2797,12 +2797,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1727106349,
+   "seed": 1937669030,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -2822,7 +2822,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li381",
+   "id": "02-ingesta-li82",
    "type": "line",
    "x": 1156.6,
    "y": 211.72,
@@ -2839,12 +2839,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1687873571,
+   "seed": 1718942138,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -2864,7 +2864,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li382",
+   "id": "02-ingesta-li83",
    "type": "line",
    "x": 1156.6,
    "y": 217.18,
@@ -2881,12 +2881,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1963024269,
+   "seed": 582751974,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -2906,7 +2906,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te383",
+   "id": "02-ingesta-te84",
    "type": "text",
    "x": 1198,
    "y": 184,
@@ -2923,12 +2923,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1576004547,
+   "seed": 132231802,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "text": "Archivo de control",
@@ -2942,7 +2942,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te384",
+   "id": "02-ingesta-te85",
    "type": "text",
    "x": 1198,
    "y": 212.3,
@@ -2959,12 +2959,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 707257837,
+   "seed": 639912486,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "text": "count + sum por tabla\nen cada extracción",
@@ -2978,7 +2978,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-re385",
+   "id": "02-ingesta-re86",
    "type": "rectangle",
    "x": 1480,
    "y": 166,
@@ -2997,22 +2997,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1495497571,
+   "seed": 1958302522,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "AOXx6zvcdJVwyHCX2nblx"
+     "id": "ELbEObhleDzNwvNhJrkPU"
     }
    ],
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re386",
+   "id": "02-ingesta-re87",
    "type": "rectangle",
    "x": 1480,
    "y": 202,
@@ -3031,22 +3031,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1500422221,
+   "seed": 1285821798,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "XVfts6Wz_7d2YD1vOBDDs"
+     "id": "ckqIoZOmdw6wpVxmhJ0ln"
     }
    ],
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re387",
+   "id": "02-ingesta-re88",
    "type": "rectangle",
    "x": 1480,
    "y": 238,
@@ -3065,22 +3065,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 847517443,
+   "seed": 1331616762,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "wmO8fhPrjGVl8fvjIIlU-"
+     "id": "l_ELVHVnCN8V87Z0aa9Yl"
     }
    ],
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re388",
+   "id": "02-ingesta-re89",
    "type": "rectangle",
    "x": 1480,
    "y": 274,
@@ -3099,22 +3099,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 950996653,
+   "seed": 2139650214,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "OYVFjvySy55waQiByDPXp"
+     "id": "EXAsxs-IhxMsfqXcSSSV8"
     }
    ],
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-ar389",
+   "id": "02-ingesta-ar90",
    "type": "arrow",
    "x": 718,
    "y": 225,
@@ -3131,12 +3131,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 948977315,
+   "seed": 1976913082,
    "version": 3,
-   "versionNonce": 1999585347,
+   "versionNonce": 1431439738,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530659,
+   "updated": 1795986379402,
    "link": null,
    "locked": false,
    "points": [
@@ -3151,12 +3151,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card363",
+    "elementId": "02-ingesta-card64",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card369",
+    "elementId": "02-ingesta-card70",
     "focus": 0,
     "gap": 8
    },
@@ -3164,7 +3164,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar390",
+   "id": "02-ingesta-ar91",
    "type": "arrow",
    "x": 1088,
    "y": 225,
@@ -3181,12 +3181,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 110276877,
+   "seed": 1987998694,
    "version": 3,
-   "versionNonce": 1381518211,
+   "versionNonce": 535130874,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530659,
+   "updated": 1795986379402,
    "link": null,
    "locked": false,
    "points": [
@@ -3201,12 +3201,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card369",
+    "elementId": "02-ingesta-card70",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card375",
+    "elementId": "02-ingesta-card76",
     "focus": 0,
     "gap": 8
    },
@@ -3214,7 +3214,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar391",
+   "id": "02-ingesta-ar92",
    "type": "arrow",
    "x": 1430,
    "y": 330,
@@ -3231,17 +3231,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1710649923,
+   "seed": 230663546,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "zv4D8lA35bUR5ZtZcQfX2"
+     "id": "FpTKB0Kj796DUg3fPWiEk"
     }
    ],
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -3261,7 +3261,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-card392",
+   "id": "02-ingesta-card93",
    "type": "rectangle",
    "x": 380,
    "y": 440,
@@ -3280,22 +3280,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1888683885,
+   "seed": 1804797734,
    "version": 2,
-   "versionNonce": 570694765,
+   "versionNonce": 972479782,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar420",
+     "id": "02-ingesta-ar121",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530661,
+   "updated": 1795986379403,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el394",
+   "id": "02-ingesta-el95",
    "type": "ellipse",
    "x": 409.54,
    "y": 456.94,
@@ -3312,17 +3312,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1536504291,
+   "seed": 274785850,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el395",
+   "id": "02-ingesta-el96",
    "type": "ellipse",
    "x": 396.1,
    "y": 481.3,
@@ -3339,17 +3339,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 955879885,
+   "seed": 1328755302,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el396",
+   "id": "02-ingesta-el97",
    "type": "ellipse",
    "x": 422.98,
    "y": 481.3,
@@ -3366,17 +3366,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 444267907,
+   "seed": 1453068026,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li397",
+   "id": "02-ingesta-li98",
    "type": "line",
    "x": 412.48,
    "y": 467.44,
@@ -3393,12 +3393,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 484429869,
+   "seed": 2083255718,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -3418,7 +3418,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li398",
+   "id": "02-ingesta-li99",
    "type": "line",
    "x": 407.02,
    "y": 486.76,
@@ -3435,12 +3435,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2112247075,
+   "seed": 619978682,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -3460,7 +3460,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li399",
+   "id": "02-ingesta-li100",
    "type": "line",
    "x": 417.52,
    "y": 467.44,
@@ -3477,12 +3477,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2049917581,
+   "seed": 1806323942,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379393,
    "link": null,
    "locked": false,
    "points": [
@@ -3502,7 +3502,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te400",
+   "id": "02-ingesta-te101",
    "type": "text",
    "x": 448,
    "y": 454,
@@ -3519,12 +3519,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1967503555,
+   "seed": 931928186,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "Webhook firmado",
@@ -3538,7 +3538,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te401",
+   "id": "02-ingesta-te102",
    "type": "text",
    "x": 448,
    "y": 482.3,
@@ -3555,12 +3555,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 899770605,
+   "seed": 1765491750,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "POST /webhooks/pagos\nX-Andes-Signature (HMAC)",
@@ -3574,7 +3574,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card402",
+   "id": "02-ingesta-card103",
    "type": "rectangle",
    "x": 760,
    "y": 440,
@@ -3593,22 +3593,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2117576803,
+   "seed": 1311177018,
    "version": 2,
-   "versionNonce": 629147341,
+   "versionNonce": 246171750,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar420",
+     "id": "02-ingesta-ar121",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530661,
+   "updated": 1795986379403,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re404",
+   "id": "02-ingesta-re105",
    "type": "rectangle",
    "x": 774.84,
    "y": 466.6,
@@ -3627,17 +3627,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1623180109,
+   "seed": 1187762022,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re405",
+   "id": "02-ingesta-re106",
    "type": "rectangle",
    "x": 783.24,
    "y": 466.6,
@@ -3656,17 +3656,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1586144259,
+   "seed": 942129658,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re406",
+   "id": "02-ingesta-re107",
    "type": "rectangle",
    "x": 791.64,
    "y": 466.6,
@@ -3685,17 +3685,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 535024045,
+   "seed": 279507622,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re407",
+   "id": "02-ingesta-re108",
    "type": "rectangle",
    "x": 800.04,
    "y": 466.6,
@@ -3714,17 +3714,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 507325347,
+   "seed": 1620144826,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-ar408",
+   "id": "02-ingesta-ar109",
    "type": "arrow",
    "x": 774,
    "y": 490.12,
@@ -3741,12 +3741,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1345786893,
+   "seed": 1098886630,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530648,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -3766,7 +3766,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-te409",
+   "id": "02-ingesta-te110",
    "type": "text",
    "x": 828,
    "y": 454,
@@ -3783,12 +3783,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1098760003,
+   "seed": 1510411130,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "Event Hubs 'pagos'",
@@ -3802,11 +3802,11 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te410",
+   "id": "02-ingesta-te111",
    "type": "text",
    "x": 828,
    "y": 482.3,
-   "width": 126.0546875,
+   "width": 197.654296875,
    "height": 32.199999999999996,
    "angle": 0,
    "strokeColor": "#495057",
@@ -3819,26 +3819,26 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1840450157,
+   "seed": 1985806630,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
-   "text": "Basic · 2 particiones\nretiene 1 día",
+   "text": "Standard (Kafka) · 2 particiones\nretiene 1 día",
    "fontSize": 14,
    "fontFamily": 2,
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 29,
    "containerId": null,
-   "originalText": "Basic · 2 particiones\nretiene 1 día",
+   "originalText": "Standard (Kafka) · 2 particiones\nretiene 1 día",
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card411",
+   "id": "02-ingesta-card112",
    "type": "rectangle",
    "x": 1130,
    "y": 440,
@@ -3857,17 +3857,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1118494435,
+   "seed": 1791724602,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li413",
+   "id": "02-ingesta-li114",
    "type": "line",
    "x": 1145.68,
    "y": 462.4,
@@ -3884,12 +3884,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 958477517,
+   "seed": 581823590,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -3929,7 +3929,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te414",
+   "id": "02-ingesta-te115",
    "type": "text",
    "x": 1198,
    "y": 454,
@@ -3946,12 +3946,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1280510595,
+   "seed": 415364346,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "Export histórico",
@@ -3965,7 +3965,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te415",
+   "id": "02-ingesta-te116",
    "type": "text",
    "x": 1198,
    "y": 482.3,
@@ -3982,12 +3982,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 505090861,
+   "seed": 1145008038,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "16 meses de eventos\npayments/backfill/",
@@ -4001,7 +4001,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-re416",
+   "id": "02-ingesta-re117",
    "type": "rectangle",
    "x": 1480,
    "y": 436,
@@ -4020,22 +4020,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 859095587,
+   "seed": 896353722,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "tOiFxgXTwrEdL6cAWNI1T"
+     "id": "oeZtk8rRUb3u8mUHmmhK-"
     }
    ],
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re417",
+   "id": "02-ingesta-re118",
    "type": "rectangle",
    "x": 1480,
    "y": 472,
@@ -4054,22 +4054,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1493837197,
+   "seed": 389974758,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "515eFOmH9qIOFekKthyLl"
+     "id": "OXu--k_ZD8BN7eBSbA1Pn"
     }
    ],
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re418",
+   "id": "02-ingesta-re119",
    "type": "rectangle",
    "x": 1480,
    "y": 508,
@@ -4088,22 +4088,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 809403843,
+   "seed": 1777368698,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "1NCLb4L9k2czAl2gCVW7k"
+     "id": "ILdGyZTa7ozHs98xhIYBt"
     }
    ],
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re419",
+   "id": "02-ingesta-re120",
    "type": "rectangle",
    "x": 1480,
    "y": 544,
@@ -4122,22 +4122,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1562897389,
+   "seed": 1245199910,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "ghuiHeROkLGK9C8VyuzdR"
+     "id": "eeQlhmpqDkOWoE54cDqcE"
     }
    ],
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-ar420",
+   "id": "02-ingesta-ar121",
    "type": "arrow",
    "x": 718,
    "y": 495,
@@ -4154,12 +4154,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1519310179,
+   "seed": 1125031738,
    "version": 3,
-   "versionNonce": 86764771,
+   "versionNonce": 726495290,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530661,
+   "updated": 1795986379403,
    "link": null,
    "locked": false,
    "points": [
@@ -4174,12 +4174,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card392",
+    "elementId": "02-ingesta-card93",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card402",
+    "elementId": "02-ingesta-card103",
     "focus": 0,
     "gap": 8
    },
@@ -4187,7 +4187,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar421",
+   "id": "02-ingesta-ar122",
    "type": "arrow",
    "x": 1080,
    "y": 615,
@@ -4204,17 +4204,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2055071309,
+   "seed": 840534374,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "rbIyQ1Y5W3Je83EDnReXQ"
+     "id": "AFilOfBMbQmHrQQKP0qci"
     }
    ],
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -4242,7 +4242,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar422",
+   "id": "02-ingesta-ar123",
    "type": "arrow",
    "x": 1430,
    "y": 570,
@@ -4259,17 +4259,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1635004675,
+   "seed": 1026205690,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "F6hhTZ_uq3CIixCJlbvSr"
+     "id": "0bcZqBStVQJU1vTtn_Hyf"
     }
    ],
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -4289,7 +4289,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-card423",
+   "id": "02-ingesta-card124",
    "type": "rectangle",
    "x": 380,
    "y": 710,
@@ -4308,22 +4308,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1139119277,
+   "seed": 2117037222,
    "version": 2,
-   "versionNonce": 2097094509,
+   "versionNonce": 1661654822,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar449",
+     "id": "02-ingesta-ar150",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530662,
+   "updated": 1795986379404,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el425",
+   "id": "02-ingesta-el126",
    "type": "ellipse",
    "x": 395.68,
    "y": 736.6,
@@ -4340,17 +4340,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 107813027,
+   "seed": 1346869434,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el426",
+   "id": "02-ingesta-el127",
    "type": "ellipse",
    "x": 399.88,
    "y": 741.64,
@@ -4367,17 +4367,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 889747213,
+   "seed": 1814489062,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li427",
+   "id": "02-ingesta-li128",
    "type": "line",
    "x": 412.48,
    "y": 745,
@@ -4394,12 +4394,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1462242371,
+   "seed": 2080928122,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -4419,7 +4419,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li428",
+   "id": "02-ingesta-li129",
    "type": "line",
    "x": 427.6,
    "y": 745,
@@ -4436,12 +4436,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 408948077,
+   "seed": 2081225510,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -4461,7 +4461,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-li429",
+   "id": "02-ingesta-li130",
    "type": "line",
    "x": 422.56,
    "y": 745,
@@ -4478,12 +4478,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 662932451,
+   "seed": 1404056122,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "points": [
@@ -4503,7 +4503,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te430",
+   "id": "02-ingesta-te131",
    "type": "text",
    "x": 448,
    "y": 724,
@@ -4520,12 +4520,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 758503373,
+   "seed": 609134182,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "OAuth2",
@@ -4539,7 +4539,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te431",
+   "id": "02-ingesta-te132",
    "type": "text",
    "x": 448,
    "y": 752.3,
@@ -4556,12 +4556,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1267603331,
+   "seed": 169990906,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379394,
    "link": null,
    "locked": false,
    "text": "client-credentials\nrenueva el token tras 401",
@@ -4575,7 +4575,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card432",
+   "id": "02-ingesta-card133",
    "type": "rectangle",
    "x": 760,
    "y": 710,
@@ -4594,26 +4594,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 228808237,
+   "seed": 96004518,
    "version": 3,
-   "versionNonce": 1596319789,
+   "versionNonce": 871351718,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar449",
+     "id": "02-ingesta-ar150",
      "type": "arrow"
     },
     {
-     "id": "02-ingesta-ar450",
+     "id": "02-ingesta-ar151",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530662,
+   "updated": 1795986379405,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re434",
+   "id": "02-ingesta-re135",
    "type": "rectangle",
    "x": 775.68,
    "y": 729.88,
@@ -4632,17 +4632,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 294006563,
+   "seed": 2111859642,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530649,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-te435",
+   "id": "02-ingesta-te136",
    "type": "text",
    "x": 779.04,
    "y": 736.6,
@@ -4659,12 +4659,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1418856589,
+   "seed": 528008422,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "text": "{ }",
@@ -4678,7 +4678,7 @@
    "lineHeight": 1.2
   },
   {
-   "id": "02-ingesta-li436",
+   "id": "02-ingesta-li137",
    "type": "line",
    "x": 775.68,
    "y": 736.6,
@@ -4695,12 +4695,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2077905603,
+   "seed": 1158603898,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "points": [
@@ -4720,7 +4720,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te437",
+   "id": "02-ingesta-te138",
    "type": "text",
    "x": 828,
    "y": 724,
@@ -4737,12 +4737,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 62615277,
+   "seed": 52115494,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "text": "Paginación por cursor",
@@ -4756,7 +4756,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te438",
+   "id": "02-ingesta-te139",
    "type": "text",
    "x": 828,
    "y": 752.3,
@@ -4773,12 +4773,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 992543331,
+   "seed": 963659066,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "text": "next_cursor opaco\nupdated_since = wm − 10 min",
@@ -4792,7 +4792,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card439",
+   "id": "02-ingesta-card140",
    "type": "rectangle",
    "x": 1130,
    "y": 710,
@@ -4811,22 +4811,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 698943821,
+   "seed": 143475558,
    "version": 2,
-   "versionNonce": 1005738637,
+   "versionNonce": 443818214,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar450",
+     "id": "02-ingesta-ar151",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530662,
+   "updated": 1795986379405,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el441",
+   "id": "02-ingesta-el142",
    "type": "ellipse",
    "x": 1145.68,
    "y": 725.68,
@@ -4843,17 +4843,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1749073411,
+   "seed": 73895418,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li442",
+   "id": "02-ingesta-li143",
    "type": "line",
    "x": 1155.76,
    "y": 745.84,
@@ -4870,12 +4870,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1203001261,
+   "seed": 35382950,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "points": [
@@ -4899,7 +4899,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te443",
+   "id": "02-ingesta-te144",
    "type": "text",
    "x": 1198,
    "y": 724,
@@ -4916,12 +4916,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2116027811,
+   "seed": 720879290,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "text": "Valida el total",
@@ -4935,7 +4935,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te444",
+   "id": "02-ingesta-te145",
    "type": "text",
    "x": 1198,
    "y": 752.3,
@@ -4952,12 +4952,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2013714957,
+   "seed": 1886659046,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "text": "leídas == X-Total-Count\nsi no: no avanza el watermark",
@@ -4971,7 +4971,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-re445",
+   "id": "02-ingesta-re146",
    "type": "rectangle",
    "x": 1480,
    "y": 706,
@@ -4990,22 +4990,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 334846275,
+   "seed": 432265082,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "-VZPOC_9HkibJCbgNjCs5"
+     "id": "JvZJBpRdanM2EEYyF_uDQ"
     }
    ],
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re446",
+   "id": "02-ingesta-re147",
    "type": "rectangle",
    "x": 1480,
    "y": 742,
@@ -5024,22 +5024,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1402605677,
+   "seed": 916649254,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "7Heoi1E6YzQk3oeb3vQB9"
+     "id": "whHsINrPFg7rDTJUV9a9K"
     }
    ],
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re447",
+   "id": "02-ingesta-re148",
    "type": "rectangle",
    "x": 1480,
    "y": 778,
@@ -5058,22 +5058,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1461663971,
+   "seed": 823056442,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "SiFqsVlYfNKAikNq0jEbg"
+     "id": "2PezNcEK8pN_S7k0mW9TO"
     }
    ],
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re448",
+   "id": "02-ingesta-re149",
    "type": "rectangle",
    "x": 1480,
    "y": 814,
@@ -5092,22 +5092,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 406289101,
+   "seed": 1310023782,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "jALH2hIF1ozkeiEYBW2Sy"
+     "id": "rPP96h9qur1pZO37vWlbE"
     }
    ],
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-ar449",
+   "id": "02-ingesta-ar150",
    "type": "arrow",
    "x": 718,
    "y": 765,
@@ -5124,12 +5124,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1160520835,
+   "seed": 1354481914,
    "version": 3,
-   "versionNonce": 764844515,
+   "versionNonce": 1225659962,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530662,
+   "updated": 1795986379405,
    "link": null,
    "locked": false,
    "points": [
@@ -5144,12 +5144,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card423",
+    "elementId": "02-ingesta-card124",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card432",
+    "elementId": "02-ingesta-card133",
     "focus": 0,
     "gap": 8
    },
@@ -5157,7 +5157,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar450",
+   "id": "02-ingesta-ar151",
    "type": "arrow",
    "x": 1088,
    "y": 765,
@@ -5174,12 +5174,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 242784557,
+   "seed": 2056807334,
    "version": 3,
-   "versionNonce": 2091760931,
+   "versionNonce": 404049850,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530662,
+   "updated": 1795986379405,
    "link": null,
    "locked": false,
    "points": [
@@ -5194,12 +5194,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card432",
+    "elementId": "02-ingesta-card133",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card439",
+    "elementId": "02-ingesta-card140",
     "focus": 0,
     "gap": 8
    },
@@ -5207,7 +5207,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar451",
+   "id": "02-ingesta-ar152",
    "type": "arrow",
    "x": 1430,
    "y": 870,
@@ -5224,17 +5224,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 635083811,
+   "seed": 1682805178,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "LmWkJe0sAr0vU1W757fCE"
+     "id": "UwT7nqyGnWxj8JvlKj3DC"
     }
    ],
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "points": [
@@ -5254,7 +5254,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-card452",
+   "id": "02-ingesta-card153",
    "type": "rectangle",
    "x": 380,
    "y": 980,
@@ -5273,22 +5273,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 801565581,
+   "seed": 2119761638,
    "version": 2,
-   "versionNonce": 62016717,
+   "versionNonce": 1138474086,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar478",
+     "id": "02-ingesta-ar179",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el454",
+   "id": "02-ingesta-el155",
    "type": "ellipse",
    "x": 396.52,
    "y": 996.52,
@@ -5305,17 +5305,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1159274435,
+   "seed": 1860651642,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li455",
+   "id": "02-ingesta-li156",
    "type": "line",
    "x": 418.36,
    "y": 1018.36,
@@ -5332,12 +5332,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 207352301,
+   "seed": 1306800678,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "points": [
@@ -5357,7 +5357,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te456",
+   "id": "02-ingesta-te157",
    "type": "text",
    "x": 448,
    "y": 994,
@@ -5374,12 +5374,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1829121891,
+   "seed": 390851386,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379395,
    "link": null,
    "locked": false,
    "text": "¿A quién consultar?",
@@ -5393,7 +5393,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te457",
+   "id": "02-ingesta-te158",
    "type": "text",
    "x": 448,
    "y": 1022.3,
@@ -5410,12 +5410,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1900096589,
+   "seed": 1143405926,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379396,
    "link": null,
    "locked": false,
    "text": "clientes sin informe\nen los últimos 180 días",
@@ -5429,7 +5429,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card458",
+   "id": "02-ingesta-card159",
    "type": "rectangle",
    "x": 760,
    "y": 980,
@@ -5448,26 +5448,26 @@
    "roundness": {
     "type": 3
    },
-   "seed": 535841539,
+   "seed": 870216698,
    "version": 3,
-   "versionNonce": 1412775309,
+   "versionNonce": 54024934,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar478",
+     "id": "02-ingesta-ar179",
      "type": "arrow"
     },
     {
-     "id": "02-ingesta-ar479",
+     "id": "02-ingesta-ar180",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-el460",
+   "id": "02-ingesta-el161",
    "type": "ellipse",
    "x": 776.52,
    "y": 996.52,
@@ -5484,17 +5484,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1313872557,
+   "seed": 1450074278,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530650,
+   "updated": 1795986379396,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-te461",
+   "id": "02-ingesta-te162",
    "type": "text",
    "x": 788.28,
    "y": 1001.56,
@@ -5511,12 +5511,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 307622563,
+   "seed": 1453450426,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530651,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "text": "$",
@@ -5530,7 +5530,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te462",
+   "id": "02-ingesta-te163",
    "type": "text",
    "x": 828,
    "y": 994,
@@ -5547,12 +5547,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1546796301,
+   "seed": 1214733286,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530651,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "text": "BureauClient",
@@ -5566,7 +5566,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te463",
+   "id": "02-ingesta-te164",
    "type": "text",
    "x": 828,
    "y": 1022.3,
@@ -5583,12 +5583,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1692771907,
+   "seed": 1496923514,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "text": "timeout 5 s · máx. 2 intentos\npresupuesto por corrida",
@@ -5602,7 +5602,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-card464",
+   "id": "02-ingesta-card165",
    "type": "rectangle",
    "x": 1130,
    "y": 980,
@@ -5621,22 +5621,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 39916397,
+   "seed": 1612640038,
    "version": 2,
-   "versionNonce": 1932526573,
+   "versionNonce": 913837606,
    "isDeleted": false,
    "boundElements": [
     {
-     "id": "02-ingesta-ar479",
+     "id": "02-ingesta-ar180",
      "type": "arrow"
     }
    ],
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re466",
+   "id": "02-ingesta-re167",
    "type": "rectangle",
    "x": 1144.84,
    "y": 995.68,
@@ -5655,17 +5655,17 @@
    "roundness": {
     "type": 3
    },
-   "seed": 511567331,
+   "seed": 1760001594,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re467",
+   "id": "02-ingesta-re168",
    "type": "rectangle",
    "x": 1149.88,
    "y": 1017.52,
@@ -5682,17 +5682,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2099649997,
+   "seed": 436345446,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re468",
+   "id": "02-ingesta-re169",
    "type": "rectangle",
    "x": 1158.28,
    "y": 1009.12,
@@ -5709,17 +5709,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1714237827,
+   "seed": 311404282,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re469",
+   "id": "02-ingesta-re170",
    "type": "rectangle",
    "x": 1166.68,
    "y": 1012.48,
@@ -5736,17 +5736,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1134222381,
+   "seed": 1558044070,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re470",
+   "id": "02-ingesta-re171",
    "type": "rectangle",
    "x": 1175.08,
    "y": 1001.56,
@@ -5763,17 +5763,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2100431139,
+   "seed": 1320466362,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-li471",
+   "id": "02-ingesta-li172",
    "type": "line",
    "x": 1149.04,
    "y": 1015,
@@ -5790,12 +5790,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 766037645,
+   "seed": 769603814,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "points": [
@@ -5823,7 +5823,7 @@
    "endArrowhead": null
   },
   {
-   "id": "02-ingesta-te472",
+   "id": "02-ingesta-te173",
    "type": "text",
    "x": 1198,
    "y": 994,
@@ -5840,12 +5840,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2029710531,
+   "seed": 226078842,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "text": "Registro de costo",
@@ -5859,7 +5859,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-te473",
+   "id": "02-ingesta-te174",
    "type": "text",
    "x": 1198,
    "y": 1022.3,
@@ -5876,12 +5876,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1510569197,
+   "seed": 1687366694,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "text": "consultas, intentos, fallas\ny $ por corrida",
@@ -5895,7 +5895,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "02-ingesta-re474",
+   "id": "02-ingesta-re175",
    "type": "rectangle",
    "x": 1480,
    "y": 976,
@@ -5914,22 +5914,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1025924195,
+   "seed": 1117884730,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "RG53BDeEXn9Rpd6SJpMaH"
+     "id": "MjAzBJgmmVVjaKrhD4s0J"
     }
    ],
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re475",
+   "id": "02-ingesta-re176",
    "type": "rectangle",
    "x": 1480,
    "y": 1012,
@@ -5948,22 +5948,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 1413893965,
+   "seed": 1592178534,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "-tlV_9lyiVKGavJFEaobK"
+     "id": "xwS-40uuvQIbs1bVDbciO"
     }
    ],
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re476",
+   "id": "02-ingesta-re177",
    "type": "rectangle",
    "x": 1480,
    "y": 1048,
@@ -5982,22 +5982,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 897767427,
+   "seed": 1905220090,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "kTon-f_TP6Qd97F4IUuG0"
+     "id": "3RnpCey-j2ZQzDqsfrKYe"
     }
    ],
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-re477",
+   "id": "02-ingesta-re178",
    "type": "rectangle",
    "x": 1480,
    "y": 1084,
@@ -6016,22 +6016,22 @@
    "roundness": {
     "type": 3
    },
-   "seed": 2058935725,
+   "seed": 891738790,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "97EPLjQSsXARoMbnM2wo0"
+     "id": "HH1yRWGlgTD9lylsOgSJj"
     }
    ],
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false
   },
   {
-   "id": "02-ingesta-ar478",
+   "id": "02-ingesta-ar179",
    "type": "arrow",
    "x": 718,
    "y": 1035,
@@ -6048,12 +6048,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1343152035,
+   "seed": 960891578,
    "version": 3,
-   "versionNonce": 16740995,
+   "versionNonce": 1176052986,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false,
    "points": [
@@ -6068,12 +6068,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card452",
+    "elementId": "02-ingesta-card153",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card458",
+    "elementId": "02-ingesta-card159",
     "focus": 0,
     "gap": 8
    },
@@ -6081,7 +6081,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar479",
+   "id": "02-ingesta-ar180",
    "type": "arrow",
    "x": 1088,
    "y": 1035,
@@ -6098,12 +6098,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 613064717,
+   "seed": 1845532134,
    "version": 3,
-   "versionNonce": 586214851,
+   "versionNonce": 792440442,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false,
    "points": [
@@ -6118,12 +6118,12 @@
    ],
    "lastCommittedPoint": null,
    "startBinding": {
-    "elementId": "02-ingesta-card458",
+    "elementId": "02-ingesta-card159",
     "focus": 0,
     "gap": 8
    },
    "endBinding": {
-    "elementId": "02-ingesta-card464",
+    "elementId": "02-ingesta-card165",
     "focus": 0,
     "gap": 8
    },
@@ -6131,7 +6131,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-ar480",
+   "id": "02-ingesta-ar181",
    "type": "arrow",
    "x": 1430,
    "y": 1140,
@@ -6148,17 +6148,17 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 922284867,
+   "seed": 1617470330,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": [
     {
      "type": "text",
-     "id": "THFLYzN2qRA2BlclnobZH"
+     "id": "ZQNDYANSXDYhYzG2BPpVH"
     }
    ],
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "points": [
@@ -6178,7 +6178,7 @@
    "endArrowhead": "arrow"
   },
   {
-   "id": "02-ingesta-te481",
+   "id": "02-ingesta-te182",
    "type": "text",
    "x": 40,
    "y": 1240,
@@ -6195,12 +6195,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 129308269,
+   "seed": 847309094,
    "version": 1,
    "versionNonce": 0,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530652,
+   "updated": 1795986379397,
    "link": null,
    "locked": false,
    "text": "AndesCrédito · Mauricio Nahuel García · github.com/MauricioGarcia98/Andes-credito",
@@ -6214,7 +6214,7 @@
    "lineHeight": 1.15
   },
   {
-   "id": "Ls2BdRiyPEWsihgqS9PVd",
+   "id": "843JEhTFXZ1b6JfFcXBCx",
    "type": "text",
    "x": 2225,
    "y": 235,
@@ -6231,12 +6231,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1251971811,
+   "seed": 1631200314,
    "version": 2,
-   "versionNonce": 1593950413,
+   "versionNonce": 34919526,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530653,
+   "updated": 1795986379399,
    "link": null,
    "locked": false,
    "text": "core/\n  clients/  applications/\n  loans/  installments/\n  _control/   ← conteos y sumas\npayments/\n  backfill/  ← export histórico\n  live/      ← Free Edition\ncollections/actions/\nbureau/reports/  bureau/runs/\nops/tickets/\n_state/      ← watermarks",
@@ -6245,12 +6245,12 @@
    "textAlign": "left",
    "verticalAlign": "top",
    "baseline": 210,
-   "containerId": "02-ingesta-re350",
+   "containerId": "02-ingesta-re51",
    "originalText": "core/\n  clients/  applications/\n  loans/  installments/\n  _control/   ← conteos y sumas\npayments/\n  backfill/  ← export histórico\n  live/      ← Free Edition\ncollections/actions/\nbureau/reports/  bureau/runs/\nops/tickets/\n_state/      ← watermarks",
    "lineHeight": 1.15
   },
   {
-   "id": "l3RKY9Eb_I_Iq9xmpZwjA",
+   "id": "3CeBuLEtNnuZv0QcZeseP",
    "type": "text",
    "x": 2369.134521484375,
    "y": 800.375,
@@ -6267,12 +6267,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1536245379,
+   "seed": 1973259514,
    "version": 2,
-   "versionNonce": 1342840621,
+   "versionNonce": 1720276902,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530654,
+   "updated": 1795986379399,
    "link": null,
    "locked": false,
    "text": "Auto Loader",
@@ -6281,12 +6281,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-ar351",
+   "containerId": "02-ingesta-ar52",
    "originalText": "Auto Loader",
    "lineHeight": 1.15
   },
   {
-   "id": "AOXx6zvcdJVwyHCX2nblx",
+   "id": "ELbEObhleDzNwvNhJrkPU",
    "type": "text",
    "x": 1520.43994140625,
    "y": 171.95,
@@ -6303,12 +6303,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 613185059,
+   "seed": 588635578,
    "version": 2,
-   "versionNonce": 288862605,
+   "versionNonce": 671838950,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530657,
+   "updated": 1795986379402,
    "link": null,
    "locked": false,
    "text": "✓ solapamiento 10 min (duplicar > perder)",
@@ -6317,12 +6317,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re385",
+   "containerId": "02-ingesta-re86",
    "originalText": "✓ solapamiento 10 min (duplicar > perder)",
    "lineHeight": 1.15
   },
   {
-   "id": "XVfts6Wz_7d2YD1vOBDDs",
+   "id": "ckqIoZOmdw6wpVxmhJ0ln",
    "type": "text",
    "x": 1500.560546875,
    "y": 207.95,
@@ -6339,12 +6339,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 75479491,
+   "seed": 1187387002,
    "version": 2,
-   "versionNonce": 1338243053,
+   "versionNonce": 19408422,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530657,
+   "updated": 1795986379402,
    "link": null,
    "locked": false,
    "text": "✓ hard delete → _op = DELETE",
@@ -6353,12 +6353,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re386",
+   "containerId": "02-ingesta-re87",
    "originalText": "✓ hard delete → _op = DELETE",
    "lineHeight": 1.15
   },
   {
-   "id": "wmO8fhPrjGVl8fvjIIlU-",
+   "id": "l_ELVHVnCN8V87Z0aa9Yl",
    "type": "text",
    "x": 1514.93115234375,
    "y": 243.95,
@@ -6375,12 +6375,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2022279523,
+   "seed": 561067834,
    "version": 2,
-   "versionNonce": 1438151245,
+   "versionNonce": 1389130086,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530657,
+   "updated": 1795986379402,
    "link": null,
    "locked": false,
    "text": "✓ montos como string (nunca float)",
@@ -6389,12 +6389,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re387",
+   "containerId": "02-ingesta-re88",
    "originalText": "✓ montos como string (nunca float)",
    "lineHeight": 1.15
   },
   {
-   "id": "OYVFjvySy55waQiByDPXp",
+   "id": "EXAsxs-IhxMsfqXcSSSV8",
    "type": "text",
    "x": 1513.86572265625,
    "y": 279.95,
@@ -6411,12 +6411,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1442342147,
+   "seed": 1668956154,
    "version": 2,
-   "versionNonce": 1877909677,
+   "versionNonce": 1480938662,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530657,
+   "updated": 1795986379402,
    "link": null,
    "locked": false,
    "text": "✓ watermark en _state/ (reanudable)",
@@ -6425,12 +6425,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re388",
+   "containerId": "02-ingesta-re89",
    "originalText": "✓ watermark en _state/ (reanudable)",
    "lineHeight": 1.15
   },
   {
-   "id": "zv4D8lA35bUR5ZtZcQfX2",
+   "id": "FpTKB0Kj796DUg3fPWiEk",
    "type": "text",
    "x": 1724.520263671875,
    "y": 321.375,
@@ -6447,12 +6447,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 686416675,
+   "seed": 1198588858,
    "version": 2,
-   "versionNonce": 494113933,
+   "versionNonce": 1725803750,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530659,
+   "updated": 1795986379403,
    "link": null,
    "locked": false,
    "text": "landing/core/<tabla>/*.jsonl",
@@ -6461,12 +6461,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-ar391",
+   "containerId": "02-ingesta-ar92",
    "originalText": "landing/core/<tabla>/*.jsonl",
    "lineHeight": 1.15
   },
   {
-   "id": "tOiFxgXTwrEdL6cAWNI1T",
+   "id": "oeZtk8rRUb3u8mUHmmhK-",
    "type": "text",
    "x": 1501.6484375,
    "y": 441.95,
@@ -6483,12 +6483,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1420265155,
+   "seed": 1087143034,
    "version": 2,
-   "versionNonce": 1351318253,
+   "versionNonce": 1570971686,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530660,
+   "updated": 1795986379403,
    "link": null,
    "locked": false,
    "text": "✓ entrega AL MENOS UNA VEZ (event_id)",
@@ -6497,12 +6497,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re416",
+   "containerId": "02-ingesta-re117",
    "originalText": "✓ entrega AL MENOS UNA VEZ (event_id)",
    "lineHeight": 1.15
   },
   {
-   "id": "515eFOmH9qIOFekKthyLl",
+   "id": "OXu--k_ZD8BN7eBSbA1Pn",
    "type": "text",
    "x": 1512.1865234375,
    "y": 477.95,
@@ -6519,12 +6519,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1815066211,
+   "seed": 431676730,
    "version": 2,
-   "versionNonce": 2023200077,
+   "versionNonce": 433597286,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530660,
+   "updated": 1795986379403,
    "link": null,
    "locked": false,
    "text": "✓ reversos que llegan días después",
@@ -6533,12 +6533,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re417",
+   "containerId": "02-ingesta-re118",
    "originalText": "✓ reversos que llegan días después",
    "lineHeight": 1.15
   },
   {
-   "id": "1NCLb4L9k2czAl2gCVW7k",
+   "id": "ILdGyZTa7ozHs98xhIYBt",
    "type": "text",
    "x": 1510.97607421875,
    "y": 513.95,
@@ -6555,12 +6555,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 777056771,
+   "seed": 798959098,
    "version": 2,
-   "versionNonce": 1357996973,
+   "versionNonce": 2043268774,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530661,
+   "updated": 1795986379403,
    "link": null,
    "locked": false,
    "text": "✓ 2 append flows → 1 tabla (no UNION)",
@@ -6569,12 +6569,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re418",
+   "containerId": "02-ingesta-re119",
    "originalText": "✓ 2 append flows → 1 tabla (no UNION)",
    "lineHeight": 1.15
   },
   {
-   "id": "ghuiHeROkLGK9C8VyuzdR",
+   "id": "eeQlhmpqDkOWoE54cDqcE",
    "type": "text",
    "x": 1523.8037109375,
    "y": 549.95,
@@ -6591,12 +6591,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2081012131,
+   "seed": 998004410,
    "version": 2,
-   "versionNonce": 1841456653,
+   "versionNonce": 170199526,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530661,
+   "updated": 1795986379403,
    "link": null,
    "locked": false,
    "text": "✓ la API no deduplica: lo hace silver",
@@ -6605,12 +6605,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re419",
+   "containerId": "02-ingesta-re120",
    "originalText": "✓ la API no deduplica: lo hace silver",
    "lineHeight": 1.15
   },
   {
-   "id": "rbIyQ1Y5W3Je83EDnReXQ",
+   "id": "AFilOfBMbQmHrQQKP0qci",
    "type": "text",
    "x": 2003.233642578125,
    "y": 808.875,
@@ -6627,12 +6627,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 2005031043,
+   "seed": 929519866,
    "version": 2,
-   "versionNonce": 2060428589,
+   "versionNonce": 1477594022,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530661,
+   "updated": 1795986379404,
    "link": null,
    "locked": false,
    "text": "Kafka (SASL_SSL) directo a bronze.payment_events",
@@ -6641,12 +6641,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-ar421",
+   "containerId": "02-ingesta-ar122",
    "originalText": "Kafka (SASL_SSL) directo a bronze.payment_events",
    "lineHeight": 1.15
   },
   {
-   "id": "F6hhTZ_uq3CIixCJlbvSr",
+   "id": "0bcZqBStVQJU1vTtn_Hyf",
    "type": "text",
    "x": 1774.134521484375,
    "y": 561.375,
@@ -6663,12 +6663,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 390746147,
+   "seed": 566634938,
    "version": 2,
-   "versionNonce": 358381453,
+   "versionNonce": 1683351270,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530661,
+   "updated": 1795986379404,
    "link": null,
    "locked": false,
    "text": "Auto Loader",
@@ -6677,12 +6677,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-ar422",
+   "containerId": "02-ingesta-ar123",
    "originalText": "Auto Loader",
    "lineHeight": 1.15
   },
   {
-   "id": "-VZPOC_9HkibJCbgNjCs5",
+   "id": "JvZJBpRdanM2EEYyF_uDQ",
    "type": "text",
    "x": 1507.66552734375,
    "y": 711.95,
@@ -6699,12 +6699,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1450333123,
+   "seed": 562881146,
    "version": 2,
-   "versionNonce": 1063255533,
+   "versionNonce": 872684070,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530662,
+   "updated": 1795986379404,
    "link": null,
    "locked": false,
    "text": "✓ 429 → respeta Retry-After",
@@ -6713,12 +6713,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re445",
+   "containerId": "02-ingesta-re146",
    "originalText": "✓ 429 → respeta Retry-After",
    "lineHeight": 1.15
   },
   {
-   "id": "7Heoi1E6YzQk3oeb3vQB9",
+   "id": "whHsINrPFg7rDTJUV9a9K",
    "type": "text",
    "x": 1527.05615234375,
    "y": 747.95,
@@ -6735,12 +6735,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1696129891,
+   "seed": 293503802,
    "version": 2,
-   "versionNonce": 1071888461,
+   "versionNonce": 772400486,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530662,
+   "updated": 1795986379404,
    "link": null,
    "locked": false,
    "text": "✓ backoff exponencial + jitter, con tope",
@@ -6749,12 +6749,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re446",
+   "containerId": "02-ingesta-re147",
    "originalText": "✓ backoff exponencial + jitter, con tope",
    "lineHeight": 1.15
   },
   {
-   "id": "SiFqsVlYfNKAikNq0jEbg",
+   "id": "2PezNcEK8pN_S7k0mW9TO",
    "type": "text",
    "x": 1521.88134765625,
    "y": 783.95,
@@ -6771,12 +6771,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1804369667,
+   "seed": 2080246778,
    "version": 2,
-   "versionNonce": 1086400173,
+   "versionNonce": 1404324006,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530662,
+   "updated": 1795986379404,
    "link": null,
    "locked": false,
    "text": "✓ cambio de paginación = error explícito",
@@ -6785,12 +6785,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re447",
+   "containerId": "02-ingesta-re148",
    "originalText": "✓ cambio de paginación = error explícito",
    "lineHeight": 1.15
   },
   {
-   "id": "jALH2hIF1ozkeiEYBW2Sy",
+   "id": "rPP96h9qur1pZO37vWlbE",
    "type": "text",
    "x": 1520.4794921875,
    "y": 819.95,
@@ -6807,12 +6807,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 72066723,
+   "seed": 655260858,
    "version": 2,
-   "versionNonce": 1956759821,
+   "versionNonce": 1957708774,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530662,
+   "updated": 1795986379404,
    "link": null,
    "locked": false,
    "text": "✓ notas en texto libre → ai_extract",
@@ -6821,12 +6821,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re448",
+   "containerId": "02-ingesta-re149",
    "originalText": "✓ notas en texto libre → ai_extract",
    "lineHeight": 1.15
   },
   {
-   "id": "LmWkJe0sAr0vU1W757fCE",
+   "id": "UwT7nqyGnWxj8JvlKj3DC",
    "type": "text",
    "x": 1725.780029296875,
    "y": 861.375,
@@ -6843,12 +6843,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1994399939,
+   "seed": 252135546,
    "version": 2,
-   "versionNonce": 2134999277,
+   "versionNonce": 1045107750,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530663,
+   "updated": 1795986379405,
    "link": null,
    "locked": false,
    "text": "landing/collections/actions/",
@@ -6857,12 +6857,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-ar451",
+   "containerId": "02-ingesta-ar152",
    "originalText": "landing/collections/actions/",
    "lineHeight": 1.15
   },
   {
-   "id": "RG53BDeEXn9Rpd6SJpMaH",
+   "id": "MjAzBJgmmVVjaKrhD4s0J",
    "type": "text",
    "x": 1509.20703125,
    "y": 981.95,
@@ -6879,12 +6879,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 809832547,
+   "seed": 1857825082,
    "version": 2,
-   "versionNonce": 782031693,
+   "versionNonce": 157392742,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530663,
+   "updated": 1795986379405,
    "link": null,
    "locked": false,
    "text": "✓ caché: nunca 2 veces el mismo DNI",
@@ -6893,12 +6893,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re474",
+   "containerId": "02-ingesta-re175",
    "originalText": "✓ caché: nunca 2 veces el mismo DNI",
    "lineHeight": 1.15
   },
   {
-   "id": "-tlV_9lyiVKGavJFEaobK",
+   "id": "xwS-40uuvQIbs1bVDbciO",
    "type": "text",
    "x": 1515.76953125,
    "y": 1017.95,
@@ -6915,12 +6915,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 984288259,
+   "seed": 1855386106,
    "version": 2,
-   "versionNonce": 1650321837,
+   "versionNonce": 537182886,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530663,
+   "updated": 1795986379405,
    "link": null,
    "locked": false,
    "text": "✓ BudgetExceeded corta sin perder pendientes",
@@ -6929,12 +6929,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re475",
+   "containerId": "02-ingesta-re176",
    "originalText": "✓ BudgetExceeded corta sin perder pendientes",
    "lineHeight": 1.15
   },
   {
-   "id": "kTon-f_TP6Qd97F4IUuG0",
+   "id": "3RnpCey-j2ZQzDqsfrKYe",
    "type": "text",
    "x": 1518.72607421875,
    "y": 1053.95,
@@ -6951,12 +6951,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 1779471267,
+   "seed": 1637524154,
    "version": 2,
-   "versionNonce": 1806576653,
+   "versionNonce": 350322150,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false,
    "text": "✓ tarea del job con max_retries = 0",
@@ -6965,12 +6965,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re476",
+   "containerId": "02-ingesta-re177",
    "originalText": "✓ tarea del job con max_retries = 0",
    "lineHeight": 1.15
   },
   {
-   "id": "97EPLjQSsXARoMbnM2wo0",
+   "id": "HH1yRWGlgTD9lylsOgSJj",
    "type": "text",
    "x": 1528.3193359375,
    "y": 1089.95,
@@ -6987,12 +6987,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 245638979,
+   "seed": 1114258298,
    "version": 2,
-   "versionNonce": 981934701,
+   "versionNonce": 486854950,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530664,
+   "updated": 1795986379406,
    "link": null,
    "locked": false,
    "text": "✓ alerta si el costo del día > presupuesto",
@@ -7001,12 +7001,12 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-re477",
+   "containerId": "02-ingesta-re178",
    "originalText": "✓ alerta si el costo del día > presupuesto",
    "lineHeight": 1.15
   },
   {
-   "id": "THFLYzN2qRA2BlclnobZH",
+   "id": "ZQNDYANSXDYhYzG2BPpVH",
    "type": "text",
    "x": 1763.291015625,
    "y": 1131.375,
@@ -7023,12 +7023,12 @@
    "groupIds": [],
    "frameId": null,
    "roundness": null,
-   "seed": 448019811,
+   "seed": 393465658,
    "version": 2,
-   "versionNonce": 1203961421,
+   "versionNonce": 635394406,
    "isDeleted": false,
    "boundElements": null,
-   "updated": 1795946530665,
+   "updated": 1795986379406,
    "link": null,
    "locked": false,
    "text": "landing/bureau/",
@@ -7037,7 +7037,7 @@
    "textAlign": "center",
    "verticalAlign": "middle",
    "baseline": 13,
-   "containerId": "02-ingesta-ar480",
+   "containerId": "02-ingesta-ar181",
    "originalText": "landing/bureau/",
    "lineHeight": 1.15
   }

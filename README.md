@@ -230,8 +230,10 @@ presupuesto) → `databricks bundle deploy -t dev` → `databricks bundle run an
   archivos son replay-ables (reprocesar = volver a leer landing) y Auto Loader da exactly-once.
 - **¿Por qué extracción por `updated_at` y no CDC por log?** Simple y suficiente a este volumen. Los borrados se
   resuelven con un outbox. Con 10× datos: **Lakeflow Connect** para PostgreSQL (replicación lógica).
-- **¿Por qué Event Hubs Basic?** Es el más barato y habla Kafka. Retiene 1 día: el pipeline tiene que correr
-  al menos una vez por día (está en el contrato). Con más volumen: Standard con Capture a ADLS.
+- **¿Por qué Event Hubs Standard?** Es el plan más barato que habla Kafka, que es como Databricks lee el hub.
+  Al principio lo puse en Basic (más barato) y el despliegue real en Azure falló con *"Kafka protocol is supported
+  for Standard, Premium and Dedicated SKU only"*: un supuesto que solo se descubre corriéndolo de verdad. Retiene
+  1 día: el pipeline tiene que correr al menos una vez por día (está en el contrato). Con más volumen: Capture a ADLS.
 - **Con un equipo de 5:** dueños por dominio (pagos, cartera, cobranzas), contratos validados en CI contra las
   fuentes, y los Genie Agents con dueño de negocio que aprueba cambios de instrucciones.
 
