@@ -3,5 +3,5 @@
 #   capturas  solo volver a sacar capturas
 #   diagnostico  imprimir los errores reales del job y del pipeline en Databricks
 #   down      borrar todo
-accion: diagnostico
-# última orden: 2026-11-29T21:45Z (diagnóstico corrida horaria)
+accion: up
+# última orden: 2026-11-29T21:52Z (identidad de jobs en pii_readers)

@@ -129,6 +129,19 @@ def groups(w: WorkspaceClient) -> None:
                 w.groups.create(display_name=g)
             except Exception as exc:  # noqa: BLE001
                 print(f"   grupo {g}: {str(exc)[:120]}")
+    # La identidad que corre los jobs (el service principal de CI) va a data_engineers y pii_readers:
+    # el extractor del buró necesita leer los DNI sin máscara (la máscara usa is_member('pii_readers')).
+    from databricks.sdk.service import iam
+    me = w.current_user.me()
+    for g in ["data_engineers", "pii_readers"]:
+        try:
+            grp = next(iter(w.groups.list(filter=f'displayName eq "{g}"')))
+            w.groups.patch(grp.id, operations=[iam.Patch(op=iam.PatchOp.ADD, path="members",
+                                                         value=[{"value": me.id}])],
+                           schemas=[iam.PatchSchema.URN_IETF_PARAMS_SCIM_API_MESSAGES_2_0_PATCH_OP])
+            print(f"   identidad de los jobs agregada a {g}")
+        except Exception as exc:  # noqa: BLE001
+            print(f"   {g}: {str(exc)[:120]}")
 
 
 # ---------------------------------------------------------------- usuario de capturas (Entra ID)
