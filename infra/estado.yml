@@ -4,4 +4,4 @@
 #   diagnostico  imprimir los errores reales del job y del pipeline en Databricks
 #   down      borrar todo
 accion: capturas
-# última orden: 2026-11-30T10:56Z (capturas: portal de Azure con el login arreglado)
+# última orden: 2026-11-30T11:00Z (capturas: portal de Azure + terraform state list)

@@ -91,7 +91,10 @@ def terraform_captura() -> None:
     lineas = [re.sub(r"\x1b\[[0-9;]*m", "", x) for x in log.read_text(errors="ignore").splitlines()]
     utiles = [x for x in lineas if re.search(r"(Creating|Creation complete|Plan:|Apply complete|will be created|==>|Still creating)", x)]
     utiles = [x for x in utiles if "Still creating" not in x][-48:]
-    estado = [x for x in lineas if x.startswith(("azurerm_", "random_"))][:40]
+    # `terraform state list` imprime una dirección por línea, sin espacios (las del apply tienen ": Creating...")
+    estado = [x for x in lineas if re.fullmatch(r'(azurerm|random)_[\w.\[\]"-]+', x.strip())][:40]
+    if not any("Creation complete" in x for x in utiles):
+        utiles = []   # corrida sin cambios (acción capturas): no pisar la captura del apply real
     def bloque(xs):
         return "".join(f"<div>{html.escape(x)}</div>" for x in xs)
     for nombre, titulo, xs in [("37-terraform-apply", "terraform apply (salida real de la corrida)", utiles),
