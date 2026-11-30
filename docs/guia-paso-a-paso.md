@@ -1,5 +1,8 @@
 # Guía visual: levantar AndesCrédito paso a paso
 
+> **Versión detallada, clic por clic, con verificación y errores de cada paso:**
+> [tutorial · 15 · Levantar todo desde cero](tutorial/15-levantar-desde-cero.md). Esta página es el resumen visual.
+
 Esta guía muestra **cómo se levanta el proyecto completo desde cero** (Neon + Azure + Databricks) y qué se ve
 en cada paso. Cada imagen tiene una etiqueta:
 

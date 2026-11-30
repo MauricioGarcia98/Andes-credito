@@ -36,6 +36,7 @@ Cada capítulo tiene la misma estructura:
 | 12 | [CI/CD y GitOps](12-cicd-y-gitops.md) | Tests, deploy, up/down con un botón, `infra/estado.yml` |
 | 13 | [Capturas automáticas](13-capturas.md) | Playwright, login de Entra ID con verificación en dos pasos (TOTP) |
 | 14 | [Costos, operación y cierre](14-costos-y-cierre.md) | Cuánto cuesta, qué mirar cada día, checklist final, ejercicios |
+| 15 | **[Levantar todo desde cero (detallado)](15-levantar-desde-cero.md)** | Cuentas, identidad OIDC, GitHub, primer `up`, activar Databricks, recorrer, `down`, errores por paso |
 
 ## Mapa del repo (dónde está cada cosa)
 
@@ -61,4 +62,4 @@ docs/                  ← documentación, capturas, postmortems, runbooks, cont
 
 Si querés **entender**: leé los capítulos en orden (cada uno usa lo anterior).
 Si querés **preparar una entrevista**: 01 → 05 → 06 → 09 → 11 → [decisiones-tecnicas.md](../decisiones-tecnicas.md).
-Si querés **rehacerlo en tu cuenta**: 00 → 11 → 12 y después [guia-paso-a-paso.md](../guia-paso-a-paso.md).
+Si querés **rehacerlo en tu cuenta**: [15 · Levantar todo desde cero](15-levantar-desde-cero.md) (clic por clic).

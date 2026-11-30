@@ -89,6 +89,65 @@ En `resources/jobs.yml` la tarea del buró tiene:
 Solo consulta DNIs que **no** consultó antes, corta al llegar al presupuesto y registra cada intento (con su
 costo) para el control diario.
 
+## Datos públicos reales: INDEC y BCRA (la única fuente no simulada)
+
+**Dónde está el código:** [`src/andes_credito/extract/public_data.py`](../../src/andes_credito/extract/public_data.py)
+(cliente), [`src/jobs/extract_public_data.py`](../../src/jobs/extract_public_data.py) (tarea del job),
+[`bronze/apis.sql`](../../src/pipelines/transformations/bronze/apis.sql) (`macro_series`) y
+[`silver/macro.sql`](../../src/pipelines/transformations/silver/macro.sql) (`macro_mensual`). Contrato:
+[`docs/contratos-de-datos/datos-publicos.yml`](../contratos-de-datos/datos-publicos.yml).
+
+**Qué APIs consume** (públicas, sin credenciales):
+
+| API | URL | Qué trae |
+|---|---|---|
+| Series de tiempo de datos.gob.ar (INDEC) | `https://apis.datos.gob.ar/series/api/series/?ids=...` | IPC, índice de salarios privados, EMAE general y por sector (comercio, hoteles y restaurantes, transporte, construcción, industria) |
+| Estadísticas del BCRA v4.0 | `https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/{id}?desde=...&hasta=...` | inflación mensual (27), BADLAR (7), tasa de préstamos personales (14), tipo de cambio mayorista (5) |
+
+**Cómo las consume:**
+
+```python
+SERIES = [
+    Serie("ipc", "INDEC", "148.3_INIVELNAL_DICI_M_26", "IPC nacional, nivel general", "índice"),
+    Serie("emae_comercio", "INDEC", "11.3_AGCS_2004_M_41", "EMAE comercio", "índice", "COMERCIO"),  # ← rubro
+    Serie("badlar", "BCRA", "7", "Tasa BADLAR bancos privados", "% TNA"),
+    ...
+]
+
+def fetch_indec(client, series, start):
+    # UNA sola llamada con todos los ids separados por coma; la respuesta es una matriz [fecha, v1, v2, ...]
+    r = request_with_retry(client, "GET", DATOS_GOB, RetryPolicy(max_attempts=4),
+                           params={"ids": ids, "start_date": start.isoformat(), "format": "json", "limit": 1000})
+
+def fetch_bcra(client, s, start, end):
+    # una llamada por variable, PAGINADA con offset de a 1000 hasta que la página venga incompleta
+```
+
+1. El job `extract_public_data` (tarea de la corrida horaria y del bootstrap) baja todo **desde 2023** (hace falta un
+   año de historia para calcular variaciones interanuales) con el mismo cliente con reintentos del resto del proyecto.
+2. Escribe JSONL en `landing/public/series` con `serie, fuente, fecha, valor, _fetched_at`.
+3. **Bronze** `macro_series`: Auto Loader, descarta filas sin valor.
+4. **Silver** `macro_mensual`: se queda con la **última descarga** de cada dato (el INDEC revisa cifras), promedia
+   por mes las series diarias del BCRA, pivotea a una fila por mes y calcula inflación interanual, **salario real**
+   (salarios / IPC) y la variación interanual del EMAE de cada rubro.
+5. Lo usan: el caso 8 ("¿es la economía?", `gold.caso_mora_vs_macro`), el caso 3 (BADLAR como costo de fondeo
+   en `caso_margen_por_score`) y Genie Riesgo (`silver.macro_mensual` está en sus tablas).
+
+**Y en el simulador:** [`scripts/fetch_public_data.py`](../../scripts/fetch_public_data.py) usa el mismo cliente
+para generar `generators/data/macro_real.json` (EMAE interanual por rubro y salario real), que mueve el riesgo de
+los clientes de cada rubro (capítulo 02). Se versiona en el repo para que el `up` sea determinístico aunque el
+INDEC publique datos nuevos.
+
+**Cómo verlo:**
+
+```bash
+python -c "from andes_credito.extract.public_data import fetch_all; from datetime import date; \
+  r = fetch_all(date(2025,1,1)); print(len(r), r[:3])"          # en local
+```
+
+En Databricks: `SELECT * FROM andes_credito_dev.silver.macro_mensual ORDER BY mes DESC` o preguntarle a Genie
+Riesgo "¿la mora sube por la inflación?".
+
 ## Cómo probarlo
 
 ```bash
