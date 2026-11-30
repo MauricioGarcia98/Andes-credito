@@ -46,7 +46,13 @@ async function clickRol(page, re, timeout = 1500) {
   for (const role of ['button', 'link']) {
     try { await page.getByRole(role, { name: re }).first().click({ timeout }); return true; } catch {}
   }
+  try { await page.getByText(re).first().click({ timeout: 800 }); return true; } catch {}
   return false;
+}
+async function clicables(page) {
+  return (await page.locator('a:visible, button:visible, [role=button]:visible, [role=link]:visible, input[type=submit]:visible')
+    .evaluateAll(els => els.map(e => (e.innerText || e.value || e.getAttribute('aria-label') || '').trim()).filter(Boolean)))
+    .slice(0, 15).join(' | ');
 }
 let ultimoTitulo = '';
 
@@ -90,7 +96,7 @@ async function login(page) {
     }
     // Log de cada pantalla nueva (sirve para diagnosticar si Microsoft cambia el flujo)
     const titulo = (await page.locator('h1, h2, [role=heading], #idDiv_SAOTCC_Title').first().innerText({ timeout: 500 }).catch(() => '')).trim();
-    if (titulo && titulo !== ultimoTitulo) { ultimoTitulo = titulo; console.log('login: pantalla →', titulo.slice(0, 80)); }
+    if (titulo && titulo !== ultimoTitulo) { ultimoTitulo = titulo; console.log('login: pantalla →', titulo.slice(0, 80), '· opciones:', await clicables(page).catch(() => '')); }
     const texto = await page.locator('body').innerText({ timeout: 2000 }).catch(() => '');
     // (a) Inicio de sesión con el código de la app ya registrada
     const otc = page.locator('input[name=otc]' + REAL + ', #idTxtBx_SAOTCC_OTC' + REAL);
@@ -103,7 +109,12 @@ async function login(page) {
       continue;
     }
     // (b) Registro del segundo factor
-    if (await clickRol(page, /otra aplicación de autenticación|different authenticator app/i)) { continue; }
+    if (/Instalar Microsoft Authenticator|Start by getting the app|Empiece por obtener|Introduzca lo siguiente en Microsoft Authenticator/i.test(texto)
+        && await clickRol(page, /otra aplicaci[oó]n|different authenticator|otro m[eé]todo|different method|aplicaci[oó]n de autenticaci[oó]n diferente/i)) {
+      console.log('login: elijo otra app de autenticación (TOTP)'); continue;
+    }
+    if (/Elegir un m[eé]todo|Choose a method|Elija un m[eé]todo/i.test(texto)
+        && await clickRol(page, /^(Aplicaci[oó]n de autenticaci[oó]n|Authenticator app)/i)) { continue; }
     if (!totpSecret && await clickRol(page, /No puede escanear|Can.t scan/i)) {
       await page.waitForTimeout(1500);
       const t2 = await page.locator('body').innerText().catch(() => '');
@@ -124,7 +135,7 @@ async function login(page) {
     }
     if (/garantizar la seguridad|secure your account|Más información necesaria|More information required/i.test(texto)
         && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
-    if (/Aplicación de autenticación|Authenticator app|Configurar la cuenta|Set up your account|Escanear el código QR|Scan the QR code|Microsoft Authenticator/i.test(texto)
+    if (/Aplicación de autenticación|Authenticator app|Configurar la cuenta|Set up your account|Escanear el código QR|Digitalización del código QR|Scan the QR code/i.test(texto)
         && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
     if (/Correcto|Success|correctamente|successfully/i.test(texto) && await clickRol(page, /^(Listo|Hecho|Done)$/i)) { continue; }
     const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
