@@ -4,4 +4,4 @@
 #   diagnostico  imprimir los errores reales del job y del pipeline en Databricks
 #   down      borrar todo
 accion: capturas
-# última orden: 2026-11-30T01:25Z (login: confirmar la clave TOTP)
+# última orden: 2026-11-30T01:52Z (login: app TOTP ya registrada, entrar con código)

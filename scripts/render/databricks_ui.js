@@ -139,7 +139,7 @@ async function login(page) {
         && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
     if (/Aplicación de autenticación|Authenticator app|Configurar la cuenta|Set up your account|Escanear el código QR|Digitalización del código QR|Scan the QR code/i.test(texto)
         && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
-    if (/Correcto|Success|correctamente|successfully/i.test(texto) && await clickRol(page, /^(Listo|Hecho|Done)$/i)) { continue; }
+    if (/Correcto|Success|correctamente|successfully|agregada|added/i.test(texto) && await clickRol(page, /^(Listo|Hecho|Done)$/i)) { continue; }
     const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
     if (err) console.log('login: aviso de Microsoft:', err.trim().slice(0, 200));
     if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later"), a:has-text("Skip for now")', 1000)) {
