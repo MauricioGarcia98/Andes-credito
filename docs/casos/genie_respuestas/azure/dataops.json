@@ -1,21 +1,21 @@
 {
  "agente": "AndesCrédito · DataOps",
- "fecha": "2026-11-30T11:09:40.049397+00:00",
+ "fecha": "2026-11-30T11:49:11.586232+00:00",
  "respuestas": [
   {
    "pregunta": "¿Qué falló en las últimas 24 horas?",
    "texto": [
-    "Quieres ver todos los controles de calidad que fallaron en las últimas 24 horas.",
-    "No se registraron **fallas** en los controles visibles de las últimas **24 horas**: la consulta devolvió **0 resultados** con estado distinto de **OK**. Con estos datos, la causa probable es que no hubo controles fallidos en ese período y el siguiente paso sería revisar **ops.tareas_fallidas(24)** y **ops.controles_fallidos(24)** si querés validar también fallas operativas fuera de estos controles."
+    "Quieres ver todos los controles de calidad y tickets que fallaron o tuvieron advertencias en las últimas 24 horas, incluyendo detalles como el tipo de falla, el área afectada y un resumen de lo ocurrido.",
+    "En las **últimas 24 horas** no aparecen fallas ni alertas en los datos consultados: la búsqueda devolvió **0 registros** entre controles con estado **FAIL/WARN** y tickets **no resueltos**. Con lo visible, no hubo incidentes abiertos ni controles marcados como problema en ese período."
    ],
-   "sql": "WITH `max_run` AS (SELECT MAX(`run_ts`) AS `latest_run_ts` FROM `andes_credito_dev`.`ops`.`data_quality_results`) SELECT `dqr`.`run_ts`, `dqr`.`check_name`, `dqr`.`target`, `dqr`.`status`, `dqr`.`observed`, `dqr`.`expected`, `dqr`.`details` FROM `andes_credito_dev`.`ops`.`data_quality_results` AS `dqr` CROSS JOIN `max_run` AS `m` WHERE `dqr`.`status` <> 'OK' AND `dqr`.`run_ts` BETWEEN `m`.`latest_run_ts` - INTERVAL 24 HOURS AND `m`.`latest_run_ts` ORDER BY `dqr`.`run_ts` DESC, `dqr`.`status` DESC, `dqr`.`check_name`",
+   "sql": "SELECT `event_time`, `source`, `failure_type`, `object_name`, `status`, `summary`, `details` FROM (SELECT `run_ts` AS `event_time`, 'data_quality' AS `source`, `check_name` AS `failure_type`, `target` AS `object_name`, `status`, concat('observed=', coalesce(`observed`, 'null'), ', expected=', coalesce(`expected`, 'null')) AS `summary`, `details` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE `run_ts` >= dateadd(HOUR, -24, current_timestamp()) AND `status` IN ('FAIL', 'WARN') UNION ALL SELECT `event_ts` AS `event_time`, 'ticket' AS `source`, coalesce(`related_incident`, 'ticket') AS `failure_type`, `area` AS `object_name`, `status`, `title` AS `summary`, coalesce(`description`, `resolution`) AS `details` FROM `andes_credito_dev`.`ops`.`tickets` WHERE `event_ts` >= dateadd(HOUR, -24, current_timestamp()) AND `status` <> 'RESUELTO') t ORDER BY `event_time` DESC",
    "columnas": [
-    "run_ts",
-    "check_name",
-    "target",
+    "event_time",
+    "source",
+    "failure_type",
+    "object_name",
     "status",
-    "observed",
-    "expected",
+    "summary",
     "details"
    ],
    "filas": [],
@@ -24,14 +24,18 @@
   {
    "pregunta": "¿Qué tablas no se actualizaron hoy?",
    "texto": [
-    "Quieres ver qué tablas no se actualizaron hoy o que tienen un estado diferente a 'OK' en su última verificación de frescura.",
-    "No aparece **ninguna tabla** con última actualización anterior a hoy ni con estado distinto de **OK** en los controles de frescura consultados. Con estos resultados, **0 tablas** figuran como no actualizadas hoy; siguiente paso: si el problema persiste, revisar el runbook de frescura para validar la ejecución de los controles."
+    "Quieres ver qué tablas no se actualizaron correctamente hoy según los controles de calidad de frescura.",
+    "Hoy **no aparece ninguna tabla con problemas de actualización** en los controles de frescura consultados: la búsqueda devolvió **0 resultados**. Con estos datos, no hay evidencia de tablas marcadas como no actualizadas hoy; siguiente paso: si el problema persiste, revisar `ops.frescura_de_tablas()` o el runbook correspondiente."
    ],
-   "sql": "WITH `freshness_checks` AS ( SELECT `target`, `status`, `run_ts`, ROW_NUMBER() OVER (PARTITION BY `target` ORDER BY `run_ts` DESC) AS `rn` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE LOWER(`check_name`) LIKE '%fresc%' ), `latest` AS ( SELECT `target`, `status`, `run_ts` FROM `freshness_checks` WHERE `rn` = 1 ) SELECT `target` AS `tabla`, `run_ts` AS `ultima_actualizacion`, `status` FROM `latest` WHERE TO_DATE(`run_ts`) < CURRENT_DATE() OR `status` <> 'OK' ORDER BY `ultima_actualizacion` ASC",
+   "sql": "SELECT `target`, `check_name`, `status`, `observed`, `expected`, `details`, `run_ts`\nFROM `andes_credito_dev`.`ops`.`data_quality_results`\nWHERE CAST(`run_ts` AS DATE) = current_date()\n  AND lower(`check_name`) LIKE '%fresc%'\n  AND `status` <> 'OK'\nORDER BY `run_ts` DESC, `target`",
    "columnas": [
-    "tabla",
-    "ultima_actualizacion",
-    "status"
+    "target",
+    "check_name",
+    "status",
+    "observed",
+    "expected",
+    "details",
+    "run_ts"
    ],
    "filas": [],
    "estado": "MessageStatus.COMPLETED"
@@ -39,10 +43,10 @@
   {
    "pregunta": "¿Cómo dio la conciliación entre el core y el lakehouse?",
    "texto": [
-    "Quieres ver cómo fue la conciliación entre el core y el lakehouse en la última extracción disponible, mostrando para cada tabla la cantidad de filas y montos reportados por el core y por el lakehouse, junto con la diferencia entre ambos.",
-    "La conciliación entre **core** y **lakehouse** dio **sin diferencias** en la última corrida del **2026-11-30 09:31:54 UTC**: en las 4 tablas mostradas, las filas y/o montos coinciden exactamente entre ambos lados. Como siguiente paso, no haría falta acción correctiva por conciliación en esta corrida; además, no se observan desvíos ni outliers en ninguna de las 4 tablas revisadas.\n\n- **clients**: **47.239** filas en core y lakehouse, diferencia **0**\n- **installments**: **504.291** filas en ambos y monto **28.294.589.052,19** en ambos, diferencia **0**\n- **installments_paid_vs_payments**: monto **13.817.362.081,78** en ambos, diferencia **0,00**\n- **loans**: **45.432** filas en ambos y monto **19.206.576.000,00** en ambos, diferencia **0**"
+    "Quieres ver cómo fue la conciliación más reciente entre los datos del core y los del lakehouse, mostrando para cada tabla la cantidad de filas y montos reportados en ambos sistemas, junto con las diferencias entre ellos.",
+    "La conciliación entre **core** y **lakehouse** dio **sin diferencias** en la última extracción del **2026-11-30 09:31:54 UTC**: en las 4 tablas mostradas, las diferencias de filas y/o montos son **0**. Como siguiente paso, no haría falta acción correctiva para esta corrida; ejemplos incluyen:\n- **clients**: **47.239** filas en ambos lados, diferencia **0**\n- **installments**: **504.291** filas en ambos lados y monto **28.294.589.052,19** en ambos lados, diferencia **0**\n- **installments_paid_vs_payments**: monto **13.817.362.081,78** en ambos lados, diferencia **0**\n- **loans**: **45.432** filas en ambos lados y monto **19.206.576.000,00** en ambos lados, diferencia **0**"
    ],
-   "sql": "WITH `ultima_corrida` AS (\n  SELECT MAX(`extracted_at`) AS `max_extracted_at`\n  FROM `andes_credito_dev`.`ops`.`conciliacion_core`\n  WHERE `extracted_at` IS NOT NULL\n)\nSELECT\n  `c`.`extracted_at`,\n  `c`.`tabla`,\n  `c`.`core_filas`,\n  `c`.`silver_filas`,\n  (`c`.`silver_filas` - `c`.`core_filas`) AS `diff_filas`,\n  `c`.`core_suma`,\n  `c`.`silver_suma`,\n  (`c`.`silver_suma` - `c`.`core_suma`) AS `diff_montos`\nFROM `andes_credito_dev`.`ops`.`conciliacion_core` AS `c`\nCROSS JOIN `ultima_corrida` AS `u`\nWHERE `c`.`extracted_at` = `u`.`max_extracted_at`\n  AND `c`.`tabla` IS NOT NULL\nORDER BY `c`.`tabla`",
+   "sql": "WITH `ultima_extraccion` AS (\n  SELECT MAX(`extracted_at`) AS `max_extracted_at`\n  FROM `andes_credito_dev`.`ops`.`conciliacion_core`\n  WHERE `extracted_at` IS NOT NULL\n)\nSELECT\n  `c`.`extracted_at`,\n  `c`.`tabla`,\n  `c`.`core_filas`,\n  `c`.`silver_filas`,\n  (`c`.`silver_filas` - `c`.`core_filas`) AS `diff_filas`,\n  `c`.`core_suma`,\n  `c`.`silver_suma`,\n  (`c`.`silver_suma` - `c`.`core_suma`) AS `diff_montos`\nFROM `andes_credito_dev`.`ops`.`conciliacion_core` AS `c`\nINNER JOIN `ultima_extraccion` AS `u`\n  ON `c`.`extracted_at` = `u`.`max_extracted_at`\nWHERE `c`.`tabla` IS NOT NULL\n  AND `c`.`extracted_at` IS NOT NULL\nORDER BY ABS(COALESCE(`c`.`silver_filas`, 0) - COALESCE(`c`.`core_filas`, 0)) DESC,\n         ABS(COALESCE(`c`.`silver_suma`, 0) - COALESCE(`c`.`core_suma`, 0)) DESC,\n         `c`.`tabla`",
    "columnas": [
     "extracted_at",
     "tabla",
