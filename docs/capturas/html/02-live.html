@@ -1,0 +1,77 @@
+<!doctype html><html><head><meta charset='utf-8'><style>
+body{margin:0;background:#e9ecef;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:28px}
+.win{max-width:1180px;margin:auto;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.25);background:#1e1e2e}
+.bar{background:#2b2b3c;padding:10px 14px;display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%}.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+.title{color:#cdd6f4;font-size:13px;margin-left:12px;opacity:.85}
+pre{margin:0;padding:18px 20px;color:#cdd6f4;font:13.5px/1.5 'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.p{color:#a6e3a1}.c{color:#f9e2af}.ok{color:#a6e3a1}.err{color:#f38ba8}.warn{color:#fab387}.dim{color:#7f849c}.hi{color:#89b4fa}
+</style></head><body><div class='win'><div class='bar'><span class='dot r'></span><span class='dot y'></span><span class='dot g'></span><span class='title'>Empresa en vivo: un tick del simulador (webhooks → API)</span></div><pre><span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">python -m generators.live --once --sink webhook</span>
+<span class="ok">2026-11-28 09:21:55,476 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,480 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,481 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,483 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,484 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,485 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,487 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,489 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,491 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,492 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,494 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,495 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,496 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,500 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,501 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,503 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,505 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,507 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,509 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:55,510 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+… (2052 líneas más) …
+<span class="ok">2026-11-28 09:21:59,300 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,302 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,304 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,306 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,307 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,309 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,311 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,313 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,314 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,316 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,318 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,320 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,321 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,323 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,325 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,327 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,328 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,330 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,332 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,333 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,335 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,337 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,338 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,341 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,344 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,346 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,348 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,350 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,352 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,354 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,355 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,357 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,359 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,361 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,362 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,364 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,366 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,368 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,369 INFO HTTP Request: POST http://localhost:8000/webhooks/pagos &quot;HTTP/1.1 202 Accepted&quot;</span>
+<span class="ok">2026-11-28 09:21:59,473 INFO tick: {&#x27;nuevos_prestamos&#x27;: 0, &#x27;rechazados&#x27;: 161, &#x27;aprobados&#x27;: 1902, &#x27;revertidos&#x27;: 15, &#x27;enviados&#x27;: 2111, &#x27;duplicados_enviados&#x27;: 33, &#x27;gestiones&#x27;: 0, &#x27;clientes_actualizados&#x27;: 1}</span>
+
+<span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">wc -l data/eventhub_local/*.jsonl</span>
+2111 data/eventhub_local/pagos-20261128-6374.jsonl
+
+<span class="p">andes@local</span>:<span class="hi">~/Andes-credito</span>$ <span class="c">head -c 420 data/eventhub_local/*.jsonl | python -m json.tool</span>
+Unterminated string starting at: line 1 column 403 (char 402)
+</pre></div></body></html>
