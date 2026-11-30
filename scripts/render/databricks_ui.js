@@ -57,11 +57,15 @@ async function clicables(page) {
 let ultimoTitulo = '';
 
 async function enLogin(page) {
-  // Pantallas que NO son el workspace: la de Databricks ("Continue with Microsoft Entra ID") o las de Microsoft.
-  const t = await page.content();
-  return /Continue with Microsoft Entra ID|Sign in with Microsoft Entra ID|name="loginfmt"|name="passwd"|login\.microsoftonline/.test(t)
-    || page.url().includes('login.microsoftonline');
+  // ¿Estamos en una pantalla de login? Por URL y por elementos VISIBLES (no por el texto del HTML: el portal de
+  // Azure menciona login.microsoftonline en su propio código y parecía que nunca terminaba el login).
+  if (page.url().includes('login.microsoftonline') || page.url().includes('login.live.com')) return true;
+  const visibles = await page.locator('input[name=loginfmt]:visible, input[name=passwd]:visible, input[type=password]:visible, ' +
+    'button:has-text("Microsoft Entra ID"):visible, a:has-text("Microsoft Entra ID"):visible').count().catch(() => 0);
+  return visibles > 0;
 }
+
+let portalListo = false;   // el portal de Azure se loguea una sola vez por sesión
 
 async function login(page, startUrl = host + '/', destino = host) {
   await page.goto(startUrl, { waitUntil: 'domcontentloaded', timeout: 120000 });
@@ -189,7 +193,8 @@ async function login(page, startUrl = host + '/', destino = host) {
       if (t.url) {                                     // portal de Azure (otra app, mismo usuario de Entra)
         await page.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 120000 });
         await page.waitForTimeout(6000);
-        if (await enLogin(page)) await login(page, t.url, 'https://portal.azure.com');
+        if (!portalListo && await enLogin(page)) await login(page, t.url, 'https://portal.azure.com');
+        portalListo = true;
         for (let k = 0; k < 3; k++) {                  // tour de bienvenida / avisos del portal
           await page.keyboard.press('Escape').catch(() => {});
           await clickRol(page, /^(Maybe later|Quizás más tarde|Más tarde|Cancel|Cancelar|Close|Cerrar|Omitir|Skip)$/i, 800);
