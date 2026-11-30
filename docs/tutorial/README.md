@@ -36,6 +36,7 @@ Cada capítulo tiene la misma estructura:
 | 12 | [CI/CD y GitOps](12-cicd-y-gitops.md) | Tests, deploy, up/down con un botón, `infra/estado.yml` |
 | 13 | [Capturas automáticas](13-capturas.md) | Playwright, login de Entra ID con verificación en dos pasos (TOTP) |
 | 14 | [Costos, operación y cierre](14-costos-y-cierre.md) | Cuánto cuesta, qué mirar cada día, checklist final, ejercicios |
+| A | [Anexo A: qué hace cada archivo](anexo-a-archivos.md) | Los 111 archivos de código, SQL, YAML y Terraform, con su propósito y quién los usa |
 | 15 | **[Levantar todo desde cero (detallado)](15-levantar-desde-cero.md)** | Cuentas, identidad OIDC, GitHub, primer `up`, activar Databricks, recorrer, `down`, errores por paso |
 
 ## Mapa del repo (dónde está cada cosa)
