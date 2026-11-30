@@ -139,7 +139,45 @@ Todos los recursos viven en **un solo resource group** (`rg-andescredito`): `dow
 **Los controles de calidad** después de cada corrida: conciliación con el sistema de origen, duplicados,
 frescura de los datos, cambios de formato y costos.
 
-<!-- capturas-ui -->
+### Así se ve en la interfaz de Databricks (capturas reales del workspace en Azure)
+
+Estas capturas las sacó el robot entrando a la interfaz web como un usuario más (usuario temporal de Entra ID,
+con contraseña y verificación en dos pasos por app de autenticación; ver el paso 10).
+
+![Jobs & Pipelines](capturas/azure/30-ui-jobs.png)
+
+**Jobs & Pipelines:** los cuatro recursos que despliega el bundle (carga completa, corrida horaria, pipeline
+medallón y reproceso del snapshot), todos corriendo con la identidad técnica `gh-andes-credito` y con el
+historial de corridas (✓ verdes = bien, ✗ rojas = intentos fallidos que después se corrigieron).
+
+![Corrida de la carga completa](capturas/azure/31-ui-corrida-bootstrap.png)
+
+**Una corrida de la carga completa:** cada tarea (extraer core, buró, cobranzas, pipeline, snapshot, vistas) con
+su duración y dependencias.
+
+![Corrida horaria](capturas/azure/32-ui-corrida-horaria.png)
+
+**La corrida horaria:** la versión incremental que corre cada hora.
+
+![Pipeline medallón](capturas/azure/33-ui-pipeline.png)
+
+**El pipeline medallón en Lakeflow:** el grafo completo de izquierda a derecha (archivos → bronze → silver →
+gold), 27 tablas, y abajo cada tabla con sus filas y sus *expectations* cumplidas ("3 met").
+
+![Dashboard](capturas/azure/34-ui-dashboard.png)
+
+**El dashboard "Cartera y mora":** mora oficial 9,2 % (era 5,8 % hace 4 meses), saldo de capital y en mora, y
+los gráficos que explican por qué subió (la política v1 se deteriora mucho más rápido que la v2).
+
+![Catálogo](capturas/azure/35-ui-catalogo.png)
+
+**Unity Catalog:** el catálogo `andes_credito_dev` con sus esquemas bronze / silver / gold / ops, guardado en
+nuestro propio storage de Azure.
+
+![Linaje](capturas/azure/36-ui-linaje.png)
+
+**Linaje:** de dónde viene cada tabla gold, calculado automáticamente por Unity Catalog.
+
 
 ---
 
@@ -159,6 +197,15 @@ Las preguntas ambiguas y lo que contestó Genie en Azure (texto completo en
 | "¿Qué falló en las últimas 24 horas?" | detectó un **aviso real** de la corrida: una tasa alta de pagos duplicados |
 
 ![Resultados](capturas/azure/25-resultados.png)
+
+### Genie en la interfaz
+
+![Genie riesgo](capturas/azure/40-ui-genie.png)
+![Genie riesgo 2](capturas/azure/41-ui-genie.png)
+![Genie cobranzas](capturas/azure/42-ui-genie.png)
+![Genie dataops](capturas/azure/43-ui-genie.png)
+
+Los tres asistentes (Riesgo, Cobranzas, DataOps) respondiendo en la interfaz, con el SQL que generaron.
 
 ---
 
@@ -191,3 +238,6 @@ Esta lista es parte del proyecto: muestra lo que pasa al desplegar en una nube r
 | DNI enmascarados en el extractor del buró | la identidad de los jobs no estaba en `pii_readers` | se agrega al grupo en el setup |
 | Genie rechazaba el agente DataOps | incluía tablas de sistema sin acceso | se despliega solo con las tablas accesibles |
 | Capturas en la pantalla de login | la pantalla "Continue with Microsoft Entra ID" | se corrigió el login automático |
+| El robot escribía en campos ocultos del login | Microsoft deja copias invisibles de los campos de usuario y contraseña | ignorar los campos ocultos (`aria-hidden`, `moveOffScreen`) |
+| Microsoft exigía verificación en dos pasos | el tenant tiene los *valores predeterminados de seguridad* | el robot registra una app de autenticación genérica (TOTP), guarda la clave en Key Vault y calcula los códigos |
+| El usuario de capturas no veía el catálogo | faltaba el permiso `USE CATALOG` | se le da lectura sobre el catálogo en el setup |
