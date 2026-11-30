@@ -88,7 +88,9 @@ def terraform_captura() -> None:
     if not log.exists():
         return
     import re
-    lineas = [re.sub(r"\x1b\[[0-9;]*m", "", x) for x in log.read_text(errors="ignore").splitlines()]
+    guid = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"   # IDs de suscripción: se ocultan
+    lineas = [re.sub(guid, "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx", re.sub(r"\x1b\[[0-9;]*m", "", x))
+              for x in log.read_text(errors="ignore").splitlines()]
     utiles = [x for x in lineas if re.search(r"(Creating|Creation complete|Plan:|Apply complete|will be created|==>|Still creating)", x)]
     utiles = [x for x in utiles if "Still creating" not in x][-48:]
     # `terraform state list` imprime una dirección por línea, sin espacios (las del apply tienen ": Creating...")

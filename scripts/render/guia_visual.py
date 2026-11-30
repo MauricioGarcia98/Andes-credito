@@ -68,7 +68,7 @@ def terminal(name: str, paso: str, titulo: str, lineas: list[str]) -> None:
 
 def mascara(v: str) -> str:
     """Muestra solo el principio de un identificador (no son secretos, pero no hace falta publicarlos enteros)."""
-    return v[:8] + "-…" if len(v) > 12 else v
+    return "xxxxxxxx-…" if len(v) > 12 else v
 
 
 # ---------------------------------------------------------------- 1. Cloud Shell
@@ -87,7 +87,7 @@ def g01() -> None:
                  f"AZURE_CLIENT_ID={mascara(ids['client'])}",
                  f"AZURE_TENANT_ID={mascara(ids['tenant'])}",
                  f"AZURE_SUBSCRIPTION_ID={mascara(ids['subscription'])}",
-                 f"AZURE_DOMAIN={ids['domain'].split('.')[0][:6]}….onmicrosoft.com",
+                 "AZURE_DOMAIN=tu-dominio.onmicrosoft.com",
                  "",
                  "# Estos 4 valores NO son secretos: sin el token que GitHub emite para este repo no sirven.",
              ])
