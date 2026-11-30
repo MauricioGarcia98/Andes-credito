@@ -1,14 +1,14 @@
 {
  "agente": "AndesCrédito · DataOps",
- "fecha": "2026-11-30T01:31:42.476987+00:00",
+ "fecha": "2026-11-30T02:01:13.473428+00:00",
  "respuestas": [
   {
    "pregunta": "¿Qué falló en las últimas 24 horas?",
    "texto": [
-    "Entiendo que quieres ver todos los controles de calidad que fallaron en las últimas 24 horas.",
-    "En las **últimas 24 horas** hubo **2 controles con alerta**, ambos sobre **duplicados en entregas de las últimas 24h** en **bronze.payment_events**. La tasa observada fue de **0.7520** a las **2026-11-29 22:12 UTC** y de **0.6691** a las **2026-11-29 21:30 UTC**, en ambos casos por encima del esperado de **< 0.10**; además, la alerta más reciente muestra un empeoramiento frente a la anterior."
+    "Quieres ver todos los controles de calidad que fallaron en las últimas 24 horas.",
+    "En las últimas **24 horas** hubo **2 controles fallidos**, ambos sobre **bronze.payment_events** por **entregas_duplicadas_24h** en estado **WARN**. Los dos casos superaron ampliamente el umbral esperado de **< 0.10**: a las **22:12** se observó **0.7520** y a las **21:30** **0.6691**; esto muestra que el problema fue consistente y empeoró en la corrida más reciente."
    ],
-   "sql": "SELECT `run_ts`, `check_name`, `target`, `status`, `observed`, `expected`, `details` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE `run_ts` >= dateadd(HOUR, -24, current_timestamp()) AND `status` <> 'OK' ORDER BY `run_ts` DESC",
+   "sql": "SELECT `run_ts`, `check_name`, `target`, `status`, `observed`, `expected`, `details`, `run_id` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE `run_ts` >= dateadd(HOUR, -24, current_timestamp()) AND `status` <> 'OK' ORDER BY `run_ts` DESC",
    "columnas": [
     "run_ts",
     "check_name",
@@ -16,7 +16,8 @@
     "status",
     "observed",
     "expected",
-    "details"
+    "details",
+    "run_id"
    ],
    "filas": [
     [
@@ -26,7 +27,8 @@
      "WARN",
      "0.7520",
      "< 0.10",
-     "{\"eventos\": 1006832, \"duplicados\": 757095}"
+     "{\"eventos\": 1006832, \"duplicados\": 757095}",
+     "311a9d2d49604c48a67b1d8d24ab182e"
     ],
     [
      "2026-11-29T21:30:43.494Z",
@@ -35,7 +37,8 @@
      "WARN",
      "0.6691",
      "< 0.10",
-     "{\"eventos\": 754572, \"duplicados\": 504850}"
+     "{\"eventos\": 754572, \"duplicados\": 504850}",
+     "ff3bbe8776f449329234c215a7f10297"
     ]
    ],
    "estado": "MessageStatus.COMPLETED"
@@ -43,40 +46,30 @@
   {
    "pregunta": "¿Qué tablas no se actualizaron hoy?",
    "texto": [
-    "Quieres saber qué tablas no se actualizaron correctamente hoy, mostrando aquellas que tienen un estado diferente a 'OK' en la última verificación de frescura o que no tienen registros de actualización para hoy.",
-    "Hoy aparecen **5 tablas** sin actualización de hoy en el control de frescura, aunque en todas el último estado visible es **OK** y la última ejecución registrada fue **2026-11-29 22:12 UTC**. Ejemplos incluyen:\n- **bronze.collection_actions** — estado **OK**\n- **bronze.core_loans** — estado **OK**\n- **bronze.payment_events** — estado **OK**\n- **gold.portfolio_snapshot** — estado **OK**\n- **silver.payments** — estado **OK**\nEsto sugiere una demora general del refresco de hoy más que una falla puntual de calidad en una tabla específica."
+    "Quieres saber qué tablas no se actualizaron hoy, mostrando el nombre de cada tabla y la fecha de su última actualización.",
+    "Hoy no se actualizaron **4 tablas** en `conciliacion_core`; su última actualización fue el **2026-11-29 22:06:36 UTC**. Esto sugiere una falta de carga pareja en ese conjunto, así que el siguiente paso es revisar el runbook y la ejecución que alimenta estas tablas:\n- **installments_paid_vs_payments** — última actualización: **2026-11-29 22:06:36 UTC**\n- **installments** — última actualización: **2026-11-29 22:06:36 UTC**\n- **loans** — última actualización: **2026-11-29 22:06:36 UTC**\n- **clients** — última actualización: **2026-11-29 22:06:36 UTC**"
    ],
-   "sql": "WITH `freshness_checks` AS ( SELECT `target`, `status`, `run_ts`, ROW_NUMBER() OVER (PARTITION BY `target` ORDER BY `run_ts` DESC) AS `rn` FROM `andes_credito_dev`.`ops`.`data_quality_results` WHERE LOWER(`check_name`) LIKE '%fresc%' ), `latest` AS ( SELECT `target`, `status`, `run_ts` FROM `freshness_checks` WHERE `rn` = 1 ) SELECT `target`, `status`, `run_ts` FROM `latest` WHERE CAST(`run_ts` AS DATE) < current_date() OR (CAST(`run_ts` AS DATE) = current_date() AND `status` <> 'OK') ORDER BY `run_ts` DESC, `target`",
+   "sql": "SELECT `tabla`, MAX(`extracted_at`) AS `ultima_actualizacion` FROM `andes_credito_dev`.`ops`.`conciliacion_core` GROUP BY `tabla` HAVING CAST(MAX(`extracted_at`) AS DATE) < current_date() ORDER BY `ultima_actualizacion` ASC",
    "columnas": [
-    "target",
-    "status",
-    "run_ts"
+    "tabla",
+    "ultima_actualizacion"
    ],
    "filas": [
     [
-     "bronze.collection_actions",
-     "OK",
-     "2026-11-29T22:12:14.092Z"
+     "installments_paid_vs_payments",
+     "2026-11-29T22:06:36.011Z"
     ],
     [
-     "bronze.core_loans",
-     "OK",
-     "2026-11-29T22:12:14.092Z"
+     "installments",
+     "2026-11-29T22:06:36.011Z"
     ],
     [
-     "bronze.payment_events",
-     "OK",
-     "2026-11-29T22:12:14.092Z"
+     "loans",
+     "2026-11-29T22:06:36.011Z"
     ],
     [
-     "gold.portfolio_snapshot",
-     "OK",
-     "2026-11-29T22:12:14.092Z"
-    ],
-    [
-     "silver.payments",
-     "OK",
-     "2026-11-29T22:12:14.092Z"
+     "clients",
+     "2026-11-29T22:06:36.011Z"
     ]
    ],
    "estado": "MessageStatus.COMPLETED"
@@ -84,13 +77,13 @@
   {
    "pregunta": "¿Cómo dio la conciliación entre el core y el lakehouse?",
    "texto": [
-    "Quieres ver cómo fue la conciliación entre el core y el lakehouse en la última extracción disponible, mostrando para cada tabla la cantidad de filas y montos reportados por ambos sistemas, las diferencias entre ellos y un estado que indica si coinciden o hay diferencias.",
-    "La última conciliación entre core y lakehouse mostró **4 tablas**: **2 OK** y **2 marcadas con diferencia**. En detalle:\n- **clients**: mismas filas en ambos lados (**47.492**), pero quedó marcada como **DIFERENCIA** porque los montos están vacíos.\n- **installments_paid_vs_payments**: mismos montos (**13.803.132.649,00**) y diferencia de montos **0,00**, pero quedó como **DIFERENCIA** porque no hay conteo de filas.\n- **installments**: **OK**, con **507.348** filas y monto conciliado de **28.468.281.185,00**.\n- **loans**: **OK**, con **45.700** filas y monto conciliado de **19.323.363.000,00**.\nComo insight, las diferencias visibles no muestran desvíos numéricos: parecen explicarse por datos faltantes en una de las métricas de control, así que el siguiente paso es revisar el runbook de conciliación para completar esos campos."
+    "Quieres ver el resultado más reciente de la conciliación entre el core y el lakehouse, mostrando para cada tabla la cantidad de filas y montos reportados por ambos sistemas, la diferencia entre ellos y un estado que indica si coinciden o hay diferencias.",
+    "La última conciliación entre **core** y **lakehouse** dio **3 tablas OK** y **1 con diferencia**. La diferencia está en **installments_paid_vs_payments**: los **montos coinciden** en **13.803.132.649,00**, pero no hay conteos de filas informados en core ni en lakehouse, por eso quedó como **DIFERENCIA**.\n\nComo referencia, las otras tablas conciliaron sin diferencias: **clients** (**47.492** filas), **installments** (**507.348** filas y **28.468.281.185,00**), y **loans** (**45.700** filas y **19.323.363.000,00**)."
    ],
-   "sql": "WITH `ultima_corrida` AS (\n  SELECT MAX(`extracted_at`) AS `max_extracted_at`\n  FROM `andes_credito_dev`.`ops`.`conciliacion_core`\n  WHERE `extracted_at` IS NOT NULL\n), `base` AS (\n  SELECT\n    `tabla`,\n    `extracted_at`,\n    `core_filas`,\n    `silver_filas`,\n    (`silver_filas` - `core_filas`) AS `diff_filas`,\n    `core_suma`,\n    `silver_suma`,\n    (`silver_suma` - `core_suma`) AS `diff_montos`,\n    CASE\n      WHEN `silver_filas` = `core_filas` AND `silver_suma` = `core_suma` THEN 'OK'\n      ELSE 'DIFERENCIA'\n    END AS `estado`\n  FROM `andes_credito_dev`.`ops`.`conciliacion_core`\n  WHERE `extracted_at` = (SELECT `max_extracted_at` FROM `ultima_corrida`)\n    AND `tabla` IS NOT NULL\n)\nSELECT\n  `tabla`,\n  `extracted_at`,\n  `core_filas`,\n  `silver_filas`,\n  `diff_filas`,\n  `core_suma`,\n  `silver_suma`,\n  `diff_montos`,\n  `estado`\nFROM `base`\nORDER BY CASE WHEN `estado` = 'DIFERENCIA' THEN 0 ELSE 1 END, `tabla`",
+   "sql": "WITH `ultima` AS ( SELECT MAX(`extracted_at`) AS `max_extracted_at` FROM `andes_credito_dev`.`ops`.`conciliacion_core` WHERE `extracted_at` IS NOT NULL ) SELECT `c`.`extracted_at`, `c`.`tabla`, `c`.`core_filas`, `c`.`silver_filas`, (`c`.`silver_filas` - `c`.`core_filas`) AS `diff_filas`, `c`.`core_suma`, `c`.`silver_suma`, CASE WHEN `c`.`core_suma` IS NULL AND `c`.`silver_suma` IS NULL THEN CAST(0 AS DECIMAL(28,2)) WHEN `c`.`core_suma` IS NULL OR `c`.`silver_suma` IS NULL THEN NULL ELSE (`c`.`silver_suma` - `c`.`core_suma`) END AS `diff_montos`, CASE WHEN `c`.`core_filas` = `c`.`silver_filas` AND ((`c`.`core_suma` IS NULL AND `c`.`silver_suma` IS NULL) OR `c`.`core_suma` = `c`.`silver_suma`) THEN 'OK' ELSE 'DIFERENCIA' END AS `estado` FROM `andes_credito_dev`.`ops`.`conciliacion_core` AS `c` INNER JOIN `ultima` AS `u` ON `c`.`extracted_at` = `u`.`max_extracted_at` WHERE `c`.`tabla` IS NOT NULL ORDER BY CASE WHEN `c`.`core_filas` = `c`.`silver_filas` AND ((`c`.`core_suma` IS NULL AND `c`.`silver_suma` IS NULL) OR `c`.`core_suma` = `c`.`silver_suma`) THEN 1 ELSE 0 END ASC, ABS(`c`.`silver_filas` - `c`.`core_filas`) DESC, ABS(COALESCE(`c`.`silver_suma`, 0) - COALESCE(`c`.`core_suma`, 0)) DESC, `c`.`tabla` ASC",
    "columnas": [
-    "tabla",
     "extracted_at",
+    "tabla",
     "core_filas",
     "silver_filas",
     "diff_filas",
@@ -101,19 +94,8 @@
    ],
    "filas": [
     [
-     "clients",
      "2026-11-29T22:06:36.011Z",
-     "47492",
-     "47492",
-     "0",
-     null,
-     null,
-     null,
-     "DIFERENCIA"
-    ],
-    [
      "installments_paid_vs_payments",
-     "2026-11-29T22:06:36.011Z",
      null,
      null,
      null,
@@ -123,8 +105,19 @@
      "DIFERENCIA"
     ],
     [
-     "installments",
      "2026-11-29T22:06:36.011Z",
+     "clients",
+     "47492",
+     "47492",
+     "0",
+     null,
+     null,
+     "0.00",
+     "OK"
+    ],
+    [
+     "2026-11-29T22:06:36.011Z",
+     "installments",
      "507348",
      "507348",
      "0",
@@ -134,8 +127,8 @@
      "OK"
     ],
     [
-     "loans",
      "2026-11-29T22:06:36.011Z",
+     "loans",
      "45700",
      "45700",
      "0",
