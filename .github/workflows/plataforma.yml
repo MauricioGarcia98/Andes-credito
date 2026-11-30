@@ -30,11 +30,11 @@ jobs:
     timeout-minutes: 240
     env:
       # IDs de la identidad OIDC (no son secretos: sin el token que GitHub emite para este repo no sirven).
-      # Las variables del repo, si existen, tienen prioridad.
-      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID || '6c7bfe9d-9811-41cf-a150-c38015e865c0' }}
-      AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID || 'c65147a8-f540-4152-badb-6ee658e6f897' }}
-      AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID || 'a81df133-c577-453c-b037-c7503a161f06' }}
-      AZURE_DOMAIN: ${{ vars.AZURE_DOMAIN || 'nahu98garciagmail.onmicrosoft.com' }}
+      # Se configuran como variables del environment `azure` (ver docs/plataforma.md).
+      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID }}
+      AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID }}
+      AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      AZURE_DOMAIN: ${{ vars.AZURE_DOMAIN }}
       NEON_API_KEY: ${{ secrets.NEON_API_KEY || secrets.NEON }}
       BUDGET_EMAIL: ${{ vars.BUDGET_EMAIL }}
       NOTIFICATION_EMAIL: ${{ vars.BUDGET_EMAIL }}
