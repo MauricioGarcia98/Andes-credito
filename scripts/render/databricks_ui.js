@@ -158,6 +158,12 @@ async function login(page, startUrl = host + '/', destino = host) {
     if (/Correcto|Success|correctamente|successfully|agregada|added/i.test(texto) && await clickRol(page, /^(Listo|Hecho|Done)$/i)) { continue; }
     const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
     if (err) console.log('login: aviso de Microsoft:', err.trim().slice(0, 200));
+    // Campaña "registrá Microsoft Authenticator" (se puede posponer): Omitir / Ahora no
+    if (page.url().includes('RegistrationCampaign') || /Omitir por ahora|Ahora no|Not now|Skip for now/i.test(texto)) {
+      if (await clickRol(page, /^(Omitir( por ahora)?|Ahora no|Not now|Skip for now|Más tarde|Ask later)$/i, 1500)) {
+        console.log('login: campaña de Authenticator pospuesta'); continue;
+      }
+    }
     if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later"), a:has-text("Skip for now")', 1000)) {
       continue;                                       // "Más información requerida" (MFA posponible)
     }

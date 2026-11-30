@@ -12,7 +12,7 @@ on:
       accion:
         description: "Qué hacer"
         type: choice
-        options: [up, capturas, diagnostico, down]
+        options: [up, capturas, portal, diagnostico, down]
         default: up
   push:
     paths: [infra/estado.yml]
@@ -85,7 +85,7 @@ jobs:
 
       # ------------------------------------------------------------------ UP
       - name: "1. Neon: proyecto del core"
-        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico'
+        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico' || steps.q.outputs.accion == 'portal'
         run: python infra/neon/neon.py up
 
       - name: "2. Core: 16 meses de historia (escenario revelado, determinístico)"
@@ -93,7 +93,7 @@ jobs:
         run: python -m generators.seed --reset --escenario revelado --now "$SIM_NOW"
 
       - name: "3. Azure: infraestructura con Terraform (infra/terraform)"
-        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico'
+        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico' || steps.q.outputs.accion == 'portal'
         run: |
           set -o pipefail
           bash infra/terraform/tf.sh apply 2>&1 | tee /tmp/tf-apply.log
@@ -106,7 +106,7 @@ jobs:
           echo "::error::La API no respondió en $API_URL/health"; exit 1
 
       - name: "5. Databricks: warehouse, storage, catálogo, secretos, grupos, usuario de capturas"
-        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico'
+        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico' || steps.q.outputs.accion == 'portal'
         run: python scripts/plataforma/databricks_azure.py setup
 
       - name: "6. Bundle: pipeline, jobs, dashboard, alertas"
@@ -145,9 +145,10 @@ jobs:
             "¿Qué falló en las últimas 24 horas?" "¿Qué tablas no se actualizaron hoy?" "¿Cómo dio la conciliación entre el core y el lakehouse?" || true
 
       - name: "10. Capturas (interfaz web + API + recursos de Azure)"
-        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas'
+        if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'portal'
         run: |
           [ -n "${CAP_PASS:-}" ] || python scripts/plataforma/databricks_azure.py demo-user || true
+          [ "${{ steps.q.outputs.accion }}" = "portal" ] && export CAPTURAS_SOLO=portal
           python scripts/plataforma/capturas.py
 
       - name: "Diagnóstico: errores reales del job y del pipeline en Databricks"
@@ -155,7 +156,7 @@ jobs:
         run: python scripts/plataforma/diagnostico.py || true
 
       - name: Guardar capturas y respuestas en el repo
-        if: always() && (steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas')
+        if: always() && (steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'portal')
         run: |
           git config user.name "andes-credito-bot"; git config user.email "actions@users.noreply.github.com"
           git add docs/capturas/azure docs/casos/genie_respuestas/azure 2>/dev/null || true

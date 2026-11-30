@@ -70,14 +70,15 @@ def portal_targets() -> list[dict]:
     base = f"https://portal.azure.com/#@{dom}/resource/subscriptions/{sub}/resourceGroups/{rg}"
     prov = f"{base}/providers"
     paginas = [
-        ("50-portal-resource-group", f"{base}/overview"),
+        # la primera página del portal absorbe el login (y la campaña de Authenticator): el resource group va al final
         ("51-portal-databricks", f"{prov}/Microsoft.Databricks/workspaces/dbw-andescredito/overview"),
         ("52-portal-eventhubs", f"{prov}/Microsoft.EventHub/namespaces/{os.getenv('EVENTHUBS_NAMESPACE')}/overview"),
         ("53-portal-container-app", f"{prov}/Microsoft.App/containerApps/{os.getenv('APP')}/overview"),
         ("54-portal-storage", f"{prov}/Microsoft.Storage/storageAccounts/{os.getenv('STORAGE_ACCOUNT')}/containersList"),
         ("55-portal-key-vault", f"{prov}/Microsoft.KeyVault/vaults/{os.getenv('KEY_VAULT')}/overview"),
         ("56-portal-access-connector", f"{prov}/Microsoft.Databricks/accessConnectors/ac-andescredito/overview"),
-        ("57-portal-deployments", f"{base}/deployments"),
+        ("57-portal-iam", f"{base}/users"),
+        ("50-portal-resource-group", f"{base}/overview"),
     ]
     return [{"name": n, "url": u, "wait": 20000} for n, u in paginas]
 
@@ -140,6 +141,15 @@ td{{border-bottom:1px solid #eef1f5;padding:6px 7px}}.note{{font-size:12px;color
 def main() -> None:
     w = WorkspaceClient()
     OUT.mkdir(parents=True, exist_ok=True)
+    solo_portal = os.getenv("CAPTURAS_SOLO") == "portal"   # acción `portal`: solo las páginas del portal de Azure
+    if solo_portal:
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump(portal_targets(), f, ensure_ascii=False)
+        r = subprocess.run(["node", "scripts/render/databricks_ui.js", f.name, str(OUT)], cwd=ROOT,
+                           env={**os.environ, "DBX_HOST": os.environ["DATABRICKS_HOST"]})
+        if r.returncode:
+            print("::warning::las capturas del portal fallaron (ver log)")
+        return
     env = {**os.environ, "EVIDENCE_OUT": str(OUT), "EVIDENCE_LABEL": "workspace Azure Databricks",
            "EVIDENCE_GENIE": str(ROOT / "docs" / "casos" / "genie_respuestas" / "azure"), "EVIDENCE_SIN_NOTAS": "1",
            "EVIDENCE_DATA": str(ROOT / "data" / "azure")}
