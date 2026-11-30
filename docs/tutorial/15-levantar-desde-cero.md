@@ -243,7 +243,7 @@ puede hacer por código**.
 Portal → **Grupos de recursos** → `rg-andescredito`: Event Hubs, Container Apps, registro de imágenes, Key Vault,
 storage, Access Connector y el workspace de Databricks (y un `rg-andescredito-tfstate` con el estado de Terraform).
 
-![Resource group](../capturas/azure/50-portal-resource-group.png)
+![Recursos de Azure](../capturas/azure/39-azure-recursos.png)
 
 ### F2. En Databricks
 

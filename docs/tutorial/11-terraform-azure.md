@@ -93,7 +93,7 @@ La salida real de `terraform apply` de la corrida y los recursos que maneja Terr
 
 Y en el portal de Azure (capturas reales con un usuario de solo lectura):
 
-![Resource group](../capturas/azure/50-portal-resource-group.png)
+![Container App](../capturas/azure/53-portal-container-app.png)
 ![Databricks](../capturas/azure/51-portal-databricks.png)
 ![Event Hubs](../capturas/azure/52-portal-eventhubs.png)
 ![Key Vault](../capturas/azure/55-portal-key-vault.png)

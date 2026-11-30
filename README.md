@@ -43,8 +43,8 @@ fuente; presupuesto del buró; y el análisis de *por qué* subió la mora, vali
 | ![](docs/capturas/azure/40-ui-genie.png) | ![](docs/capturas/azure/43-ui-genie.png) |
 | **Unity Catalog: esquema gold** | **Linaje: quién depende del snapshot** |
 | ![](docs/capturas/azure/35-ui-catalogo.png) | ![](docs/capturas/azure/36-ui-linaje.png) |
-| **Azure: todo en un resource group** | **Terraform: salida real del `apply`** |
-| ![](docs/capturas/azure/50-portal-resource-group.png) | ![](docs/capturas/azure/37-terraform-apply.png) |
+| **Azure Databricks en el portal** | **Terraform: salida real del `apply`** |
+| ![](docs/capturas/azure/51-portal-databricks.png) | ![](docs/capturas/azure/37-terraform-apply.png) |
 
 Todas las capturas: [`docs/capturas/azure/`](docs/capturas/azure/) · Cómo las saca un robot con login de Entra ID
 y verificación en dos pasos: [tutorial, capítulo 13](docs/tutorial/13-capturas.md).
