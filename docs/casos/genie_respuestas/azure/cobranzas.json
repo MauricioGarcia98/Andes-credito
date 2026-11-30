@@ -1,16 +1,15 @@
 {
  "agente": "AndesCrédito · Cobranzas",
- "fecha": "2026-11-30T00:27:36.680233+00:00",
+ "fecha": "2026-11-30T01:07:31.602906+00:00",
  "respuestas": [
   {
    "pregunta": "¿El banco nos está fallando con los débitos?",
    "texto": [
-    "Quieres ver las tasas de rechazo de débitos automáticos por banco para el último mes disponible, separando los rechazos por motivo: error del banco y fondos insuficientes. Además, quieres conocer el porcentaje de recupero en los 30 días siguientes para cada tipo de rechazo.",
-    "No se ve una falla del banco en el último mes disponible (**2026-11**): la **tasa de error del banco es 0% en las 5 entidades** mostradas, mientras que los rechazos observados vienen por **falta de fondos** y se mueven entre **6,77%** y **7,31%**.\n\nEjemplos incluyen:\n- **Banco Cuyo**: error banco **0,0%**; sin fondos **7,31%**\n- **Banco del Plata**: error banco **0,0%**; sin fondos **7,19%**\n- **Banco Pampa**: error banco **0,0%**; sin fondos **7,00%**\n- **Billetera Ñandú**: error banco **0,0%**; sin fondos **6,85%**\n- **Banco Austral**: error banco **0,0%**; sin fondos **6,77%**\n\nEn esta muestra completa de 5 bancos, el problema aparece del lado de **fondos insuficientes del cliente**, no del banco."
+    "Quieres ver las tasas de rechazo de débitos automáticos por banco en el último mes disponible, separando los rechazos por motivo: errores del banco y fondos insuficientes. Además, quieres conocer el porcentaje de recupero en los 30 días siguientes para cada tipo de rechazo.",
+    "En el último mes disponible, **no se observan fallas del banco** en ninguno de los 5 bancos mostrados: la **tasa de error del banco es 0,0%** en todos los casos. Lo que sí aparece son rechazos por **fondos insuficientes** de entre **6,77% y 7,31%**, así que en esta muestra el problema viene del lado del cliente y no del banco.\n\nEjemplos incluyen:\n- **Banco Cuyo**: error banco **0,0%**; sin fondos **7,31%**\n- **Banco del Plata**: error banco **0,0%**; sin fondos **7,19%**\n- **Banco Pampa**: error banco **0,0%**; sin fondos **7,00%**\n- **Billetera Ñandú**: error banco **0,0%**; sin fondos **6,85%**\n- **Banco Austral**: error banco **0,0%**; sin fondos **6,77%**"
    ],
-   "sql": "WITH `ultimo_mes` AS (\n  SELECT MAX(`mes`) AS `mes`\n  FROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco`\n  WHERE `mes` IS NOT NULL\n)\nSELECT\n  d.`mes`,\n  d.`bank`,\n  d.`tasa_error_banco`,\n  d.`tasa_sin_fondos`,\n  d.`recupero_30d_error_banco`,\n  d.`recupero_30d_sin_fondos`\nFROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco` d\nINNER JOIN `ultimo_mes` u\n  ON d.`mes` = u.`mes`\nWHERE d.`bank` IS NOT NULL\n  AND d.`mes` IS NOT NULL\nORDER BY d.`tasa_error_banco` DESC, d.`bank` ASC",
+   "sql": "WITH `ultimo_mes` AS (\n  SELECT MAX(`mes`) AS `mes`\n  FROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco`\n  WHERE `mes` IS NOT NULL\n)\nSELECT\n  `c`.`bank`,\n  `c`.`tasa_error_banco`,\n  `c`.`tasa_sin_fondos`,\n  `c`.`recupero_30d_error_banco`,\n  `c`.`recupero_30d_sin_fondos`\nFROM `andes_credito_dev`.`gold`.`caso_debitos_por_banco` AS `c`\nCROSS JOIN `ultimo_mes` AS `u`\nWHERE `c`.`mes` = `u`.`mes`\n  AND `c`.`bank` IS NOT NULL\nORDER BY `c`.`tasa_error_banco` DESC, `c`.`bank` ASC",
    "columnas": [
-    "mes",
     "bank",
     "tasa_error_banco",
     "tasa_sin_fondos",
@@ -19,7 +18,6 @@
    ],
    "filas": [
     [
-     "2026-11-01",
      "Banco Austral",
      "0.0",
      "0.0677361853832442",
@@ -27,7 +25,6 @@
      "0.007894736842105263"
     ],
     [
-     "2026-11-01",
      "Banco Cuyo",
      "0.0",
      "0.07306107156238291",
@@ -35,7 +32,6 @@
      "0.020512820512820513"
     ],
     [
-     "2026-11-01",
      "Banco Pampa",
      "0.0",
      "0.07001924927815206",
@@ -43,7 +39,6 @@
      "0.006872852233676976"
     ],
     [
-     "2026-11-01",
      "Banco del Plata",
      "0.0",
      "0.0719360568383659",
@@ -51,7 +46,6 @@
      "0.006172839506172839"
     ],
     [
-     "2026-11-01",
      "Billetera Ñandú",
      "0.0",
      "0.06847882906429692",
@@ -65,8 +59,7 @@
    "pregunta": "¿Las promesas de pago hacen que los clientes paguen?",
    "texto": [
     "Quieres ver cuántas gestiones hubo y el promedio de pagos realizados en los 15 días siguientes, desglosado por el tramo de días de atraso y el resultado de la gestión (promesa, no contesta, rechaza).",
-    "No se puede afirmar que las promesas **hagan** que paguen: con estos datos solo se ve una **correlación** al comparar clientes con el mismo atraso. Ejemplos incluyen:\n- **01-15 días:** con **PROMESA** pagó en 15 días el **72.4%**, versus **38.1%** en **NO_CONTESTA** y **38.2%** en **RECHAZA**.\n- **16-30 días:** con **PROMESA** pagó el **59.0%**, versus **45.8%** en **NO_CONTESTA** y **45.8%** en **RECHAZA**.\n- **31-60 días:** con **PROMESA** pagó el **34.6%**, versus **18.6%** en **NO_CONTESTA** y **18.9%** en **RECHAZA**.\n- **61+ días:** con **PROMESA** pagó el **10.2%**, casi igual que **NO_CONTESTA** (**10.0%**) y **RECHAZA** (**10.0%**).\nEn los 12 casos mostrados, la ventaja asociada a **PROMESA** es fuerte en mora baja y media, pero prácticamente desaparece en **61+ días**.",
-    "¿Quieres que también compare el pago en 15 días entre gestiones con otros resultados o sin segmentar por tramo de días de atraso?"
+    "No se puede afirmar con estos datos que las promesas **hagan que** los clientes paguen; lo que sí muestran es una **correlación**: dentro del mismo tramo de atraso, quienes tuvieron resultado **PROMESA** pagaron más en 15 días que **NO_CONTESTA** o **RECHAZA**, salvo que en **61+ días** las tasas son casi iguales. Ejemplos incluyen:\n- **01-15 días:** **PROMESA 72.4%** vs **NO_CONTESTA 38.1%** y **RECHAZA 38.2%**\n- **16-30 días:** **PROMESA 59.0%** vs **NO_CONTESTA 45.8%** y **RECHAZA 45.8%**\n- **31-60 días:** **PROMESA 34.6%** vs **NO_CONTESTA 18.6%** y **RECHAZA 18.9%**\n- **61+ días:** **PROMESA 10.2%** vs **NO_CONTESTA 10.0%** y **RECHAZA 10.0%**\n- En los **12 grupos** mostrados, la ventaja de **PROMESA** es fuerte en mora baja y media, pero prácticamente desaparece en mora alta."
    ],
    "sql": "SELECT\n  `tramo_dpd`,\n  `result`,\n  COUNT(*) AS `gestiones`,\n  AVG(`pago_15d`) AS `pago_en_15_dias`\nFROM `andes_credito_dev`.`gold`.`caso_gestiones_resultado`\nWHERE `result` IN ('PROMESA', 'NO_CONTESTA', 'RECHAZA')\n  AND `tramo_dpd` IS NOT NULL\n  AND `result` IS NOT NULL\nGROUP BY `tramo_dpd`, `result`\nORDER BY `tramo_dpd` ASC, `result` ASC",
    "columnas": [
@@ -154,10 +147,10 @@
   {
    "pregunta": "¿La lista de cobranza funciona?",
    "texto": [
-    "Quieres ver cómo funciona la lista de cobranza evaluando el desempeño de los préstamos agrupados por decil de prioridad.",
-    "Sí, **la lista de cobranza parece funcionar**: al comparar el backtest por deciles, los primeros deciles concentran mucho más recupero esperado y también más dinero efectivamente cobrado a 30 días que los últimos.\n\nAlgunos valores representativos son:\n- **Decil 1**: **$126,4M** cobrados en 30 días, **$103,8 mil** por préstamo en promedio y **54,4%** de tasa de pago.\n- **Decil 2**: **$95,8M** cobrados, **$78,9 mil** por préstamo y **56,2%** de tasa de pago.\n- **Decil 3**: **$81,3M** cobrados, **$67,0 mil** por préstamo y **60,0%** de tasa de pago.\n- **Decil 9**: **$29,0M** cobrados, **$24,1 mil** por préstamo y **56,4%** de tasa de pago.\n- **Decil 10**: **$23,3M** cobrados, **$19,3 mil** por préstamo y **52,7%** de tasa de pago.\n\nComo insight, aunque la tasa de pago a 30 días se mueve en una banda relativamente pareja (52,7% a 60,0%), el monto recuperado cae fuerte del decil 1 al 10, lo que es consistente con una lista que prioriza mejor por **recupero esperado en pesos** y no solo por probabilidad de pago."
+    "Quieres ver cómo funciona la lista de cobranza evaluando el desempeño de los préstamos agrupados por deciles de prioridad. La consulta muestra para cada decil la cantidad de préstamos, la tasa promedio de pago en 30 días, el total y promedio cobrado en 30 días, y los promedios de probabilidad de pago y recupero esperado.",
+    "Sí, **la lista parece funcionar**: en el backtest, los primeros deciles concentran mucho más recupero en 30 días que los últimos, lo que es consistente con una priorización útil por recupero esperado. Ejemplos incluyen:\n- **Decil 1**: cobró **$126,4M** en total y **$103,8 mil** por préstamo, con **54,4%** de pago a 30 días.\n- **Decil 2**: cobró **$95,8M** en total y **$78,9 mil** por préstamo, con **56,2%** de pago a 30 días.\n- **Decil 3**: tuvo la **mayor tasa de pago** a 30 días, con **60,0%**, y **$67,0 mil** promedio cobrado por préstamo.\n- **Decil 9**: bajó a **$29,0M** totales y **$24,1 mil** por préstamo, con **56,4%** de pago a 30 días.\n- **Decil 10**: fue el más bajo, con **$23,3M** totales, **$19,3 mil** por préstamo y **52,7%** de pago a 30 días.\n\nEn los 10 deciles, el monto cobrado promedio cae de forma sostenida desde **$103,8 mil** hasta **$19,3 mil**, así que la lista ordena mejor por **plata recuperada** que por tasa de pago pura."
    ],
-   "sql": "SELECT\n  caso_backtest_priorizacion.decil AS decil,\n  COUNT(*) AS prestamos,\n  AVG(caso_backtest_priorizacion.pago_30d) AS tasa_pago_30d,\n  SUM(caso_backtest_priorizacion.cobrado_30d) AS cobrado_30d_total,\n  AVG(caso_backtest_priorizacion.cobrado_30d) AS cobrado_30d_promedio,\n  AVG(caso_backtest_priorizacion.prob_pago) AS prob_pago_promedio,\n  AVG(caso_backtest_priorizacion.recupero_esperado) AS recupero_esperado_promedio\nFROM andes_credito_dev.gold.caso_backtest_priorizacion\nWHERE caso_backtest_priorizacion.decil IS NOT NULL\nGROUP BY caso_backtest_priorizacion.decil\nORDER BY caso_backtest_priorizacion.decil ASC",
+   "sql": "SELECT\n  `decil`,\n  COUNT(*) AS `prestamos`,\n  AVG(`pago_30d`) AS `tasa_pago_30d`,\n  SUM(`cobrado_30d`) AS `cobrado_30d_total`,\n  AVG(`cobrado_30d`) AS `cobrado_30d_promedio`,\n  AVG(`prob_pago`) AS `prob_pago_promedio`,\n  AVG(`recupero_esperado`) AS `recupero_esperado_promedio`\nFROM `andes_credito_dev`.`gold`.`caso_backtest_priorizacion`\nWHERE `decil` IS NOT NULL\nGROUP BY `decil`\nORDER BY `decil` ASC",
    "columnas": [
     "decil",
     "prestamos",
@@ -264,11 +257,10 @@
   {
    "pregunta": "¿A qué 10 clientes llamo primero hoy?",
    "texto": [
-    "Quieres ver los 10 clientes con mayor prioridad para llamar hoy, mostrando su prioridad, ID del préstamo, nombre del cliente, teléfono, días de atraso, monto vencido, probabilidad de pago y recupero esperado.",
-    "¿Quieres que te muestre los 10 clientes con mayor monto vencido en lugar de por prioridad?",
-    "Hoy, los **10 clientes para llamar primero** según la prioridad vigente son estos ejemplos:\n- **Prioridad 1:** Benjamin Moreno — **+54 9 11 4758-1611**\n- **Prioridad 2:** Camila Gomez — **+54 9 11 2466-5289**\n- **Prioridad 3:** Alejo Lopez — **+54 9 11 2608-3207**\n- **Prioridad 4:** Lorenzo Morales — **+54 9 11 6422-3931**\n- **Prioridad 5:** Maria Emilia Martinez — **+54 9 11 6957-1912**\n\nEn los 10 casos mostrados, el **recupero esperado** va de **148.837,27** a **181.623,07**, por lo que la lista de hoy está concentrada en cuentas con alto potencial de recupero."
+    "Entiendo que quieres ver los 10 clientes con mayor prioridad para llamar hoy, ordenados según su prioridad asignada.",
+    "Hoy, los **10 primeros clientes** para llamar según la prioridad de la lista son estos ejemplos:\n- **Prioridad 1:** Benjamin Moreno — **+54 9 11 4758-1611**\n- **Prioridad 2:** Camila Gomez — **+54 9 11 2466-5289**\n- **Prioridad 3:** Alejo Lopez — **+54 9 11 2608-3207**\n- **Prioridad 4:** Lorenzo Morales — **+54 9 11 6422-3931**\n- **Prioridad 5:** Maria Emilia Martinez — **+54 9 11 6957-1912**\n\nEn estos 10 casos, el **recupero esperado** va de **148.837,27** a **181.623,07**, por lo que la lista ya viene ordenada para atacar primero los contactos con mayor recupero esperado."
    ],
-   "sql": "SELECT `prioridad`, `loan_id`, `cliente`, `telefono`, `dpd`, `overdue_amount`, `prob_pago`, `recupero_esperado`\nFROM `andes_credito_dev`.`gold`.`priorizacion_cobranza`\nWHERE `snapshot_date` = (SELECT MAX(`snapshot_date`) FROM `andes_credito_dev`.`gold`.`priorizacion_cobranza`)\n  AND `prioridad` IS NOT NULL\nORDER BY `prioridad` ASC\nLIMIT 10",
+   "sql": "SELECT `prioridad`, `loan_id`, `cliente`, `telefono`, `dpd`, `overdue_amount`, `prob_pago`, `recupero_esperado`\nFROM `andes_credito_dev`.`gold`.`priorizacion_cobranza`\nWHERE `prioridad` IS NOT NULL\nORDER BY `prioridad` ASC\nLIMIT 10",
    "columnas": [
     "prioridad",
     "loan_id",
