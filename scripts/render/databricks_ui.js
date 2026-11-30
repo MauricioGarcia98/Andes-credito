@@ -63,10 +63,14 @@ async function enLogin(page) {
     || page.url().includes('login.microsoftonline');
 }
 
-async function login(page) {
-  await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
+async function login(page, startUrl = host + '/', destino = host) {
+  await page.goto(startUrl, { waitUntil: 'domcontentloaded', timeout: 120000 });
   for (let i = 0; i < 80; i++) {                      // máquina de estados del login
     await page.waitForTimeout(2500);
+    // "Elegir una cuenta" (segundo login en la misma sesión, p. ej. el portal de Azure)
+    if (await clickIf(page, `[data-test-id="${process.env.CAP_USER}"], div[role=button]:has-text("${process.env.CAP_USER}"), div[role=listitem]:has-text("${process.env.CAP_USER}")`, 1000)) {
+      console.log('login: elijo la cuenta ya iniciada'); continue;
+    }
     if (await clickIf(page, 'button:has-text("Microsoft Entra ID"), a:has-text("Microsoft Entra ID")', 1500)) {
       continue;                                       // pantalla de login de Databricks
     }
@@ -152,7 +156,7 @@ async function login(page) {
     if (await clickIf(page, 'input[value=Accept], button:has-text("Accept")', 800)) {
       continue;                                       // consentimiento de la app
     }
-    if (page.url().startsWith(host) && !(await enLogin(page))) {
+    if (page.url().startsWith(destino) && !(await enLogin(page))) {
       await page.waitForTimeout(4000);
       if (!(await enLogin(page))) return;            // adentro del workspace
     }
@@ -182,7 +186,17 @@ async function login(page) {
   let ok = 0;
   for (const t of targets) {
     try {
-      await page.goto(host + t.path, { waitUntil: 'domcontentloaded', timeout: 120000 });
+      if (t.url) {                                     // portal de Azure (otra app, mismo usuario de Entra)
+        await page.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 120000 });
+        await page.waitForTimeout(6000);
+        if (await enLogin(page)) await login(page, t.url, 'https://portal.azure.com');
+        for (let k = 0; k < 3; k++) {                  // tour de bienvenida / avisos del portal
+          await page.keyboard.press('Escape').catch(() => {});
+          await clickRol(page, /^(Maybe later|Quizás más tarde|Más tarde|Cancel|Cancelar|Close|Cerrar|Omitir|Skip)$/i, 800);
+        }
+      } else {
+        await page.goto(host + t.path, { waitUntil: 'domcontentloaded', timeout: 120000 });
+      }
       await page.waitForLoadState('networkidle', { timeout: 60000 }).catch(() => {});
       await page.waitForTimeout(t.wait || 8000);
       await clickIf(page, 'button:has-text("Got it"), button:has-text("Entendido"), button[aria-label=Close]', 1000);

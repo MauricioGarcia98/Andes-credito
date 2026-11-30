@@ -190,6 +190,15 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
             az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-pass", "--value", password, "-o", "none")
             # usuario nuevo = sin app de autenticación registrada
             az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-totp", "--value", "none", "-o", "none")
+    # Portal de Azure: rol Lector sobre el resource group del proyecto (solo ver, nada de secretos ni cambios)
+    if os.getenv("RG") and os.getenv("AZURE_SUBSCRIPTION_ID"):
+        try:
+            oid = graph("GET", f"/users/{upn}")["id"]
+            scope = f"/subscriptions/{os.environ['AZURE_SUBSCRIPTION_ID']}/resourceGroups/{os.environ['RG']}"
+            az("role", "assignment", "create", "--assignee-object-id", oid, "--assignee-principal-type", "User",
+               "--role", "Reader", "--scope", scope, "-o", "none")
+        except Exception as exc:  # noqa: BLE001
+            print(f"::warning::no se pudo dar rol Lector al usuario de capturas: {exc}")
     # En el workspace: usuario + grupo admins (ve jobs, pipelines y dashboards del service principal)
     users = list(w.users.list(filter=f'userName eq "{upn}"'))
     uid = users[0].id if users else w.users.create(user_name=upn, display_name="Capturas AndesCrédito").id

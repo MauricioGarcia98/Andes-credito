@@ -94,7 +94,10 @@ jobs:
 
       - name: "3. Azure: infraestructura con Terraform (infra/terraform)"
         if: steps.q.outputs.accion == 'up' || steps.q.outputs.accion == 'capturas' || steps.q.outputs.accion == 'diagnostico'
-        run: bash infra/terraform/tf.sh apply
+        run: |
+          set -o pipefail
+          bash infra/terraform/tf.sh apply 2>&1 | tee /tmp/tf-apply.log
+          terraform -chdir=infra/terraform state list >> /tmp/tf-apply.log 2>/dev/null || true
 
       - name: "4. API de la empresa (Container Apps): esperar a que responda"
         if: steps.q.outputs.accion == 'up'

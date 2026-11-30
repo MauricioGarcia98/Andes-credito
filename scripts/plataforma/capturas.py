@@ -58,7 +58,56 @@ def targets(w: WorkspaceClient) -> list[dict]:
             t.append({"name": f"{n}-ui-genie", "path": f"/genie/rooms/{sid}", "wait": 8000, "genie": q,
                       "genieWait": 100000})
             n += 1
+    t.extend(portal_targets())
     return t
+
+
+def portal_targets() -> list[dict]:
+    """Páginas reales del portal de Azure (el usuario de capturas tiene rol Lector sobre el resource group)."""
+    dom, sub, rg = os.getenv("AZURE_DOMAIN"), os.getenv("AZURE_SUBSCRIPTION_ID"), os.getenv("RG")
+    if not (dom and sub and rg):
+        return []
+    base = f"https://portal.azure.com/#@{dom}/resource/subscriptions/{sub}/resourceGroups/{rg}"
+    prov = f"{base}/providers"
+    paginas = [
+        ("50-portal-resource-group", f"{base}/overview"),
+        ("51-portal-databricks", f"{prov}/Microsoft.Databricks/workspaces/dbw-andescredito/overview"),
+        ("52-portal-eventhubs", f"{prov}/Microsoft.EventHub/namespaces/{os.getenv('EVENTHUBS_NAMESPACE')}/overview"),
+        ("53-portal-container-app", f"{prov}/Microsoft.App/containerApps/{os.getenv('APP')}/overview"),
+        ("54-portal-storage", f"{prov}/Microsoft.Storage/storageAccounts/{os.getenv('STORAGE_ACCOUNT')}/containersList"),
+        ("55-portal-key-vault", f"{prov}/Microsoft.KeyVault/vaults/{os.getenv('KEY_VAULT')}/overview"),
+        ("56-portal-access-connector", f"{prov}/Microsoft.Databricks/accessConnectors/ac-andescredito/overview"),
+        ("57-portal-deployments", f"{base}/deployments"),
+    ]
+    return [{"name": n, "url": u, "wait": 20000} for n, u in paginas]
+
+
+def terraform_captura() -> None:
+    """Terminal con la salida REAL de `terraform apply` de esta corrida (paso 3 del workflow)."""
+    log = Path(os.getenv("TF_LOG_FILE", "/tmp/tf-apply.log"))
+    if not log.exists():
+        return
+    import re
+    lineas = [re.sub(r"\x1b\[[0-9;]*m", "", x) for x in log.read_text(errors="ignore").splitlines()]
+    utiles = [x for x in lineas if re.search(r"(Creating|Creation complete|Plan:|Apply complete|will be created|==>|Still creating)", x)]
+    utiles = [x for x in utiles if "Still creating" not in x][-48:]
+    estado = [x for x in lineas if x.startswith(("azurerm_", "random_"))][:40]
+    def bloque(xs):
+        return "".join(f"<div>{html.escape(x)}</div>" for x in xs)
+    for nombre, titulo, xs in [("37-terraform-apply", "terraform apply (salida real de la corrida)", utiles),
+                               ("38-terraform-state", "terraform state list (recursos que maneja Terraform)", estado)]:
+        if not xs:
+            continue
+        doc = f"""<!doctype html><html><head><meta charset='utf-8'><style>
+body{{margin:0;background:#eef1f5;padding:28px;font-family:Segoe UI,Arial}}
+.win{{max-width:1180px;margin:auto;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.25)}}
+.top{{background:#2d2f36;color:#cfd3da;padding:10px 16px;font-size:13px}}
+.term{{background:#1e1f24;color:#d7dae0;font:12.5px/1.55 Consolas,Menlo,monospace;padding:16px 20px;white-space:pre}}
+</style></head><body><div class='win'><div class='top'>● ● ●&nbsp;&nbsp; {titulo}</div>
+<div class='term'>{bloque(xs)}</div></div></body></html>"""
+        h = OUT / "html" / f"{nombre}.html"
+        h.parent.mkdir(parents=True, exist_ok=True)
+        h.write_text(doc, encoding="utf-8")
 
 
 def recursos_azure() -> None:
@@ -91,6 +140,7 @@ def main() -> None:
            "EVIDENCE_DATA": str(ROOT / "data" / "azure")}
     subprocess.run(["python", "scripts/render/databricks_evidence.py", "--refresh"], check=True, env=env, cwd=ROOT)
     recursos_azure()
+    terraform_captura()
     htmls = sorted(str(p) for p in (OUT / "html").glob("*.html"))
     subprocess.run(["node", "scripts/render/screenshot.js", *htmls], check=True, cwd=ROOT)
 
