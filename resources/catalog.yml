@@ -1,4 +1,4 @@
-# Esquemas y volume. El catálogo se crea una vez a mano (ver "Paso a paso.md"),
+# Esquemas y volume. El catálogo se crea una vez a mano (lo hace scripts/plataforma/databricks_azure.py setup),
 # porque en Azure necesita una managed location.
 resources:
   schemas:

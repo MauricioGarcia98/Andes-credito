@@ -41,6 +41,14 @@ async function codigoFresco(page) {
 }
 function guardarSecreto() {
   if (process.env.TOTP_OUT) fs.writeFileSync(process.env.TOTP_OUT, totpSecret, { mode: 0o600 });
+  // Guardarla en Key Vault YA (si la corrida se corta después, el usuario quedaría con una app registrada y sin clave)
+  if (process.env.KEY_VAULT) {
+    try {
+      require('child_process').execFileSync('az', ['keyvault', 'secret', 'set', '--vault-name', process.env.KEY_VAULT,
+        '-n', 'capturas-totp', '--value', totpSecret, '-o', 'none'], { stdio: 'ignore' });
+      console.log('login: clave TOTP guardada en Key Vault');
+    } catch (e) { console.log('login: no se pudo guardar la clave TOTP en Key Vault'); }
+  }
 }
 async function clickRol(page, re, timeout = 1500) {
   for (const role of ['button', 'link']) {
@@ -57,16 +65,24 @@ async function clicables(page) {
 let ultimoTitulo = '';
 
 async function enLogin(page) {
-  // Pantallas que NO son el workspace: la de Databricks ("Continue with Microsoft Entra ID") o las de Microsoft.
-  const t = await page.content();
-  return /Continue with Microsoft Entra ID|Sign in with Microsoft Entra ID|name="loginfmt"|name="passwd"|login\.microsoftonline/.test(t)
-    || page.url().includes('login.microsoftonline');
+  // ¿Estamos en una pantalla de login? Por URL y por elementos VISIBLES (no por el texto del HTML: el portal de
+  // Azure menciona login.microsoftonline en su propio código y parecía que nunca terminaba el login).
+  if (page.url().includes('login.microsoftonline') || page.url().includes('login.live.com')) return true;
+  const visibles = await page.locator('input[name=loginfmt]:visible, input[name=passwd]:visible, input[type=password]:visible, ' +
+    'button:has-text("Microsoft Entra ID"):visible, a:has-text("Microsoft Entra ID"):visible').count().catch(() => 0);
+  return visibles > 0;
 }
 
-async function login(page) {
-  await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
+let portalListo = false;   // el portal de Azure se loguea una sola vez por sesión
+
+async function login(page, startUrl = host + '/', destino = host) {
+  await page.goto(startUrl, { waitUntil: 'domcontentloaded', timeout: 120000 });
   for (let i = 0; i < 80; i++) {                      // máquina de estados del login
     await page.waitForTimeout(2500);
+    // "Elegir una cuenta" (segundo login en la misma sesión, p. ej. el portal de Azure)
+    if (await clickIf(page, `[data-test-id="${process.env.CAP_USER}"], div[role=button]:has-text("${process.env.CAP_USER}"), div[role=listitem]:has-text("${process.env.CAP_USER}")`, 1000)) {
+      console.log('login: elijo la cuenta ya iniciada'); continue;
+    }
     if (await clickIf(page, 'button:has-text("Microsoft Entra ID"), a:has-text("Microsoft Entra ID")', 1500)) {
       continue;                                       // pantalla de login de Databricks
     }
@@ -142,6 +158,12 @@ async function login(page) {
     if (/Correcto|Success|correctamente|successfully|agregada|added/i.test(texto) && await clickRol(page, /^(Listo|Hecho|Done)$/i)) { continue; }
     const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
     if (err) console.log('login: aviso de Microsoft:', err.trim().slice(0, 200));
+    // Campaña "registrá Microsoft Authenticator" (se puede posponer): Omitir / Ahora no
+    if (page.url().includes('RegistrationCampaign') || /Omitir por ahora|Ahora no|Not now|Skip for now/i.test(texto)) {
+      if (await clickRol(page, /^(Omitir( por ahora)?|Ahora no|Not now|Skip for now|Más tarde|Ask later)$/i, 1500)) {
+        console.log('login: campaña de Authenticator pospuesta'); continue;
+      }
+    }
     if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later"), a:has-text("Skip for now")', 1000)) {
       continue;                                       // "Más información requerida" (MFA posponible)
     }
@@ -152,7 +174,7 @@ async function login(page) {
     if (await clickIf(page, 'input[value=Accept], button:has-text("Accept")', 800)) {
       continue;                                       // consentimiento de la app
     }
-    if (page.url().startsWith(host) && !(await enLogin(page))) {
+    if (page.url().startsWith(destino) && !(await enLogin(page))) {
       await page.waitForTimeout(4000);
       if (!(await enLogin(page))) return;            // adentro del workspace
     }
@@ -182,7 +204,18 @@ async function login(page) {
   let ok = 0;
   for (const t of targets) {
     try {
-      await page.goto(host + t.path, { waitUntil: 'domcontentloaded', timeout: 120000 });
+      if (t.url) {                                     // portal de Azure (otra app, mismo usuario de Entra)
+        await page.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 120000 });
+        await page.waitForTimeout(6000);
+        if (!portalListo && await enLogin(page)) await login(page, t.url, 'https://portal.azure.com');
+        portalListo = true;
+        for (let k = 0; k < 3; k++) {                  // tour de bienvenida / avisos del portal
+          await page.keyboard.press('Escape').catch(() => {});
+          await clickRol(page, /^(Maybe later|Quizás más tarde|Más tarde|Cancel|Cancelar|Close|Cerrar|Omitir|Skip)$/i, 800);
+        }
+      } else {
+        await page.goto(host + t.path, { waitUntil: 'domcontentloaded', timeout: 120000 });
+      }
       await page.waitForLoadState('networkidle', { timeout: 60000 }).catch(() => {});
       await page.waitForTimeout(t.wait || 8000);
       await clickIf(page, 'button:has-text("Got it"), button:has-text("Entendido"), button[aria-label=Close]', 1000);

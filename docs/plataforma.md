@@ -137,4 +137,4 @@ Con `BUDGET_EMAIL`, una alerta avisa al 80 % de USD 30/mes. **Después de sacar 
 
 El workflow es idempotente: corregís y volvés a correr `up`, reusa lo que ya existe (incluidos los secretos de
 Key Vault). Los errores típicos de una primera corrida y cómo se resolvieron están en el
-[Paso a paso](../Paso%20a%20paso.md#11-variante-databricks-free-edition-la-que-está-desplegada).
+[tutorial · 15 · Levantar todo desde cero](tutorial/15-levantar-desde-cero.md) (parte E4).

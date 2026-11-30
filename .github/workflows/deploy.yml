@@ -16,6 +16,7 @@ concurrency: deploy-${{ github.event.inputs.target || 'dev' }}
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    if: ${{ vars.DATABRICKS_HOST != '' }}   # sin Databricks configurado, no intenta desplegar
     environment: ${{ github.event.inputs.target || 'dev' }}
     env:
       TARGET: ${{ github.event.inputs.target || 'dev' }}

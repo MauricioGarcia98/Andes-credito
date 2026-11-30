@@ -165,16 +165,24 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
     # Cambiarle la clave a un usuario existente requiere un rol de directorio que el service principal no tiene
     # (403). Por eso: la clave se guarda en Key Vault al crear el usuario y se reusa; si el usuario existe pero
     # la clave no está, se borra y se recrea (User.ReadWrite.All sí permite crear y borrar).
-    saved = ""
+    saved = totp_saved = ""
     if kv:
         try:
             saved = az("keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-pass", "--query", "value",
                        "-o", "tsv")
         except subprocess.CalledProcessError:
             saved = ""
+        try:
+            totp_saved = az("keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-totp", "--query", "value",
+                            "-o", "tsv")
+        except subprocess.CalledProcessError:
+            totp_saved = ""
     try:
         u = graph("GET", f"/users/{upn}")
-        if saved:
+        oid = u["id"]
+        # Si el usuario ya existía pero no tenemos su clave TOTP, puede tener una app de autenticación registrada que
+        # no podemos usar (el portal de Azure siempre pide el código): se recrea y vuelve a registrarse en el login.
+        if saved and totp_saved not in ("", "none"):
             password = saved
         else:
             graph("DELETE", f"/users/{u['id']}")
@@ -183,13 +191,27 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
-        graph("POST", "/users", {"accountEnabled": True, "displayName": "Capturas AndesCrédito (temporal)",
+        nuevo = graph("POST", "/users", {"accountEnabled": True, "displayName": "Capturas AndesCrédito (temporal)",
                                  "mailNickname": CAP_NICK, "userPrincipalName": upn, "passwordProfile": profile,
                                  "usageLocation": "AR"})
+        oid = nuevo["id"]   # el GET por nombre tarda en ver al usuario recién creado (replicación de Entra ID)
         if kv:
             az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-pass", "--value", password, "-o", "none")
             # usuario nuevo = sin app de autenticación registrada
             az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-totp", "--value", "none", "-o", "none")
+    # Portal de Azure: rol Lector sobre el resource group del proyecto (solo ver, nada de secretos ni cambios)
+    if os.getenv("RG") and os.getenv("AZURE_SUBSCRIPTION_ID"):
+        scope = f"/subscriptions/{os.environ['AZURE_SUBSCRIPTION_ID']}/resourceGroups/{os.environ['RG']}"
+        for intento in range(8):   # un usuario recién creado puede tardar en verse desde Azure RBAC
+            try:
+                az("role", "assignment", "create", "--assignee-object-id", oid, "--assignee-principal-type", "User",
+                   "--role", "Reader", "--scope", scope, "-o", "none")
+                print("usuario de capturas: rol Lector sobre el resource group")
+                break
+            except subprocess.CalledProcessError as exc:
+                if intento == 7:
+                    print(f"::warning::no se pudo dar rol Lector al usuario de capturas: {exc.stderr[-300:]}")
+                time.sleep(15)
     # En el workspace: usuario + grupo admins (ve jobs, pipelines y dashboards del service principal)
     users = list(w.users.list(filter=f'userName eq "{upn}"'))
     uid = users[0].id if users else w.users.create(user_name=upn, display_name="Capturas AndesCrédito").id
