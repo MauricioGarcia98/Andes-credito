@@ -41,6 +41,14 @@ async function codigoFresco(page) {
 }
 function guardarSecreto() {
   if (process.env.TOTP_OUT) fs.writeFileSync(process.env.TOTP_OUT, totpSecret, { mode: 0o600 });
+  // Guardarla en Key Vault YA (si la corrida se corta después, el usuario quedaría con una app registrada y sin clave)
+  if (process.env.KEY_VAULT) {
+    try {
+      require('child_process').execFileSync('az', ['keyvault', 'secret', 'set', '--vault-name', process.env.KEY_VAULT,
+        '-n', 'capturas-totp', '--value', totpSecret, '-o', 'none'], { stdio: 'ignore' });
+      console.log('login: clave TOTP guardada en Key Vault');
+    } catch (e) { console.log('login: no se pudo guardar la clave TOTP en Key Vault'); }
+  }
 }
 async function clickRol(page, re, timeout = 1500) {
   for (const role of ['button', 'link']) {

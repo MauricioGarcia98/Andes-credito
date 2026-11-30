@@ -165,16 +165,23 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
     # Cambiarle la clave a un usuario existente requiere un rol de directorio que el service principal no tiene
     # (403). Por eso: la clave se guarda en Key Vault al crear el usuario y se reusa; si el usuario existe pero
     # la clave no está, se borra y se recrea (User.ReadWrite.All sí permite crear y borrar).
-    saved = ""
+    saved = totp_saved = ""
     if kv:
         try:
             saved = az("keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-pass", "--query", "value",
                        "-o", "tsv")
         except subprocess.CalledProcessError:
             saved = ""
+        try:
+            totp_saved = az("keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-totp", "--query", "value",
+                            "-o", "tsv")
+        except subprocess.CalledProcessError:
+            totp_saved = ""
     try:
         u = graph("GET", f"/users/{upn}")
-        if saved:
+        # Si el usuario ya existía pero no tenemos su clave TOTP, puede tener una app de autenticación registrada que
+        # no podemos usar (el portal de Azure siempre pide el código): se recrea y vuelve a registrarse en el login.
+        if saved and totp_saved not in ("", "none"):
             password = saved
         else:
             graph("DELETE", f"/users/{u['id']}")
