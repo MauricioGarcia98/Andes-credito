@@ -16,6 +16,40 @@ async function clickIf(page, selector, timeout = 4000) {
   try { await page.locator(selector).first().click({ timeout }); return true; } catch { return false; }
 }
 
+
+// ---- Verificación en dos pasos (TOTP, RFC 6238) ------------------------------------------------------------
+// El tenant tiene los "valores predeterminados de seguridad": Microsoft obliga a registrar un segundo factor.
+// Se registra una app de autenticación genérica (TOTP) y el robot calcula los códigos. La clave secreta se
+// guarda en Key Vault (capturas-totp) por capturas.py, nunca en el repo.
+const crypto = require('crypto');
+let totpSecret = (process.env.CAP_TOTP || '').replace(/\s/g, '');
+function totp(secretB32) {
+  const alpha = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+  let bits = '';
+  for (const c of secretB32.toUpperCase().replace(/=+$/, '')) bits += alpha.indexOf(c).toString(2).padStart(5, '0');
+  const key = Buffer.from(bits.match(/.{8}/g).map(b => parseInt(b, 2)));
+  const msg = Buffer.alloc(8);
+  msg.writeBigUInt64BE(BigInt(Math.floor(Date.now() / 1000 / 30)));
+  const h = crypto.createHmac('sha1', key).update(msg).digest();
+  const o = h[h.length - 1] & 0xf;
+  return String((h.readUInt32BE(o) & 0x7fffffff) % 1000000).padStart(6, '0');
+}
+async function codigoFresco(page) {
+  const resto = 30 - (Math.floor(Date.now() / 1000) % 30);
+  if (resto < 6) await page.waitForTimeout(resto * 1000 + 500);   // evitar el borde de la ventana de 30 s
+  return totp(totpSecret);
+}
+function guardarSecreto() {
+  if (process.env.TOTP_OUT) fs.writeFileSync(process.env.TOTP_OUT, totpSecret, { mode: 0o600 });
+}
+async function clickRol(page, re, timeout = 1500) {
+  for (const role of ['button', 'link']) {
+    try { await page.getByRole(role, { name: re }).first().click({ timeout }); return true; } catch {}
+  }
+  return false;
+}
+let ultimoTitulo = '';
+
 async function enLogin(page) {
   // Pantallas que NO son el workspace: la de Databricks ("Continue with Microsoft Entra ID") o las de Microsoft.
   const t = await page.content();
@@ -25,7 +59,7 @@ async function enLogin(page) {
 
 async function login(page) {
   await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
-  for (let i = 0; i < 50; i++) {                      // máquina de estados del login
+  for (let i = 0; i < 80; i++) {                      // máquina de estados del login
     await page.waitForTimeout(2500);
     if (await clickIf(page, 'button:has-text("Microsoft Entra ID"), a:has-text("Microsoft Entra ID")', 1500)) {
       continue;                                       // pantalla de login de Databricks
@@ -54,6 +88,45 @@ async function login(page) {
       } catch (e) { console.log('login: no se pudo escribir el usuario:', String(e).slice(0, 120)); }
       continue;
     }
+    // Log de cada pantalla nueva (sirve para diagnosticar si Microsoft cambia el flujo)
+    const titulo = (await page.locator('h1, h2, [role=heading], #idDiv_SAOTCC_Title').first().innerText({ timeout: 500 }).catch(() => '')).trim();
+    if (titulo && titulo !== ultimoTitulo) { ultimoTitulo = titulo; console.log('login: pantalla →', titulo.slice(0, 80)); }
+    const texto = await page.locator('body').innerText({ timeout: 2000 }).catch(() => '');
+    // (a) Inicio de sesión con el código de la app ya registrada
+    const otc = page.locator('input[name=otc]' + REAL + ', #idTxtBx_SAOTCC_OTC' + REAL);
+    if (await otc.count()) {
+      if (!totpSecret) throw new Error('Microsoft pide el código de la app y no hay clave TOTP guardada (capturas-totp)');
+      console.log('login: código de verificación');
+      await otc.first().fill(await codigoFresco(page));
+      await page.keyboard.press('Enter');
+      await page.waitForTimeout(4000);
+      continue;
+    }
+    // (b) Registro del segundo factor
+    if (await clickRol(page, /otra aplicación de autenticación|different authenticator app/i)) { continue; }
+    if (!totpSecret && await clickRol(page, /No puede escanear|Can.t scan/i)) {
+      await page.waitForTimeout(1500);
+      const t2 = await page.locator('body').innerText().catch(() => '');
+      const m = t2.match(/(?:Clave secreta|Secret key)\s*:?\s*([A-Za-z2-7 ]{16,})/i);
+      if (m) { totpSecret = m[1].replace(/\s/g, ''); guardarSecreto(); console.log('login: app de autenticación registrada (clave guardada)'); }
+      else console.log('login: no encontré la clave secreta en la pantalla');
+      continue;
+    }
+    if (totpSecret && /c[oó]digo de 6 d[ií]gitos|6-digit code|Escriba el c[oó]digo|Enter code/i.test(texto)) {
+      const box = page.locator('input[type=text]' + REAL + ', input[type=tel]' + REAL + ', input[type=number]' + REAL);
+      if (await box.count() && !(await box.first().inputValue().catch(() => 'x'))) {
+        console.log('login: verificando la app de autenticación');
+        await box.first().fill(await codigoFresco(page));
+        await clickRol(page, /^(Siguiente|Next|Comprobar|Verify)$/i) || await page.keyboard.press('Enter');
+        await page.waitForTimeout(4000);
+        continue;
+      }
+    }
+    if (/garantizar la seguridad|secure your account|Más información necesaria|More information required/i.test(texto)
+        && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
+    if (/Aplicación de autenticación|Authenticator app|Configurar la cuenta|Set up your account|Escanear el código QR|Scan the QR code|Microsoft Authenticator/i.test(texto)
+        && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
+    if (/Correcto|Success|correctamente|successfully/i.test(texto) && await clickRol(page, /^(Listo|Hecho|Done)$/i)) { continue; }
     const err = await page.locator('#passwordError, #usernameError, [role=alert]').first().textContent({ timeout: 300 }).catch(() => '');
     if (err) console.log('login: aviso de Microsoft:', err.trim().slice(0, 200));
     if (await clickIf(page, '#btnAskLater, a:has-text("Skip setup"), a:has-text("Ask later"), button:has-text("Ask later"), a:has-text("Skip for now")', 1000)) {

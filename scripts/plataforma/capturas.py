@@ -97,8 +97,13 @@ def main() -> None:
     if os.getenv("CAP_USER") and os.getenv("CAP_PASS"):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
             json.dump(targets(w), f, ensure_ascii=False)
+        totp_out = Path(tempfile.gettempdir()) / "capturas-totp"
         r = subprocess.run(["node", "scripts/render/databricks_ui.js", f.name, str(OUT)], cwd=ROOT,
-                           env={**os.environ, "DBX_HOST": os.environ["DATABRICKS_HOST"]})
+                           env={**os.environ, "DBX_HOST": os.environ["DATABRICKS_HOST"], "TOTP_OUT": str(totp_out)})
+        if totp_out.exists() and os.getenv("KEY_VAULT"):   # clave de la app de autenticación → Key Vault
+            subprocess.run(["az", "keyvault", "secret", "set", "--vault-name", os.environ["KEY_VAULT"],
+                            "-n", "capturas-totp", "--file", str(totp_out), "-o", "none"], check=False)
+            totp_out.unlink()
         if r.returncode:
             print("::warning::las capturas de la interfaz web fallaron (ver log); quedan las de la API")
     else:

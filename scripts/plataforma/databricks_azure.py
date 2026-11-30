@@ -188,6 +188,8 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
                                  "usageLocation": "AR"})
         if kv:
             az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-pass", "--value", password, "-o", "none")
+            # usuario nuevo = sin app de autenticación registrada
+            az("keyvault", "secret", "set", "--vault-name", kv, "-n", "capturas-totp", "--value", "none", "-o", "none")
     # En el workspace: usuario + grupo admins (ve jobs, pipelines y dashboards del service principal)
     users = list(w.users.list(filter=f'userName eq "{upn}"'))
     uid = users[0].id if users else w.users.create(user_name=upn, display_name="Capturas AndesCrédito").id
@@ -200,6 +202,14 @@ def demo_user(w: WorkspaceClient, wh: str | None = None) -> str:
         sql(w, wh, f"GRANT USE CATALOG, USE SCHEMA, SELECT, EXECUTE, READ VOLUME ON CATALOG {CATALOG} TO `{upn}`")
     gh_env("CAP_USER", upn)
     gh_env("CAP_PASS", password, secret=True)
+    totp = ""
+    if kv:
+        try:
+            totp = az("keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-totp", "--query", "value", "-o", "tsv")
+        except subprocess.CalledProcessError:
+            totp = ""
+    if totp and totp != "none":
+        gh_env("CAP_TOTP", totp, secret=True)
     return upn
 
 
