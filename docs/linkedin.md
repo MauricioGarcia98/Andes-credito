@@ -1,6 +1,53 @@
 # Post de LinkedIn
 
-## Versión principal (para publicar)
+## Versión nueva: "lo que me costó" (recomendada)
+
+> Antes de publicar: reemplazá **[USD X]** por el costo real (portal.azure.com → Cost Management → Cost analysis,
+> suscripción del proyecto, del 28 al 30 de noviembre; Azure tarda hasta 24 h en mostrar lo último).
+> Estimación: menos de USD 5 en Azure; Databricks dentro del trial de 14 días; Neon gratis; GitHub Actions dentro
+> de los minutos gratis.
+
+Este proyecto me costó **[USD X]**. Menos que una pizza.
+
+Y no, no es un tutorial copiado. Es la plataforma de datos completa de una fintech, levantada en Azure de verdad, y borrada con un botón cuando terminé.
+
+**La historia:** imaginé una fintech argentina que presta plata a monotributistas y emprendedores. Un día el directorio pregunta: *"¿por qué la mora subió de 5,8 % a 9,2 % en cuatro meses?"*. Y descubre que nadie se pone de acuerdo ni en el número: Riesgo dice una cosa, Cobranzas otra y el dashboard viejo una tercera.
+
+Eso pasa en empresas reales todo el tiempo. Por eso no usé un dataset de Kaggle: **simulé la empresa entera**, con los problemas que tienen los sistemas de verdad:
+🔁 un procesador de pagos que manda el mismo pago dos veces
+⏰ reversos que llegan tres días tarde
+🗑️ una base que borra préstamos sin dejar rastro
+💸 un buró de crédito que cobra cada consulta, aunque falle
+📄 una API que un día cambia sin avisar
+
+Y para que el riesgo de los clientes no fuera inventado, lo conecté con **datos reales de la economía argentina** (INDEC y BCRA).
+
+**Lo que construí:**
+• Ingesta desde Postgres, APIs y pagos en tiempo real (Event Hubs)
+• Un lakehouse en Databricks (bronze → silver → gold) que no cuenta dos veces el mismo pago y detecta los borrados
+• **Una sola definición de mora**, con dueño, que usan igual el dashboard y la IA
+• Tres asistentes de Genie que contestan preguntas de negocio y, cuando la pregunta es ambigua, **preguntan antes de inventar**
+• Controles que comparan cada número contra la fuente, al centavo
+• Toda la infraestructura con Terraform, y GitHub Actions sin una sola contraseña guardada
+
+**La parte que más me gusta:** el simulador eligió en secreto qué le pasó a la empresa y guardó solo una "huella digital" (un hash) de la respuesta. Yo analicé los datos **a ciegas**, publiqué mis conclusiones y recién después abrí el sobre. Encontré las dos causas reales, descarté las otras cuatro... y también me equivoqué en algo, que dejé documentado. Porque eso también es parte del trabajo.
+
+**Lo que aprendí no está en ningún curso:** que el plan Basic de Event Hubs no habla Kafka, que una suscripción nueva de Azure puede venir sin cuota para App Service, o que Microsoft te pide verificación en dos pasos hasta para el robot que saca las capturas. Todo eso está en el repo, con cómo lo resolví.
+
+Las capturas que ves las sacó la propia plataforma. Después borré todo: hoy no me cuesta nada, y se vuelve a levantar igual con un botón.
+
+👉 El código, un tutorial de 15 capítulos para construirlo desde cero y las decisiones técnicas explicadas: [link al repo]
+
+Si trabajás con datos en una fintech, ¿cuántas "moras" distintas tienen en tu empresa? 👇
+
+#DataEngineering #Databricks #Azure #Terraform #Fintech #DataAnalytics
+
+**Imágenes sugeridas (en este orden):** `docs/capturas/azure/34-ui-dashboard.png` (dashboard),
+`40-ui-genie.png` (Genie respondiendo la mora), `33-ui-pipeline.png` (pipeline medallón).
+
+---
+
+## Versión anterior (para publicar)
 
 ¿Por qué subió la mora del 6 % al 9 % en cuatro meses?
 
