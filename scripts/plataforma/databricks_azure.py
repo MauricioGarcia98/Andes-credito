@@ -269,7 +269,7 @@ def setup() -> None:
         gh_env("BUNDLE_VAR_notification_email", os.getenv("NOTIFICATION_EMAIL") or fallback)
     if os.getenv("AZURE_DOMAIN"):
         try:
-            demo_user(w)
+            demo_user(w, wh)
         except Exception as exc:  # noqa: BLE001  (las capturas son opcionales: no frenan el deploy)
             print(f"::warning::usuario de capturas no creado: {exc}")
 

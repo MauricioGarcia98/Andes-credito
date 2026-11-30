@@ -190,7 +190,12 @@ async function login(page) {
         const box = page.locator('textarea').first();
         await box.click({ timeout: 30000 });
         await box.fill(t.genie);
-        await page.keyboard.press('Enter');
+        await page.waitForTimeout(800);
+        // El botón de enviar (flecha) es la forma confiable; Enter a veces solo agrega una línea
+        const enviado = await clickIf(page, 'button[aria-label*="Send" i], button[aria-label*="Enviar" i], button[data-testid*="send" i], button[type=submit]', 3000)
+          || await clickRol(page, /^(Send|Enviar|Submit)$/i, 2000);
+        if (!enviado) { await box.press('Enter'); }
+        console.log('genie: pregunta enviada →', t.genie, enviado ? '(botón)' : '(Enter)');
         await page.waitForTimeout(t.genieWait || 90000);
         await clickIf(page, 'button:has-text("Show code"), button:has-text("Mostrar código")', 2000);
         await page.waitForTimeout(2000);
