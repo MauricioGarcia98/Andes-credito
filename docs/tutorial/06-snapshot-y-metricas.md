@@ -83,8 +83,10 @@ otro usa 1 día de atraso y otro suma entre fechas (error clásico: sumar stocks
 
 ![Dashboard](../capturas/azure/34-ui-dashboard.png)
 
-Mora oficial 9,2 % (5,8 % hace 4 meses) y los gráficos que explican por qué: la política v1 se deteriora mucho
-más rápido que la v2 por cosecha... y la falla de débitos de un banco. Resultados con números:
+Mora oficial 9,2 % (5,8 % hace 4 meses), saldos, y los gráficos por política, rubro y cosecha. **Ojo con leerlo
+rápido**: que la línea de la política v1 esté más alta no prueba que v1 sea peor; sus préstamos son más viejos y una
+cartera madura acumula más mora (maduración). Para eso están las tablas `caso_*`: comparan políticas a la misma
+antigüedad y en la misma época. Resultados con números:
 
 ![Resultados](../capturas/azure/25-resultados.png)
 

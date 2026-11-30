@@ -89,6 +89,14 @@ STORED AS SCD TYPE 1;
 `SEQUENCE BY STRUCT(updated_at, _extracted_at)` desempata: si dos versiones tienen el mismo `updated_at`, gana
 la extraída después. Los duplicados del solapamiento del watermark desaparecen solos.
 
+Además, `silver.loans_history` guarda la **historia del estado** del préstamo en SCD tipo 2, pero solo cuando
+cambia el estado (`TRACK HISTORY ON status`): auditoría de "¿cuándo se canceló?" sin versionar cada cambio menor.
+
+**IA dentro del pipeline**: [`silver/promesas.py`](../../src/pipelines/transformations/silver/promesas.py) usa
+`ai_extract` para sacar **fecha y monto prometidos** del texto libre que escribe el gestor ("dice que paga el
+viernes 50 mil"). Es streaming a propósito: cada nota se procesa **una sola vez** (las AI Functions cobran por
+llamada) y se deduplica por `action_id` dentro de un watermark.
+
 **Pagos** ([`silver/payments.sql`](../../src/pipelines/transformations/silver/payments.sql)): una fila por
 `payment_id`, llegue el evento 1 o 5 veces:
 
