@@ -142,7 +142,7 @@ frescura de los datos, cambios de formato y costos.
 ### Así se ve en la interfaz de Databricks (capturas reales del workspace en Azure)
 
 Estas capturas las sacó el robot entrando a la interfaz web como un usuario más (usuario temporal de Entra ID,
-con contraseña y verificación en dos pasos por app de autenticación; ver el paso 10).
+con contraseña y verificación en dos pasos por app de autenticación; es el paso "10. Capturas" del paso 4).
 
 ![Jobs & Pipelines](capturas/azure/30-ui-jobs.png)
 
