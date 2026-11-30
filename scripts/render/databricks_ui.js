@@ -115,7 +115,7 @@ async function login(page) {
     }
     if (/Elegir un m[eé]todo|Choose a method|Elija un m[eé]todo/i.test(texto)
         && await clickRol(page, /^(Aplicaci[oó]n de autenticaci[oó]n|Authenticator app)/i)) { continue; }
-    if (!totpSecret && await clickRol(page, /No puede escanear|Can.t scan/i)) {
+    if (await clickRol(page, /No puede escanear|Can.t scan/i)) {   // en cada registro hay una clave nueva
       await page.waitForTimeout(1500);
       const t2 = await page.locator('body').innerText().catch(() => '');
       const m = t2.match(/(?:Clave secreta|Secret key)\s*:?\s*([A-Za-z2-7 ]{16,})/i);
@@ -133,6 +133,8 @@ async function login(page) {
         continue;
       }
     }
+    if (totpSecret && /Enter the following into|Introduzca lo siguiente en|Clave secreta|Secret key/i.test(texto)
+        && await clickRol(page, /^(Siguiente|Next)$/i)) { console.log('login: clave copiada, sigo'); continue; }
     if (/garantizar la seguridad|secure your account|Más información necesaria|More information required/i.test(texto)
         && await clickRol(page, /^(Siguiente|Next)$/i)) { continue; }
     if (/Aplicación de autenticación|Authenticator app|Configurar la cuenta|Set up your account|Escanear el código QR|Digitalización del código QR|Scan the QR code/i.test(texto)
@@ -165,6 +167,12 @@ async function login(page) {
   try {
     await login(page);
   } catch (e) {
+    if (totpSecret) {   // nunca dejar la clave TOTP visible en la captura de diagnóstico
+      await page.evaluate(sec => {
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        for (let n; (n = w.nextNode());) if (n.nodeValue.replace(/\s/g, '').toLowerCase().includes(sec.toLowerCase())) n.nodeValue = '••••••••';
+      }, totpSecret).catch(() => {});
+    }
     await page.screenshot({ path: path.join(outDir, 'zz-login-debug.png') }).catch(() => {});
     console.log('LOGIN FALLÓ (ver zz-login-debug.png):', String(e).slice(0, 300));
     await browser.close();
