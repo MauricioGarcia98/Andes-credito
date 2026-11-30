@@ -123,6 +123,24 @@ Un tick en vivo: solicitudes nuevas, pagos aprobados/rechazados/revertidos, gest
 | La carga tardaba minutos | `INSERT` fila a fila | `COPY` en lotes |
 | Cada `up` daba números distintos | aleatoriedad sin semilla y fecha "ahora" | semilla fija + `SIM_NOW` fijo en el workflow |
 
+## Construilo vos, paso a paso
+
+1. **Esquema del core** en `infra/postgres/01_schema.sql`: esquemas `core`, `cobranzas`, `buro`, `sim`; tablas con `NUMERIC(18,2)`, `CHECK` en los estados, `updated_at` con índice en cada tabla, y `core.deleted_records` + trigger `AFTER DELETE` en `loans` (outbox). Hacelo idempotente (`IF NOT EXISTS`).
+   ✅ `psql $PG_DSN -f infra/postgres/01_schema.sql` dos veces seguidas sin error.
+2. **`generators/db.py`**: `apply_schema(conn)` y `copy_rows(conn, table, rows)` con `cursor.copy("COPY ... FROM STDIN")` de psycopg 3.
+3. **`generators/model.py`**, en este orden:
+   - catálogos con pesos (bancos, provincias, rubros, segmentos) y `pick(rng, opciones)`;
+   - `french_schedule(capital, tasa, n, fecha)`: cronograma de cuotas (sistema francés) con `Decimal` y redondeo bancario;
+   - clase `Simulator(seed)` con `random.Random(seed)` y `Faker("es_AR")` sembrado: `_new_client`, `originate` (solicitud → decisión por score/política → préstamo + cronograma), `monthly_default_hazard` y `plan_payments` (para cada cuota: ¿se paga?, ¿cuándo?, ¿rechazo de débito?, ¿reverso?).
+   ✅ Test: `test_model.py` verifica que la suma de cuotas = capital + intereses y que misma semilla → mismos datos.
+4. **Datos macro reales**: `scripts/fetch_public_data.py` baja INDEC/BCRA y genera `generators/data/macro_real.json`; la clase `Macro` lo lee y devuelve el multiplicador por rubro y mes (rezago 2 meses, suavizado 3).
+5. **`generators/escenario.py`**: `Evento(tipo, desde, params, hasta)`, `Escenario` con `sello()` = SHA-256 del JSON canónico; modos `historia`, `ciego` (sorteo + guardar solo el sello) y `revelado` (verifica el sello).
+6. **`generators/seed.py`**: `--reset --escenario <modo> --now <fecha>`; simula mes a mes, carga con `COPY` y escribe los pagos históricos como JSON (son de un sistema externo).
+   ✅ `make seed` → conteos ~47k clientes / ~45k préstamos / ~500k cuotas en unos 3 minutos.
+7. **`generators/sinks.py`**: `FileSink`, `WebhookSink` (firma HMAC), `EventHubsSink` y `DuplicatingSink` (reenvía un % a propósito).
+8. **`generators/live.py`**: `tick()` lee el último instante simulado de `sim.state`, genera lo que pasó desde entonces y lo guarda; `--once` para un solo tick.
+   ✅ `python -m generators.live --once --sink file` dos veces: la segunda no duplica lo de la primera.
+
 ## Para entrevistas
 
 > "Simulé la empresa con un modelo de riesgo que usa datos macro reales de INDEC con rezago, más eventos internos

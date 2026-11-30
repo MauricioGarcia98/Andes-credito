@@ -61,6 +61,14 @@ y del pipeline en Databricks (no hay que entrar a la interfaz para saber qué pa
 
 ![Corrida de GitHub Actions](../capturas/guia/g04-github-corrida.png)
 
+## Construilo vos, paso a paso
+
+1. **`ci.yml`**: en `pull_request` y `push` a main; servicio Postgres; pasos: checkout → Java 17 → uv → instalar → `ruff check` → dashboard generado = commiteado → `pytest` → búsqueda de secretos con `git grep` → `uv build`. Job aparte para `terraform validate` y otro para `bundle validate` (solo si hay credenciales de Databricks).
+2. **`deploy.yml`**: en push a main → `bundle deploy -t dev`; con `workflow_dispatch` y environment `prod` con *required reviewers* → `bundle deploy -t prod`; después vistas/permisos idempotentes y Genie (deploy + evaluación).
+3. **`plataforma.yml`**: `workflow_dispatch` con la acción + `push` con `paths: [infra/estado.yml]`; `permissions: id-token: write, contents: write`; `concurrency: plataforma`; paso "Qué hacer" que decide la acción; `azure/login@v2` con OIDC; los pasos de up/down con `if:` según la acción; paso de diagnóstico `if: failure()`; paso que commitea las capturas con `git pull --rebase` + reintentos.
+4. **`infra/estado.yml`** con `accion: up|capturas|diagnostico|down`.
+   ✅ Cambiá `accion: diagnostico`, hacé push y mirá que se dispare solo.
+
 ## Para entrevistas
 
 > "La CI corre tests de SQL con Spark local y de integración con Postgres real, valida Terraform y el bundle.

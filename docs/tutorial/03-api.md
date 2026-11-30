@@ -101,6 +101,21 @@ En Azure, la misma imagen corre en Container Apps:
 | Event Hubs rechazaba la conexión Kafka | el plan Basic no soporta Kafka | plan **Standard** |
 | Webhooks 401 | se firmaba un JSON distinto al enviado (orden de claves) | firmar exactamente los bytes que se envían (`sort_keys=True`) |
 
+## Construilo vos, paso a paso
+
+1. **`source_apis/app/settings.py`**: configuración por variables de entorno (DSN, secreto de webhooks, clientes OAuth, API keys del buró, conexión de Event Hubs).
+2. **`main.py` con FastAPI** y un pool de conexiones (`psycopg_pool`) creado en el `lifespan`. Primer endpoint: `GET /health`.
+   ✅ `make api` y `curl localhost:8000/health` → `{"status":"ok"}`.
+3. **OAuth2 client-credentials**: `POST /oauth/token` valida `client_id/secret` y devuelve un token firmado (HMAC) con vencimiento; dependencia `oauth_client()` que lo verifica en cada request.
+4. **`GET /cobranzas/v1/gestiones`**: `updated_since`, `cursor`, `limit`; cabecera `X-Total-Count`; cursor = base64 de `(updated_at, action_id)`; orden `ORDER BY updated_at, action_id`; comparación de tuplas.
+   ✅ Test: paginar todo con `limit=7` y verificar que la unión de páginas = el total, sin repetidos.
+5. **Rate limit**: un contador por cliente y minuto; al pasarse, `429` con `Retry-After`.
+6. **`GET /buro/v1/informes/{dni}`**: API key en cabecera, registra cada consulta (con costo) en `buro.queries`, puede demorar o cortar si el caos lo pide.
+7. **`POST /webhooks/pagos`**: HMAC-SHA256 del body con `hmac.compare_digest`, valida campos, agrega `received_at`, publica (Event Hubs o archivo) y responde **202**.
+8. **Caos**: `source_apis/app/chaos.py` guarda en Postgres qué incidentes están activos; `GET/PUT/DELETE /admin/chaos` con un token de admin. Los scripts de `generators/chaos/` los activan.
+9. **`source_apis/Dockerfile`** (python:3.12-slim, `uvicorn source_apis.app.main:app --host 0.0.0.0 --port 8000`).
+   ✅ `docker build -f source_apis/Dockerfile -t andes-api . && docker run -p 8000:8000 --env-file .env andes-api`.
+
 ## Para entrevistas
 
 > "La API imita sistemas externos con sus defectos reales: paginación por cursor que un día cambia, 429, tokens

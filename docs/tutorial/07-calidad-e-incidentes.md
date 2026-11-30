@@ -57,6 +57,14 @@ Y la IA usando esos controles: Genie DataOps respondiendo "¿Qué falló en las 
 Detectó un aviso real: una tasa alta de entregas duplicadas en `bronze.payment_events`. Silver las absorbe (la
 unicidad dio OK), pero el control existe justamente para que alguien investigue por qué el volumen de reenvíos subió.
 
+## Construilo vos, paso a paso
+
+1. **Tabla de resultados** `ops.data_quality_results` (run_id, run_ts, check_name, target, status, observed, expected, details) en el DDL.
+2. **`src/jobs/quality_checks.py`**: una función por control que devuelve `Result(...)`; empezá por conciliación de filas y montos (lee `ops.conciliacion_core`, que arma el pipeline desde los archivos de control), después unicidad, duplicados, frescura (SLA por tabla), `_rescued_data`, expectations (del *event log* del pipeline), costo del buró y credibilidad del snapshot.
+3. **Guardar todo y fallar al final**: `INSERT` de todos los resultados y `raise` si hay algún FAIL (así queda registrado aunque falle).
+   ✅ Forzá un FAIL (por ejemplo, borrá una fila de silver en dev) y verificá que el job falla y manda mail.
+4. **Por cada incidente**, en este orden: script de caos en `generators/chaos/incNN_*.py` → reproducirlo en dev → ver qué control salta → **test que falla** → arreglo → test en verde → deploy → reproceso (job `andes_credito_reprocess_snapshot`) → postmortem en `docs/postmortems/NN-*.md` (sin culpables: qué pasó, impacto, causa raíz, detección, arreglo, qué cambia) → runbook en `docs/runbooks/`.
+
 ## Para entrevistas
 
 > "Cada corrida termina con controles de conciliación contra la fuente, unicidad, frescura, esquema y costo.

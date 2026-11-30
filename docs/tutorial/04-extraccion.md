@@ -173,6 +173,19 @@ En Databricks, cada extractor es una tarea del job (paralelas entre sí):
 | DNIs enmascarados (`***`) en el extractor del buró | la identidad del job no estaba en `pii_readers` y la máscara de columna se aplicaba | agregar la identidad técnica al grupo en el setup |
 | Montos con centavos raros | `float` en el camino | strings en JSON + `DECIMAL(18,2)` en el esquema |
 
+## Construilo vos, paso a paso
+
+1. **`src/andes_credito/landing.py`**: `dumps()` que serializa `Decimal` como string y fechas en ISO UTC; `LandingWriter.write_jsonl(carpeta, filas)` que escribe en un archivo temporal y lo renombra (escritura **atómica**: Auto Loader nunca lee un archivo a medias); `StateStore` para guardar el watermark en la misma landing.
+2. **`src/andes_credito/http.py`**: `RetryPolicy` (intentos, backoff exponencial con jitter, `Retry-After`) y `request_with_retry` que solo reintenta 429/5xx/timeouts.
+   ✅ Test con un servidor falso que responde 429, 429, 200 → 3 intentos y respeta las esperas.
+3. **`extract/core.py`**: por tabla, `SELECT ... WHERE updated_at > %s ORDER BY updated_at` con `watermark - 10 min`, cursor de servidor (`itersize = 20_000`), escribe JSONL con `_op = 'UPSERT'` y `_extracted_at`; después lee `core.deleted_records` por id y emite `_op = 'DELETE'`; al final, archivo de control con conteo y suma por tabla; recién ahí guarda el watermark nuevo.
+   ✅ Correr dos veces seguidas: la segunda trae solo lo de los últimos 10 minutos.
+4. **`clients/collections.py`**: `TokenManager` (renueva antes de vencer), paginación por `next_cursor`, comparación final contra `X-Total-Count` → `IncompleteExtraction` si falta.
+5. **`clients/bureau.py`**: consulta solo DNIs nuevos, corta al llegar a `max_queries`/`max_cost`, sin reintentos.
+6. **`extract/public_data.py`**: ver la sección de datos públicos más arriba.
+7. **Scripts finos en `src/jobs/`** (`extract_core.py`, etc.): parsean argumentos, leen secretos (`dbutils.secrets` en Databricks, variables en local) y llaman a la librería. Nada de lógica acá.
+   ✅ `make extract` → archivos en `data/landing/core/*`, `cobranzas/*`, `public/series`.
+
 ## Para entrevistas
 
 > "El core se extrae incremental por `updated_at` con 10 minutos de solapamiento, porque prefiero duplicar y

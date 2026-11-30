@@ -66,6 +66,17 @@ INDEC) y del salario real (salarios / IPC), descargados de las APIs públicas de
 5. **Fallar fuerte**: los controles de calidad cortan la corrida; un dato dudoso es peor que un dato tarde.
 6. **Costo consciente**: serverless, schedules pausados en dev, presupuesto del buró, `down` al terminar.
 
+## Construilo vos, paso a paso
+
+1. **Escribí el problema en una frase** antes de tocar código ("la mora subió de 5,8 % a 9,2 % y nadie coincide en el número"). Guardalo en `docs/objetivo.md`.
+2. **Listá las fuentes** y, para cada una, su defecto real (duplicados, borrados, cambios de API, costo). Esa tabla define qué técnicas vas a necesitar.
+3. **Convertí cada dolor en un requisito verificable** (tabla "dolor → requisito → cómo se verifica"). Si no se puede verificar, no es un requisito.
+4. **Escribí los contratos de datos** en `docs/contratos-de-datos/*.yml`: por fuente, esquema (con tipos: montos `DECIMAL(18,2)`), dueño, frecuencia, SLA de frescura y reglas. Se escriben **antes** del pipeline: el esquema de bronze sale de acá.
+5. **Definí la métrica principal con su dueño** (`metricas.yml`): mora = saldo +30 días / saldo total, dueño Riesgo. Anotá las definiciones alternativas que existen (Cobranzas desde 1 día, por cantidad) para documentarlas, no para usarlas.
+6. **Dibujá la arquitectura** (Excalidraw) de izquierda a derecha: fuentes → ingesta → bronze → silver → gold → consumo, y abajo la plataforma (Terraform, bundles, CI). Guardala en `docs/arquitectura/`.
+7. **Escribí los principios** (idempotencia, nunca float, una definición, todo como código, fallar fuerte, costo) en el README: los vas a citar en cada decisión.
+✅ Checkpoint: alguien que no sabe nada del proyecto lee `objetivo.md` + el diagrama y entiende qué se construye y por qué.
+
 ## Para entrevistas
 
 > "Partí de un problema de negocio concreto —la mora subió y nadie se pone de acuerdo en el número— y lo traduje

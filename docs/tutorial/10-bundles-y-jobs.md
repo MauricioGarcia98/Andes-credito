@@ -104,6 +104,21 @@ databricks bundle run andes_credito_hourly -t dev
 | `system.lakeflow` sin permisos en el DDL | las tablas de sistema solo las habilita Databricks | el runner de SQL omite esas sentencias con aviso |
 | Wheel no encontrado | ruta relativa mal en `environments` | `../dist/*.whl` relativo al YAML del recurso |
 
+## Construilo vos, paso a paso
+
+1. **`databricks.yml`**: `bundle.name`, `include: resources/*.yml`, el artefacto wheel (`uv build --wheel`), variables y targets `dev`/`prod`.
+2. **`resources/catalog.yml`**: esquemas y Volume.
+3. **`resources/andes_credito.pipeline.yml`**: catálogo, esquema por defecto, `serverless: true`, `continuous: false`, `libraries: glob: ../src/pipelines/transformations/**` y `configuration` con las variables que lee el SQL (`catalog`, `landing_root`, `payments_eventhubs_enabled`, …).
+4. **`resources/jobs.yml`**: `environments` con el wheel; tareas `spark_python_task` y `pipeline_task` con `depends_on`; `max_retries` por tarea (0 en el buró); `schedule` con `pause_status: ${var.schedule_status}`; mails de falla.
+5. **Validar y desplegar**:
+   ```bash
+   databricks auth login --host https://adb-....azuredatabricks.net     # o variables de entorno en la CI
+   databricks bundle validate -t dev
+   databricks bundle deploy -t dev
+   databricks bundle run andes_credito_bootstrap -t dev
+   ```
+   ✅ En **Jobs & Pipelines** aparecen los 3 jobs y el pipeline; el bootstrap termina con las 7 tareas en verde.
+
 ## Para entrevistas
 
 > "Todo Databricks es un bundle: pipeline, jobs, dashboard, alertas y esquemas en YAML, con targets dev y prod

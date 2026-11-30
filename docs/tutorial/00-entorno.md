@@ -63,6 +63,21 @@ datos chicos: así un error de SQL se detecta en segundos y no después de 10 mi
 | `connection refused :5432` | Postgres no levantó | `docker compose up -d postgres` y esperar el healthcheck |
 | Variables vacías | `.env` no cargado en esa terminal | `set -a && . ./.env && set +a` |
 
+## Construilo vos, paso a paso
+
+1. **Creá el repo vacío** en GitHub (`andes-credito`, privado) y clonalo: `git clone https://github.com/<vos>/andes-credito && cd andes-credito`.
+2. **Estructura de carpetas** (vacía por ahora): `mkdir -p generators source_apis/app infra/postgres infra/terraform src/andes_credito src/jobs src/pipelines/transformations/{bronze,silver,gold} src/sql resources tests docs scripts`.
+3. **`pyproject.toml`**: nombre del paquete `andes-credito`, `requires-python = ">=3.12"`, el código en `src/andes_credito`, y *extras*:
+   `dev` (pytest, ruff, pyspark, delta-spark), `generators` (faker, psycopg[binary], httpx, azure-eventhub), `api` (fastapi, uvicorn, psycopg_pool).
+   ✅ Checkpoint: `uv venv -p 3.12 && uv pip install -e '.[dev,generators,api]'` termina sin errores.
+4. **`docker-compose.yml`** con un servicio `postgres:16` (usuario/clave/base `andes`, puerto 5432, *healthcheck* con `pg_isready`).
+   ✅ `docker compose up -d postgres && docker compose ps` → `healthy`.
+5. **`.env.example`** con todas las variables y sin valores secretos (`PG_DSN=postgresql://andes:andes@localhost:5432/andes`, `API_URL=http://localhost:8000`, etc.). Copiala a `.env` y agregá `.env` al `.gitignore` **antes** del primer commit.
+6. **`Makefile`** con los objetivos que vas a usar siempre: `install`, `test`, `seed`, `live`, `api`, `extract`. Que cada objetivo sea el mismo comando que va a correr la CI.
+7. **`tests/test_smoke.py`** con un test trivial y `make test`. ✅ 1 test en verde.
+8. **`.devcontainer/devcontainer.json`** (imagen de Python 3.12 + *features* de Java 17, Node 20, Terraform, Docker-in-Docker; `postCreateCommand: make install`). Abrí el repo en Codespaces y verificá que `make test` anda sin instalar nada a mano.
+9. Primer commit: `git add -A && git commit -m "Entorno" && git push`.
+
 ## Para entrevistas
 
 > "El proyecto corre entero en local con Docker y Spark local; la CI corre exactamente los mismos comandos del

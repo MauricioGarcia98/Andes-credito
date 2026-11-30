@@ -64,6 +64,16 @@ Del lado de Azure, el storage propio y el Access Connector:
 ![Storage](../capturas/azure/54-portal-storage.png)
 ![Access Connector](../capturas/azure/56-portal-access-connector.png)
 
+## Construilo vos, paso a paso
+
+1. **Storage credential + external location + catálogo** (lo hace `scripts/plataforma/databricks_azure.py setup`): credencial con el Access Connector, external location sobre `abfss://lakehouse@<storage>.dfs.core.windows.net/`, `CREATE CATALOG andes_credito_dev MANAGED LOCATION '...'`.
+2. **Esquemas y Volume** en `resources/catalog.yml` (bundle): `raw`, `bronze`, `silver`, `gold`, `ops`, y el Volume `raw.landing`.
+3. **Grupos** (`data_engineers`, `riesgo_analistas`, `cobranzas_gestores`, `directorio`, `pii_readers`): los crea el setup; agregá la identidad técnica a `data_engineers` y `pii_readers`.
+4. **Función de máscara** `ops.mask_pii` en el DDL (devuelve el valor solo a `pii_readers`/`cobranzas_gestores`) y `MASK` en las columnas de silver.
+5. **Permisos** en `src/sql/governance/grants.sql`, aplicados por la tarea `gold_views_and_grants` del bootstrap.
+   ✅ Con un usuario de `riesgo_analistas`: `SELECT dni FROM silver.clients` → sin permiso; `SELECT * FROM gold.mv_cartera` → anda.
+6. **Secretos**: Terraform los escribe en Key Vault; el setup los copia a un secret scope de Databricks; el código los lee con `dbutils.secrets.get(scope, clave)`. Verificá que ningún log los muestre.
+
 ## Para entrevistas
 
 > "Un catálogo por entorno sobre storage propio al que Databricks entra con identidad administrada, sin claves.

@@ -97,6 +97,18 @@ antigüedad y en la misma época. Resultados con números:
 | Mora del 40 % en un gráfico | se sumaron saldos de varias fechas | filtrar **una** fecha de corte (está en el comment de la Metric View) |
 | Snapshot lento | join fecha × cuota de 16 meses de una vez | backfill por mes |
 
+## Construilo vos, paso a paso
+
+1. **DDL de la tabla** en `src/sql/setup/00_ddl.sql`: `gold.portfolio_snapshot` (snapshot_date, loan_id, saldo, dpd, bucket, cosecha, months_on_book, atributos de originación) con `CLUSTER BY (snapshot_date)`.
+2. **La consulta del snapshot** en `src/sql/snapshot/portfolio_snapshot.sql`: genera las fechas del rango (`sequence`), las cruza con los préstamos vigentes en cada fecha, calcula saldo de capital y días de atraso desde cuotas y pagos **con timestamp** (así un reverso tardío cambia el pasado al recalcular) y el bucket.
+3. **`src/jobs/snapshot.py`**: `INSERT INTO ... REPLACE WHERE snapshot_date BETWEEN ...` por meses, con `--lookback-days 7` por defecto y `--start-date` para backfill.
+   ✅ Correrlo dos veces con el mismo rango → mismas filas (idempotente).
+4. **La Metric View** en `src/sql/gold/views.sql`: `CREATE OR REPLACE VIEW ... WITH METRICS LANGUAGE YAML` con dimensiones (con `comment` y `synonyms`) y medidas (`Saldo de capital`, `Saldo en mora`, `Mora = MEASURE(...)/MEASURE(...)`).
+   ✅ `SELECT MEASURE(Mora) FROM gold.mv_cartera WHERE \`Fecha de corte\` = (SELECT max(snapshot_date) FROM gold.portfolio_snapshot)` → 0,092.
+5. **Vistas de análisis** (`cosechas`, `roll_rates`, `priorizacion_cobranza`) y **casos** (`src/sql/gold/casos.sql`), cada una con `COMMENT` explicando qué responde.
+6. **Dashboard**: `scripts/build_dashboard.py` genera `src/dashboards/directorio.lvdash.json` desde código (la CI verifica que el generado = el commiteado); se despliega con el bundle.
+7. **Alertas** en `resources/dashboard_alerts.yml`: pagos sin actualizar, costo del buró, salto de mora.
+
 ## Para entrevistas
 
 > "El snapshot diario es un job con `INSERT REPLACE WHERE` sobre los últimos 7 días: idempotente y corrige

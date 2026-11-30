@@ -46,3 +46,10 @@
 
 - Decisiones en profundidad y qué cambiaría a 10x: [decisiones-tecnicas.md](../decisiones-tecnicas.md).
 - Preguntas de entrevista: [entrevista-100-preguntas.md](../entrevista-100-preguntas.md).
+
+## Construilo vos, paso a paso
+
+1. Antes del primer `up`: presupuesto en Cost Management (USD 30/mes, alerta 50 %).
+2. Después de cada `up`: revisá **Cost Management → Análisis de costos**, agrupado por **Recurso**: Event Hubs y Container Apps tienen que ser lo más caro.
+3. Corré `down` y verificá que los resource groups desaparecieron.
+4. Una vez por semana (si lo dejás prendido): mirá `ops.data_quality_results` y el costo del buró.

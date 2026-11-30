@@ -60,6 +60,15 @@ Todas las capturas `30-*` a `57-*` de [`docs/capturas/azure/`](../capturas/azure
 | Catálogo: "no tiene USE CATALOG" | faltaba el permiso para el usuario | `GRANT ... ON CATALOG` en el setup |
 | Genie con la pregunta escrita pero sin respuesta | Enter no enviaba | clic en el botón de enviar |
 
+## Construilo vos, paso a paso
+
+1. **Usuario temporal** (`databricks_azure.py demo_user`): Graph `POST /users` con clave aleatoria (guardada en Key Vault), alta en el workspace + grupo admins, `GRANT` de lectura sobre el catálogo y rol **Lector** sobre el resource group (con el id devuelto al crearlo y reintentos: Entra ID tarda en replicar).
+2. **`scripts/plataforma/capturas.py`**: arma la lista de páginas (jobs, corridas, pipeline, dashboard publicado, catálogo, linaje, Genie con preguntas, portal de Azure) y llama al robot.
+3. **`scripts/render/databricks_ui.js`** (Playwright): la máquina de estados del login (descripta arriba), la detección de "estoy en login" **por URL y campos visibles**, el cálculo TOTP con `crypto` de Node, y el guardado inmediato de la clave en Key Vault.
+4. **Captura de diagnóstico** `zz-login-debug.png` si falla el login, con la clave TOTP tapada.
+5. **Borrado**: `teardown` elimina el usuario de Entra ID en `down`.
+   ✅ `accion: capturas` → aparecen `docs/capturas/azure/30-*.png` a `57-*.png` en un commit del bot.
+
 ## Para entrevistas
 
 > "Las capturas son evidencia generada por la propia plataforma: un robot de Playwright entra con un usuario

@@ -13,7 +13,7 @@ Terraform · Event Hubs (Kafka) · Container Apps · Postgres (Neon) · FastAPI 
 |---|---|---|---|
 | **[Tutorial desde cero (15 capítulos)](docs/tutorial/)** | **[Decisiones técnicas y qué cambiaría a 10x](docs/decisiones-tecnicas.md)** | **[Levantar todo desde cero (clic por clic)](docs/tutorial/15-levantar-desde-cero.md)** | [120 preguntas de entrevista](docs/entrevista-100-preguntas.md) |
 | [Explicación completa](docs/explicacion-completa.md) | [8 casos de negocio ambiguos](docs/casos/) | [Guía visual](docs/guia-paso-a-paso.md) · [Up/down](docs/plataforma.md) | [Guía de entrevista](docs/entrevista.md) |
-| [Diagramas (15)](docs/arquitectura/) | [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) | [Accesos necesarios](docs/accesos.md) | [Postmortems](docs/postmortems/) · [Runbooks](docs/runbooks/) |
+| [Diagramas (15)](docs/arquitectura/) · [Publicar en otro repo](docs/publicar-en-otro-repo.md) | [Análisis ciego y revelación](docs/casos/09-analisis-ciego-y-revelacion.md) | [Accesos necesarios](docs/accesos.md) | [Postmortems](docs/postmortems/) · [Runbooks](docs/runbooks/) |
 
 ---
 

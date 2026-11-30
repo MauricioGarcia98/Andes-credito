@@ -76,6 +76,16 @@ Las 15 preguntas ambiguas y sus respuestas:
 Ejemplos reales: "¿Los clientes nuevos son peores?" → **pregunta primero** qué significa "nuevos";
 "¿Cuál es la mora de cobranzas?" → 13,1 % (desde 1 día) contra 9,2 % oficial, y explica la diferencia.
 
+## Construilo vos, paso a paso
+
+1. **Escribí el YAML del agente** (`src/genie/riesgo.yml`): `title`, `description`, `tables` (empezá solo con la Metric View), `instructions` (definición, fechas, contexto, ambigüedad), `sample_questions`, `example_sql` y `benchmarks` (pregunta + SQL de la respuesta correcta).
+2. **`scripts/deploy_genie.py`**: lee el YAML, reemplaza `{catalog}`, filtra las tablas que la identidad puede leer, arma el `serialized_space` y crea o actualiza el agente por título vía la API de Genie.
+   ✅ `python scripts/deploy_genie.py --agent riesgo --catalog andes_credito_dev --warehouse-id <id>` dos veces → la segunda actualiza, no duplica.
+3. **Probá a mano** en la interfaz las 5 preguntas de ejemplo y una ambigua ("¿los clientes nuevos son peores?"): tiene que pedir aclaración.
+4. **`scripts/genie_eval.py`**: por cada benchmark calcula la respuesta con SQL, le pregunta a Genie (API de conversación), espera, extrae el primer número y compara con tolerancia. Devuelve código de salida ≠ 0 si alguno falla.
+5. **Agregá tablas de a una** (cosechas, casos…) y corré la evaluación después de cada una: si empeora, la instrucción o la tabla está confundiendo.
+6. **Repetí para Cobranzas y DataOps** y sumá el deploy + la evaluación al workflow de deploy.
+
 ## Para entrevistas
 
 > "Genie es código: tres agentes en YAML, desplegados en cada entorno, que leen la mora de una Metric View y

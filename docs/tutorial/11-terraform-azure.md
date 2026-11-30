@@ -108,6 +108,17 @@ Y en el portal de Azure (capturas reales con un usuario de solo lectura):
 | `Did not find workspace with specified org ID` | cuenta de Databricks sin dueño | un Administrador Global entra una vez a la consola de cuenta |
 | Key Vault "ya existe" al recrear | *soft delete* de Key Vault | nombre con sufijo / purga al destruir |
 
+## Construilo vos, paso a paso
+
+1. **`versions.tf`**: `required_providers` (azurerm ~> 4.x, random) y `provider "azurerm" { features {} }`.
+2. **`backend.tf`**: `backend "azurerm" {}` vacío (los datos los pasa `tf.sh` con `-backend-config`).
+3. **`variables.tf`**: `prefix`, `location`, `pg_dsn` (sensible), `api_image`, `budget_email`.
+4. **`main.tf`** en este orden (cada bloque, `terraform plan` para ver que suma): resource group → `random_password` → Event Hubs (namespace Standard, hub `pagos`, reglas send/listen) → ACR + identidad + `AcrPull` → entorno y Container App (con `count` según `api_image`) → Key Vault + secretos → storage ADLS Gen2 (`is_hns_enabled = true`) + contenedor → Access Connector + rol sobre el storage → workspace de Databricks → presupuesto.
+5. **`outputs.tf`**: nombres y URLs (ningún secreto).
+6. **`tf.sh`**: registrar providers, crear el storage del estado si falta, `init` con backend, primera pasada (`-target` del ACR), `docker build/push` de la API, segunda pasada con `TF_VAR_api_image`, exportar salidas a `$GITHUB_ENV`.
+   ✅ En local: `az login && export PG_DSN=... && bash infra/terraform/tf.sh plan` muestra `Plan: 25 to add` sin crear nada.
+7. **CI**: `terraform fmt -check && terraform init -backend=false && terraform validate` en `ci.yml` (sin conectarse a Azure).
+
 ## Para entrevistas
 
 > "Toda Azure es Terraform en un solo resource group, con estado remoto y login de CI por OIDC sin secretos.

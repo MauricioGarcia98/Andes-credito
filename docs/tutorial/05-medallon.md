@@ -158,6 +158,20 @@ cumplidas ("3 met"). Resumen con conteos:
 | `Kafka protocol is supported for Standard...` | Event Hubs Basic | plan Standard |
 | Montos con centavos raros | `double` en el camino | `DECIMAL(18,2)` en el esquema de bronze |
 
+## Construilo vos, paso a paso
+
+1. **Bronze del core** (`bronze/core.sql`): una `STREAMING TABLE` por tabla con `read_files(..., schema => '...', rescuedDataColumn => '_rescued_data')`, `_file` y `_ingested_at`, y tres expectations (clave → `DROP ROW`; regla de negocio → registrar; `_rescued_data IS NULL` → registrar). El esquema se copia del contrato.
+2. **Bronze de APIs** (`bronze/apis.sql`): gestiones, informes del buró, series macro, tickets.
+3. **Bronze de pagos** (`bronze/payments.py`): `dp.create_streaming_table("payment_events", ...)` + `@dp.append_flow` para archivos (`cloudFiles`) y, si `payments_eventhubs_enabled`, otro para Kafka (`kafka.bootstrap.servers = <ns>.servicebus.windows.net:9093`, `SASL_SSL`, `PLAIN`, usuario `$ConnectionString`, contraseña desde el secret scope), parseando el JSON con el esquema del contrato.
+4. **Silver del core** (`silver/core.sql`): una tabla vacía por entidad + `CREATE FLOW ... AS AUTO CDC INTO ... KEYS (...) SEQUENCE BY STRUCT(updated_at, _extracted_at) ... STORED AS SCD TYPE 1`; en `loans` agregá `APPLY AS DELETE WHEN _op = 'DELETE'`; y `loans_history` en SCD 2 con `TRACK HISTORY ON status`. En `clients`, las columnas de PII con `MASK ${catalog}.ops.mask_pii`.
+5. **Silver de pagos** (`silver/payments.sql`): MV con `GROUP BY payment_id` y el estado final con `FILTER`.
+6. **Silver de promesas** (`silver/promesas.py`): streaming + `dropDuplicatesWithinWatermark(["action_id"])` + `ai_extract(notes, ...)`.
+7. **Gold** (`gold/gold.sql`): `dim_prestamos`, `pagos_diarios`, `promesas_pago`, etc., todas MV sin PII.
+8. **Probalo en local antes de desplegar**: `tests/test_sql_spark.py` crea tablas chicas con Spark local, ejecuta el SQL real (reemplazando `STREAM`/`AUTO CDC` por su equivalente batch) y verifica idempotencia (mismo pago 3 veces → 1 fila) y reversos.
+   ✅ `make test`.
+9. **Pipeline en el bundle** (capítulo 10) y `databricks bundle run andes_credito_bootstrap -t dev`.
+   ✅ En la UI del pipeline: 27 tablas en verde, expectations "met".
+
 ## Para entrevistas
 
 > "Bronze guarda todo con esquema explícito como contrato y manda lo inesperado a `_rescued_data`; silver usa
